@@ -1,0 +1,3 @@
+﻿const https=require('https'),fs=require('fs');
+function get(url){return new Promise((res,rej)=>{https.get(url,{headers:{'User-Agent':'node'}},r=>{if(r.statusCode>=300&&r.statusCode<400){return res(get(r.headers.location));}if(r.statusCode!==200){return rej(new Error(url+' -> '+r.statusCode));}const chunks=[];r.on('data',c=>chunks.push(c));r.on('end',()=>res(Buffer.concat(chunks)));}).on('error',rej);});}
+(async()=>{const j=JSON.parse((await get('https://pypi.org/pypi/tpk_ar/json')).toString());const v=j.info.version;const f=(j.releases[v]||[])[0];console.log(v,f.filename,f.url);const b=await get(f.url);fs.writeFileSync('D:/DS Bot/worldbox-debug-cn/tools/wheels/'+f.filename,b);console.log('bytes',b.length);})();

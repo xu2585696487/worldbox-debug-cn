@@ -1,0 +1,55 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "sections": [
+      "content_cheats",
+      "content_unit_professions",
+      "content_unit_jobs",
+      "content_highlight_other",
+      "content_actors",
+      "content_buildings"
+    ],
+    "author": "译文-文明",
+    "notes": "覆盖 Civ Cheats / Highlight Unit Professions / Draw Unit Citizen Jobs / Highlight Other Stuff 四个主分区（30 个按钮）及 Actors、Buildings 两个区块标题；static 一律使用 semantic_id 作 key。WITH PIXELS / WITH ICONS 第二行保留俏皮强调并分别用官方词「方块」「图标」。 二轮审校：TargetedBy 定稿「被瞄准目标」（targetedBy 是单位字段，不是地块）。"
+  },
+  "buttons": {
+    "FastCultures": "文化快速发展",
+    "CityInfiniteResources": "城市无限资源",
+    "CityFastConstruction": "城市快速建造",
+    "CityFastPopGrowth": "城市人口快速增长",
+    "CityFastZonesGrowth": "城市快速扩张",
+    "CityFastUpgrades": "城市快速升级",
+    "CityUnlimitedHouses": "城市无限房屋",
+    "CityUnlimitedZoneRange": "城市无限区域范围",
+    "UnitsAlwaysFast": "单位始终高速",
+    "ProKing": "国王职业",
+    "ProLeader": "领主职业",
+    "ProUnit": "单位职业",
+    "ProWarrior": "战士职业",
+    "DrawCitizenJobIcons": "绘制职业图标",
+    "DrawCitizenJobIconsAll": "绘制全部职业图标",
+    "CitizenJobFireman": "消防员",
+    "CitizenJobBuilder": "建筑工",
+    "CitizenJobGathererBushes": "采集灌木",
+    "CitizenJobGathererHerbs": "采集香草",
+    "CitizenJobFarmer": "农民",
+    "CitizenJobHunter": "猎人",
+    "CitizenJobWoodcutter": "伐木工",
+    "CitizenJobMiner": "矿工",
+    "CitizenJobMinerDeposit": "矿床开采",
+    "CitizenJobRoadBuilder": "筑路工",
+    "CitizenJobCleaner": "清洁工",
+    "CitizenJobAttacker": "攻击者",
+    "UnitsInside": "建筑内单位",
+    "TargetedBy": "被瞄准目标",
+    "UnitKingdoms": "单位所属王国"
+  },
+  "static": {
+    "section.content_cheats.title": "文明作弊，用于调试/测试\n会破坏游戏机制/平衡的内容。部分城市相关内容会\n严重破坏文明逻辑，导致意想不到的怪异行为",
+    "section.content_unit_professions.title": "高亮显示单位职业\n用方块标出！",
+    "section.content_unit_jobs.title": "绘制单位市民职业\n用图标显示！",
+    "section.content_highlight_other.title": "高亮显示其他内容\n之类的",
+    "section.content_actors.title": "实体#1",
+    "section.content_buildings.title": "建筑#1"
+  }
+}

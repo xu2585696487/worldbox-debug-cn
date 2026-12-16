@@ -1,0 +1,20 @@
+{
+  "actor": "实体",
+  "actor_description": "打开此实体的调试窗口",
+  "building": "建筑",
+  "building_description": "打开此建筑的调试窗口",
+  "idle_adult": "待机(成年)",
+  "idle_child": "待机(幼年)",
+  "walk_adult": "行走(成年)",
+  "walk_child": "行走(幼年)",
+  "swim_adult": "游泳(成年)",
+  "swim_child": "游泳(幼年)",
+  "random_kingdom_colors": "随机王国颜色",
+  "random_skin_colors": "随机皮肤颜色",
+  "change_sex": "切换性别",
+  "unban_all_signals": "解封全部信号",
+  "clear_all_achievements": "清除全部成就",
+  "clear_all_progress": "清除全部进度",
+  "unlock_all_achievements": "解锁全部成就",
+  "unlock_all_progress": "解锁全部进度"
+}

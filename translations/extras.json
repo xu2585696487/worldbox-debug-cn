@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "author": "术语库",
+    "note": "第三轮收尾补充（审校定稿）。locale：仅向 locales/cz/debug 追加的 18 个当前官方 en/cz 均不存在的 key（英文 locale 不动；按 TipButton 用法定稿：actor/building 为标题按钮，idle/walk/swim_* 为动画名）。static：5 个 Actor/Building 模板标题 Text，与已定稿的“实体#1/建筑#1”一致。括号按 style_guide 用半角；全部/所有统一为“全部”。"
+  },
+  "locale": {
+    "cz": {
+      "actor": "实体",
+      "actor_description": "打开此实体的调试窗口",
+      "building": "建筑",
+      "building_description": "打开此建筑的调试窗口",
+      "idle_adult": "待机(成年)",
+      "idle_child": "待机(幼年)",
+      "walk_adult": "行走(成年)",
+      "walk_child": "行走(幼年)",
+      "swim_adult": "游泳(成年)",
+      "swim_child": "游泳(幼年)",
+      "random_kingdom_colors": "随机王国颜色",
+      "random_skin_colors": "随机皮肤颜色",
+      "change_sex": "切换性别",
+      "unban_all_signals": "解封全部信号",
+      "clear_all_achievements": "清除全部成就",
+      "clear_all_progress": "清除全部进度",
+      "unlock_all_achievements": "解锁全部成就",
+      "unlock_all_progress": "解锁全部进度"
+    }
+  },
+  "static": {
+    "244882": "实体#1",
+    "254900": "实体#1",
+    "224618": "实体#1",
+    "222144": "实体#1",
+    "219611": "建筑#1"
+  }
+}

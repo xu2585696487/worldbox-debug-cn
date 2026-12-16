@@ -1,0 +1,781 @@
+{
+  "counts": {
+    "buttons": 145,
+    "static": 42,
+    "locale_cz": 18,
+    "total_static_plus_locale": 60
+  },
+  "warnings": [],
+  "override_log": [
+    "override button FastSpawn: '快速生成' (sample.zh-CN.json) -> '快速生成' (general_overlay.json)",
+    "override button Graphy: 'Graphy 性能图表' (sample.zh-CN.json) -> 'Graphy' (general_overlay.json)",
+    "override button SonicSpeed: '音速模式' (sample.zh-CN.json) -> '超音速' (general_overlay.json)",
+    "override button ShowAmountNearArmy: '显示军队数量' (sample.zh-CN.json) -> '显示军队附近数量' (general_overlay.json)",
+    "override button RenderBigItems: '渲染大型物品' (sample.zh-CN.json) -> '渲染大型物品' (general_overlay.json)",
+    "override static 190746: '通用\\n通用设置（样例）' (sample.zh-CN.json) -> '一般\\n一般事项' (general_overlay.json)",
+    "override static 264037: '覆盖层调试文字\\n寻找 AI 问题成因的实用信息（样例）' (sample.zh-CN.json) -> '叠加调试文本\\n排查AI问题的实用信息' (general_overlay.json)"
+  ],
+  "section_button_coverage": [
+    {
+      "section": "content_general",
+      "index": 1,
+      "button_count": 11,
+      "mapped": 11
+    },
+    {
+      "section": "content_overlay_debug_text",
+      "index": 2,
+      "button_count": 16,
+      "mapped": 16
+    },
+    {
+      "section": "content_overlay_arrows",
+      "index": 3,
+      "button_count": 15,
+      "mapped": 15
+    },
+    {
+      "section": "content_cheats",
+      "index": 4,
+      "button_count": 9,
+      "mapped": 9
+    },
+    {
+      "section": "content_cursor",
+      "index": 5,
+      "button_count": 16,
+      "mapped": 16
+    },
+    {
+      "section": "content_paths",
+      "index": 6,
+      "button_count": 3,
+      "mapped": 3
+    },
+    {
+      "section": "content_display",
+      "index": 7,
+      "button_count": 10,
+      "mapped": 10
+    },
+    {
+      "section": "content_dirty",
+      "index": 8,
+      "button_count": 1,
+      "mapped": 1
+    },
+    {
+      "section": "content_random",
+      "index": 9,
+      "button_count": 10,
+      "mapped": 10
+    },
+    {
+      "section": "content_greg",
+      "index": 10,
+      "button_count": 1,
+      "mapped": 1
+    },
+    {
+      "section": "content_unit_professions",
+      "index": 11,
+      "button_count": 4,
+      "mapped": 4
+    },
+    {
+      "section": "content_unit_jobs",
+      "index": 12,
+      "button_count": 14,
+      "mapped": 14
+    },
+    {
+      "section": "content_highlight_other",
+      "index": 13,
+      "button_count": 3,
+      "mapped": 3
+    },
+    {
+      "section": "content_mobile",
+      "index": 14,
+      "button_count": 1,
+      "mapped": 1
+    },
+    {
+      "section": "content_system",
+      "index": 15,
+      "button_count": 27,
+      "mapped": 27
+    },
+    {
+      "section": "content_art",
+      "index": null,
+      "button_count": 4,
+      "mapped": 4
+    }
+  ],
+  "static_targets": [
+    {
+      "text_id": 244882,
+      "semantic_id": "static.244882",
+      "role": "template_placeholder",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_actors/actor_element_place (1)/actor_1/BG_TITLE/TitleBG/TEXT_TITLE",
+      "old": "Actor #1",
+      "new": "实体#1",
+      "source_file": "extras.json"
+    },
+    {
+      "text_id": 272457,
+      "semantic_id": "section.content_actors.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_actors/actor_element_place (2)/actor_1/BG_TITLE/TitleBG/TEXT_TITLE",
+      "old": "Actor #1",
+      "new": "实体#1",
+      "source_file": "civ_jobs.json"
+    },
+    {
+      "text_id": 254900,
+      "semantic_id": "static.254900",
+      "role": "template_placeholder",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_actors/actor_element_place (3)/actor_1/BG_TITLE/TitleBG/TEXT_TITLE",
+      "old": "Actor #1",
+      "new": "实体#1",
+      "source_file": "extras.json"
+    },
+    {
+      "text_id": 224618,
+      "semantic_id": "static.224618",
+      "role": "template_placeholder",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_actors/actor_element_place (4)/actor_1/BG_TITLE/TitleBG/TEXT_TITLE",
+      "old": "Actor #1",
+      "new": "实体#1",
+      "source_file": "extras.json"
+    },
+    {
+      "text_id": 222144,
+      "semantic_id": "static.222144",
+      "role": "template_placeholder",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_actors/actor_element_place/actor_1/BG_TITLE/TitleBG/TEXT_TITLE",
+      "old": "Actor #1",
+      "new": "实体#1",
+      "source_file": "extras.json"
+    },
+    {
+      "text_id": 241943,
+      "semantic_id": "section.content_art.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_art/TitleBG/TEXT_TITLE",
+      "old": "Art Stuff\nPENGUIN ZONE",
+      "new": "美术内容\n企鹅区",
+      "source_file": "system_misc.json"
+    },
+    {
+      "text_id": 282495,
+      "semantic_id": "autotester.Text.282495",
+      "role": "legacy_autotester_label",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/auto_play/Text",
+      "old": "Auto Play",
+      "new": "自动游玩",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 203396,
+      "semantic_id": "autotester.Text.203396",
+      "role": "legacy_autotester_label",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/destroy_sim_objects/Text",
+      "old": "Destroy Sim Objects",
+      "new": "销毁模拟对象",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 253442,
+      "semantic_id": "autotester.Text.253442",
+      "role": "legacy_autotester_label",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_chart_windows/Text",
+      "old": "Test Chart Windows",
+      "new": "测试图表窗口",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 181577,
+      "semantic_id": "autotester.Text.181577",
+      "role": "legacy_autotester_label",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_gene_editor/Text",
+      "old": "Test Gene Editor",
+      "new": "测试基因编辑器",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 255670,
+      "semantic_id": "autotester.Text.255670",
+      "role": "legacy_autotester_label",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_gene_editor/Text",
+      "old": "Test Gene Editor",
+      "new": "测试基因编辑器",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 247109,
+      "semantic_id": "autotester.Text.247109",
+      "role": "legacy_autotester_label",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_meta_windows/Text",
+      "old": "Test Meta Windows",
+      "new": "测试元对象窗口",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 271699,
+      "semantic_id": "autotester.Text.271699",
+      "role": "legacy_autotester_label",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_multi_chart/Text",
+      "old": "Test Multi Chart",
+      "new": "测试多图表",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 263041,
+      "semantic_id": "autotester.Text.263041",
+      "role": "legacy_autotester_label",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_random_power/Text",
+      "old": "Test Random Power",
+      "new": "测试随机权能",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 284408,
+      "semantic_id": "autotester.Text.284408",
+      "role": "legacy_autotester_label",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_spawn_buildings/Text",
+      "old": "Test Spawn Buildings",
+      "new": "测试生成建筑",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 218498,
+      "semantic_id": "autotester.Text.218498",
+      "role": "legacy_autotester_label",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_spawn_units/Text",
+      "old": "Test Spawn Units",
+      "new": "测试生成单位",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 230603,
+      "semantic_id": "autotester.Text.230603",
+      "role": "legacy_autotester_label",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_unit_selection/Text",
+      "old": "Test Unit Selection",
+      "new": "测试单位选择",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 230462,
+      "semantic_id": "autotester.Text.230462",
+      "role": "legacy_autotester_label",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_windows/Text",
+      "old": "Test Windows",
+      "new": "测试窗口",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 265123,
+      "semantic_id": "autotester.Text.265123",
+      "role": "legacy_autotester_label",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_windows_tooltips/Text",
+      "old": "Test Windows Tooltips",
+      "new": "测试窗口工具提示",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 251632,
+      "semantic_id": "autotester.Text.251632",
+      "role": "legacy_autotester_label",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_world_change/Text",
+      "old": "Test World Change",
+      "new": "测试世界变化",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 227825,
+      "semantic_id": "autotester.Text.227825",
+      "role": "legacy_autotester_label",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_world_lava/Text",
+      "old": "Test World Lava",
+      "new": "测试世界熔岩",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 276909,
+      "semantic_id": "autotester.Text.276909",
+      "role": "legacy_autotester_label",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_world_pit/Text",
+      "old": "Test World Pit",
+      "new": "测试世界坑洞",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 193700,
+      "semantic_id": "section.content_autotester.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/TitleBG/TEXT_TITLE",
+      "old": "Autotester",
+      "new": "自动检测程序",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 270659,
+      "semantic_id": "section.content_buildings.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_buildings/building_element_place (1)/debug_building_element/BG_TITLE/TitleBG/TEXT_TITLE",
+      "old": "Building #1",
+      "new": "建筑#1",
+      "source_file": "civ_jobs.json"
+    },
+    {
+      "text_id": 219611,
+      "semantic_id": "static.219611",
+      "role": "template_placeholder",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_buildings/building_element_place/debug_building_element/BG_TITLE/TitleBG/TEXT_TITLE",
+      "old": "Building #1",
+      "new": "建筑#1",
+      "source_file": "extras.json"
+    },
+    {
+      "text_id": 265409,
+      "semantic_id": "section.content_catch.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_catch",
+      "old": "Can't catch them all \n¯\\_(ツ)_/¯",
+      "new": "一个都抓不到\n¯\\_(ツ)_/¯",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 184692,
+      "semantic_id": "section.content_cheats.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_cheats/TitleBG/TEXT_TITLE",
+      "old": "Civ Cheats for debug/testing\ngame mechanics/balance breaking stuff. Some City+ stuff will\n seriously break civ logic for unexpected weird behaviour",
+      "new": "文明作弊，用于调试/测试\n会破坏游戏机制/平衡的内容。部分城市相关内容会\n严重破坏文明逻辑，导致意想不到的怪异行为",
+      "source_file": "civ_jobs.json"
+    },
+    {
+      "text_id": 266314,
+      "semantic_id": "section.content_cursor.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_cursor/TitleBG/TEXT_TITLE",
+      "old": "Cursor Highlight\nHighlight zones/regions/chunks",
+      "new": "光标高亮\n高亮显示区域/地区/区块",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 271038,
+      "semantic_id": "section.content_dirty.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_dirty/TitleBG/TEXT_TITLE",
+      "old": "Dirty\nvisualize what just updated",
+      "new": "有变动\n可视化刚刚更新的内容",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 277882,
+      "semantic_id": "section.content_display.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_display/TitleBG/TEXT_TITLE",
+      "old": "Display Map Overlay\nLaggy",
+      "new": "显示地图叠加层\n卡顿",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 190746,
+      "semantic_id": "section.content_general.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_general/TitleBG/TEXT_TITLE",
+      "old": "General\nfor general things",
+      "new": "一般\n一般事项",
+      "source_file": "general_overlay.json"
+    },
+    {
+      "text_id": 272801,
+      "semantic_id": "section.content_greg.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_greg/TitleBG/TEXT_TITLE",
+      "old": "Greg\nDon't press this ever. Greg",
+      "new": "格雷格\n千万别按。格雷格",
+      "source_file": "system_misc.json"
+    },
+    {
+      "text_id": 220935,
+      "semantic_id": "section.content_highlight_other.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_highlight_other/TitleBG/TEXT_TITLE",
+      "old": "Highlight Other Stuff\nand things",
+      "new": "高亮显示其他内容\n之类的",
+      "source_file": "civ_jobs.json"
+    },
+    {
+      "text_id": 215397,
+      "semantic_id": "section.content_mobile.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_mobile/TitleBG/TEXT_TITLE",
+      "old": "Mobile - it won't remove your purchase\nRestart the game to get it back",
+      "new": "移动端——不会移除你的购买内容\n重启游戏即可恢复",
+      "source_file": "system_misc.json"
+    },
+    {
+      "text_id": 289371,
+      "semantic_id": "section.content_overlay_arrows.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_overlay_arrows/TitleBG/TEXT_TITLE",
+      "old": "Arrows\nShows what civs and units are up to\nSome options can be laggy if many units are visible",
+      "new": "箭头\n显示文明与单位的动向\n单位较多时，部分选项可能会卡顿",
+      "source_file": "general_overlay.json"
+    },
+    {
+      "text_id": 264037,
+      "semantic_id": "section.content_overlay_debug_text.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_overlay_debug_text/TitleBG/TEXT_TITLE",
+      "old": "Overlay Debug Text\nUseful info for finding what's wrong with AI",
+      "new": "叠加调试文本\n排查AI问题的实用信息",
+      "source_file": "general_overlay.json"
+    },
+    {
+      "text_id": 181045,
+      "semantic_id": "section.content_paths.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_paths/TitleBG/TEXT_TITLE",
+      "old": "Paths\nVisualize pathfinding. Very laggy",
+      "new": "路径\n可视化寻路。非常卡顿",
+      "source_file": "map_cursor.json"
+    },
+    {
+      "text_id": 221293,
+      "semantic_id": "section.content_random.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_random/TitleBG/TEXT_TITLE",
+      "old": "other stuff\nand things",
+      "new": "其他内容\n之类的",
+      "source_file": "system_misc.json"
+    },
+    {
+      "text_id": 284853,
+      "semantic_id": "section.content_system.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_system/TitleBG/TEXT_TITLE",
+      "old": "System - AKA SUStem\ncould mess your game and crash it. We use it for finding bugs. \nBetter move along",
+      "new": "系统——又名 SUStem\n可能弄坏游戏导致崩溃。我们用它排查问题。\n最好别碰",
+      "source_file": "system_misc.json"
+    },
+    {
+      "text_id": 211475,
+      "semantic_id": "section.content_unit_jobs.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_unit_jobs/TitleBG/TEXT_TITLE",
+      "old": "Draw Unit Citizen Jobs\nWITH ICONS",
+      "new": "绘制单位市民职业\n用图标显示！",
+      "source_file": "civ_jobs.json"
+    },
+    {
+      "text_id": 184411,
+      "semantic_id": "section.content_unit_professions.title",
+      "role": "section_title",
+      "path": "debug/Background/Scroll View/Viewport/Content/content_unit_professions/TitleBG/TEXT_TITLE",
+      "old": "Highlight Unit Professions\nWITH PIXELS",
+      "new": "高亮显示单位职业\n用方块标出！",
+      "source_file": "civ_jobs.json"
+    },
+    {
+      "text_id": 216448,
+      "semantic_id": "panel.title",
+      "role": "panel_title",
+      "path": "debug/Background/Title",
+      "old": "Debug Tools",
+      "new": "调试工具",
+      "source_file": "general_overlay.json"
+    }
+  ],
+  "locale_entries": [
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "actor",
+      "translation": "实体",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "actor_description",
+      "translation": "打开此实体的调试窗口",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "building",
+      "translation": "建筑",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "building_description",
+      "translation": "打开此建筑的调试窗口",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "idle_adult",
+      "translation": "待机(成年)",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "idle_child",
+      "translation": "待机(幼年)",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "walk_adult",
+      "translation": "行走(成年)",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "walk_child",
+      "translation": "行走(幼年)",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "swim_adult",
+      "translation": "游泳(成年)",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "swim_child",
+      "translation": "游泳(幼年)",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "random_kingdom_colors",
+      "translation": "随机王国颜色",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "random_skin_colors",
+      "translation": "随机皮肤颜色",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "change_sex",
+      "translation": "切换性别",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "unban_all_signals",
+      "translation": "解封全部信号",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "clear_all_achievements",
+      "translation": "清除全部成就",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "clear_all_progress",
+      "translation": "清除全部进度",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "unlock_all_achievements",
+      "translation": "解锁全部成就",
+      "source_file": "extras.json"
+    },
+    {
+      "language": "cz",
+      "resource_path": "locales/cz/debug",
+      "key": "unlock_all_progress",
+      "translation": "解锁全部进度",
+      "source_file": "extras.json"
+    }
+  ],
+  "outputs": {
+    "resources_assets": {
+      "path": "D:\\DS Bot\\worldbox-debug-cn\\patch\\out\\resources.assets",
+      "size": 116473392,
+      "sha256": "afe9c678f52d11d893ae91fcacddc3a7e0d0493671c38b875d29abb597baab7a"
+    },
+    "assembly_csharp_dll": {
+      "path": "D:\\DS Bot\\worldbox-debug-cn\\patch\\out\\Assembly-CSharp.dll",
+      "size": 4526080,
+      "sha256": "9595622956d6493283283f46f58744f9a311239e66da55574c9665beb4b0d9d2"
+    },
+    "button_map_tsv": {
+      "path": "D:\\DS Bot\\worldbox-debug-cn\\patch\\out\\button_map.tsv",
+      "sha256": "9600b757d39c43321baf7594b10f216c8165133803108710837e459784a6f09a"
+    },
+    "static_map_json": {
+      "path": "D:\\DS Bot\\worldbox-debug-cn\\patch\\out\\static_map.json",
+      "sha256": "2c90ad369491adaded41348f033b5a88ebc24e39b854626f9fe4a7cedbba3a2a"
+    },
+    "locale_cz_map_json": {
+      "path": "D:\\DS Bot\\worldbox-debug-cn\\patch\\out\\locale_cz_map.json",
+      "sha256": "bf34082b9ec0e3a2cc460161856d151fe9b7cf1b88d415675b971b2687c00b79"
+    }
+  },
+  "stage_files": {
+    "resources_assets": {
+      "path": "D:\\DS Bot\\worldbox-debug-cn\\patch\\stage\\worldbox_Data\\resources.assets",
+      "size": 116473392,
+      "sha256": "afe9c678f52d11d893ae91fcacddc3a7e0d0493671c38b875d29abb597baab7a"
+    },
+    "assembly_csharp_dll": {
+      "path": "D:\\DS Bot\\worldbox-debug-cn\\patch\\stage\\worldbox_Data\\Managed\\Assembly-CSharp.dll",
+      "size": 4526080,
+      "sha256": "9595622956d6493283283f46f58744f9a311239e66da55574c9665beb4b0d9d2"
+    }
+  },
+  "stage_matches_out": true,
+  "verification": {
+    "dll": {
+      "ildump_original_ok": true,
+      "ildump_patched_ok": true,
+      "awake_unchanged": true,
+      "awake_contains_enum_parse": true,
+      "start_original_no_helper": true,
+      "start_has_helper_call": true,
+      "start_helper_before_set_text": true,
+      "ildump_helper_ok": true,
+      "runtime_helper_smoke_ok": true
+    },
+    "runtime_helper_output": "OK: runtime helper returned 145 translated names; unmapped/empty/null fallbacks preserved",
+    "assets": {
+      "ok": true,
+      "object_count": 290154,
+      "object_diff_count": 43,
+      "expected_diff_count": 43,
+      "diff_count_matches": true,
+      "static_changed_count": 42,
+      "unexpected_diff_count": 0,
+      "readback_all_ok": true,
+      "file_size_delta": 752,
+      "metadata_size_delta": 0,
+      "data_offset_delta": 0,
+      "locale": {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "path_id": 9881,
+        "container_file_id": 4,
+        "container_external": "resources.assets",
+        "textasset_name": "debug",
+        "json_valid": true,
+        "added_count": 18,
+        "added_keys": [
+          "actor",
+          "actor_description",
+          "building",
+          "building_description",
+          "idle_adult",
+          "idle_child",
+          "walk_adult",
+          "walk_child",
+          "swim_adult",
+          "swim_child",
+          "random_kingdom_colors",
+          "random_skin_colors",
+          "change_sex",
+          "unban_all_signals",
+          "clear_all_achievements",
+          "clear_all_progress",
+          "unlock_all_achievements",
+          "unlock_all_progress"
+        ],
+        "original_key_count": 39,
+        "final_key_count": 57,
+        "original_keys_order_preserved": true,
+        "appended_order_matches": true,
+        "appended_values_ok": true,
+        "count_ok": true,
+        "collisions_with_original": [],
+        "script_chars_before": 1285,
+        "script_chars_after": 1829,
+        "english_debug": {
+          "resource_path": "locales/en/debug",
+          "path_id": 10813,
+          "file_id": 4,
+          "external": "resources.assets",
+          "unchanged": true,
+          "m_Name": "debug"
+        }
+      }
+    },
+    "ildump_patched_start": "  METHOD Void Start()\n  IL_0000: ldarg.0 \n  IL_0001: ldfld UiDebugButton.text\n  IL_0006: ldarg.0 \n  IL_0007: call UnityEngine.Component.get_transform\n  IL_000C: callvirt UnityEngine.Component.get_gameObject\n  IL_0011: callvirt UnityEngine.Object.get_name\n  IL_0016: call DebugToolsI18n.GetDisplayName\n  IL_001B: callvirt UnityEngine.UI.Text.set_text\n  IL_0020: ldarg.0 \n  IL_0021: call UiDebugButton.checkButtonGraphics\n  IL_0026: ret",
+    "ildump_awake_unchanged": true
+  },
+  "translation_files": [
+    {
+      "file": "sample.zh-CN.json",
+      "sha256": "fb89af30e380cde44d50c36dd40760062720c3b728b2368efe4d9ac42ebaafb1",
+      "is_sample": true
+    },
+    {
+      "file": "civ_jobs.json",
+      "sha256": "af49e2ea1dac5846256a230ff4cb725cccb62d8308528ca6248f4d4b69be57c5",
+      "is_sample": false
+    },
+    {
+      "file": "extras.json",
+      "sha256": "f679f07d8720aa92900a6d558d2e8046c2263e445bf5a2fa93c6605c989d3cf9",
+      "is_sample": false
+    },
+    {
+      "file": "general_overlay.json",
+      "sha256": "4f57c2d9c454d5757003361ac7c7dc5a18337cf894aa33eba94b43a3950a3f57",
+      "is_sample": false
+    },
+    {
+      "file": "map_cursor.json",
+      "sha256": "0269869ef097d636df437b7d63b8845f79ef7e45ae2f09d0d1ab1f4c95aa518b",
+      "is_sample": false
+    },
+    {
+      "file": "system_misc.json",
+      "sha256": "f2ea9bac380925b421bafd02dae5a3c8d5c2aee82bc268ca2793d0c0e6453a97",
+      "is_sample": false
+    }
+  ],
+  "base_original": {
+    "resources_assets": {
+      "path": "D:\\steam\\steamapps\\common\\worldbox\\worldbox_Data\\resources.assets",
+      "size": 116472640,
+      "sha256": "ae23bc338c820745a332458aae8006e2d120ef96f2710197adf8eb8d8b3e6ce4"
+    },
+    "assembly_csharp_dll": {
+      "path": "D:\\steam\\steamapps\\common\\worldbox\\worldbox_Data\\Managed\\Assembly-CSharp.dll",
+      "size": 4535296,
+      "sha256": "51d275f0168be2f6ca26341ab292406714e694e0270eafcb25b999d5df6dd69f"
+    }
+  }
+}

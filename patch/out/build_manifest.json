@@ -1,0 +1,2144 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-16T18:27:27.040870+00:00",
+  "game_data": "D:\\steam\\steamapps\\common\\worldbox\\worldbox_Data",
+  "translation_files": [
+    {
+      "file": "sample.zh-CN.json",
+      "sha256": "fb89af30e380cde44d50c36dd40760062720c3b728b2368efe4d9ac42ebaafb1",
+      "is_sample": true
+    },
+    {
+      "file": "civ_jobs.json",
+      "sha256": "af49e2ea1dac5846256a230ff4cb725cccb62d8308528ca6248f4d4b69be57c5",
+      "is_sample": false
+    },
+    {
+      "file": "extras.json",
+      "sha256": "f679f07d8720aa92900a6d558d2e8046c2263e445bf5a2fa93c6605c989d3cf9",
+      "is_sample": false
+    },
+    {
+      "file": "general_overlay.json",
+      "sha256": "4f57c2d9c454d5757003361ac7c7dc5a18337cf894aa33eba94b43a3950a3f57",
+      "is_sample": false
+    },
+    {
+      "file": "map_cursor.json",
+      "sha256": "0269869ef097d636df437b7d63b8845f79ef7e45ae2f09d0d1ab1f4c95aa518b",
+      "is_sample": false
+    },
+    {
+      "file": "system_misc.json",
+      "sha256": "f2ea9bac380925b421bafd02dae5a3c8d5c2aee82bc268ca2793d0c0e6453a97",
+      "is_sample": false
+    }
+  ],
+  "base_original": {
+    "resources_assets": {
+      "path": "D:\\steam\\steamapps\\common\\worldbox\\worldbox_Data\\resources.assets",
+      "size": 116472640,
+      "sha256": "ae23bc338c820745a332458aae8006e2d120ef96f2710197adf8eb8d8b3e6ce4"
+    },
+    "assembly_csharp_dll": {
+      "path": "D:\\steam\\steamapps\\common\\worldbox\\worldbox_Data\\Managed\\Assembly-CSharp.dll",
+      "size": 4535296,
+      "sha256": "51d275f0168be2f6ca26341ab292406714e694e0270eafcb25b999d5df6dd69f"
+    }
+  },
+  "mapping": {
+    "button_count": 145,
+    "static_count": 42,
+    "locale_count": 18,
+    "locale_cz_keys": [
+      "actor",
+      "actor_description",
+      "building",
+      "building_description",
+      "idle_adult",
+      "idle_child",
+      "walk_adult",
+      "walk_child",
+      "swim_adult",
+      "swim_child",
+      "random_kingdom_colors",
+      "random_skin_colors",
+      "change_sex",
+      "unban_all_signals",
+      "clear_all_achievements",
+      "clear_all_progress",
+      "unlock_all_achievements",
+      "unlock_all_progress"
+    ],
+    "buttons": [
+      {
+        "enum_name": "FastSpawn",
+        "translation": "快速生成",
+        "source_file": "general_overlay.json",
+        "section_key": "content_general",
+        "section_index": 1,
+        "order": 1,
+        "prefab_text_id": 230894,
+        "prefab_text": "Fast Spawn"
+      },
+      {
+        "enum_name": "Graphy",
+        "translation": "Graphy",
+        "source_file": "general_overlay.json",
+        "section_key": "content_general",
+        "section_index": 1,
+        "order": 2,
+        "prefab_text_id": 230875,
+        "prefab_text": "Graphy"
+      },
+      {
+        "enum_name": "SonicSpeed",
+        "translation": "超音速",
+        "source_file": "general_overlay.json",
+        "section_key": "content_general",
+        "section_index": 1,
+        "order": 3,
+        "prefab_text_id": 230917,
+        "prefab_text": "Sonic Speed"
+      },
+      {
+        "enum_name": "ShowAmountNearArmy",
+        "translation": "显示军队附近数量",
+        "source_file": "general_overlay.json",
+        "section_key": "content_general",
+        "section_index": 1,
+        "order": 4,
+        "prefab_text_id": 233717,
+        "prefab_text": "Show Amount Near Army"
+      },
+      {
+        "enum_name": "ShowWarriorsCityText",
+        "translation": "显示城市战士文本",
+        "source_file": "general_overlay.json",
+        "section_key": "content_general",
+        "section_index": 1,
+        "order": 5,
+        "prefab_text_id": 248299,
+        "prefab_text": "Show Warriors City Text"
+      },
+      {
+        "enum_name": "ShowCityWeaponsText",
+        "translation": "显示城市武器文本",
+        "source_file": "general_overlay.json",
+        "section_key": "content_general",
+        "section_index": 1,
+        "order": 6,
+        "prefab_text_id": 216174,
+        "prefab_text": "Show City Weapons Text"
+      },
+      {
+        "enum_name": "ShowFoodCityText",
+        "translation": "显示城市食物文本",
+        "source_file": "general_overlay.json",
+        "section_key": "content_general",
+        "section_index": 1,
+        "order": 7,
+        "prefab_text_id": 204950,
+        "prefab_text": "Show Food City Text"
+      },
+      {
+        "enum_name": "RenderBigItems",
+        "translation": "渲染大型物品",
+        "source_file": "general_overlay.json",
+        "section_key": "content_general",
+        "section_index": 1,
+        "order": 8,
+        "prefab_text_id": 248713,
+        "prefab_text": "Render Big Items"
+      },
+      {
+        "enum_name": "RenderFavoriteFoods",
+        "translation": "渲染收藏食物",
+        "source_file": "general_overlay.json",
+        "section_key": "content_general",
+        "section_index": 1,
+        "order": 9,
+        "prefab_text_id": 194687,
+        "prefab_text": "Render Favorite Foods"
+      },
+      {
+        "enum_name": "RenderHoldingResources",
+        "translation": "渲染手持资源",
+        "source_file": "general_overlay.json",
+        "section_key": "content_general",
+        "section_index": 1,
+        "order": 10,
+        "prefab_text_id": 192807,
+        "prefab_text": "Render Holding Resources"
+      },
+      {
+        "enum_name": "BenchAiEnabled",
+        "translation": "AI基准已启用",
+        "source_file": "general_overlay.json",
+        "section_key": "content_general",
+        "section_index": 1,
+        "order": 11,
+        "prefab_text_id": 182709,
+        "prefab_text": "Bench Ai Enabled"
+      },
+      {
+        "enum_name": "OverlayCity",
+        "translation": "叠加显示城市",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_debug_text",
+        "section_index": 2,
+        "order": 1,
+        "prefab_text_id": 253569,
+        "prefab_text": "Overlay City"
+      },
+      {
+        "enum_name": "OverlayKingdom",
+        "translation": "叠加显示王国",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_debug_text",
+        "section_index": 2,
+        "order": 2,
+        "prefab_text_id": 284855,
+        "prefab_text": "Overlay Kingdom"
+      },
+      {
+        "enum_name": "OverlayActorCivs",
+        "translation": "叠加显示文明实体",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_debug_text",
+        "section_index": 2,
+        "order": 3,
+        "prefab_text_id": 271906,
+        "prefab_text": "Overlay Actor Civs"
+      },
+      {
+        "enum_name": "OverlayActorMobs",
+        "translation": "叠加显示生物",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_debug_text",
+        "section_index": 2,
+        "order": 4,
+        "prefab_text_id": 224123,
+        "prefab_text": "Overlay Actor Mobs"
+      },
+      {
+        "enum_name": "OverlayActorGroupLeaderOnly",
+        "translation": "仅叠加显示领袖",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_debug_text",
+        "section_index": 2,
+        "order": 5,
+        "prefab_text_id": 215683,
+        "prefab_text": "Overlay Actor Group Leader Only"
+      },
+      {
+        "enum_name": "OverlayCursorActor",
+        "translation": "叠加显示光标实体",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_debug_text",
+        "section_index": 2,
+        "order": 6,
+        "prefab_text_id": 244026,
+        "prefab_text": "Overlay Cursor Actor"
+      },
+      {
+        "enum_name": "OverlaySoundsActive",
+        "translation": "叠加显示活动音效",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_debug_text",
+        "section_index": 2,
+        "order": 7,
+        "prefab_text_id": 203015,
+        "prefab_text": "Overlay Sounds Active"
+      },
+      {
+        "enum_name": "OverlaySoundsAttached",
+        "translation": "叠加显示附着音效",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_debug_text",
+        "section_index": 2,
+        "order": 8,
+        "prefab_text_id": 257201,
+        "prefab_text": "Overlay Sounds Attached"
+      },
+      {
+        "enum_name": "OverlaySounds",
+        "translation": "叠加显示音效",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_debug_text",
+        "section_index": 2,
+        "order": 9,
+        "prefab_text_id": 222191,
+        "prefab_text": "Overlay Sounds"
+      },
+      {
+        "enum_name": "OverlayBoatTransport",
+        "translation": "叠加显示船只运输",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_debug_text",
+        "section_index": 2,
+        "order": 10,
+        "prefab_text_id": 251352,
+        "prefab_text": "Overlay Boat Transport"
+      },
+      {
+        "enum_name": "OverlayArmies",
+        "translation": "叠加显示军队",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_debug_text",
+        "section_index": 2,
+        "order": 11,
+        "prefab_text_id": 197452,
+        "prefab_text": "Overlay Armies"
+      },
+      {
+        "enum_name": "OverlayActorFavoritesOnly",
+        "translation": "仅叠加显示收藏项",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_debug_text",
+        "section_index": 2,
+        "order": 12,
+        "prefab_text_id": 186202,
+        "prefab_text": "Overlay Actor Favorites Only"
+      },
+      {
+        "enum_name": "OverlayCivBuildings",
+        "translation": "叠加显示文明建筑",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_debug_text",
+        "section_index": 2,
+        "order": 13,
+        "prefab_text_id": 253678,
+        "prefab_text": "Overlay Civ Buildings"
+      },
+      {
+        "enum_name": "OverlayTrees",
+        "translation": "叠加显示树木",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_debug_text",
+        "section_index": 2,
+        "order": 14,
+        "prefab_text_id": 189874,
+        "prefab_text": "Overlay Trees"
+      },
+      {
+        "enum_name": "OverlayPlants",
+        "translation": "叠加显示植物",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_debug_text",
+        "section_index": 2,
+        "order": 15,
+        "prefab_text_id": 214663,
+        "prefab_text": "Overlay Plants"
+      },
+      {
+        "enum_name": "OverlayOtherBuildings",
+        "translation": "叠加显示其他建筑",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_debug_text",
+        "section_index": 2,
+        "order": 16,
+        "prefab_text_id": 191960,
+        "prefab_text": "Overlay Other Buildings"
+      },
+      {
+        "enum_name": "KingdomDrawAttackTarget",
+        "translation": "王国绘制攻击目标",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_arrows",
+        "section_index": 3,
+        "order": 1,
+        "prefab_text_id": 239545,
+        "prefab_text": "Kingdom Draw Attack Target"
+      },
+      {
+        "enum_name": "CivDrawSettleTarget",
+        "translation": "文明绘制定居目标",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_arrows",
+        "section_index": 3,
+        "order": 2,
+        "prefab_text_id": 183039,
+        "prefab_text": "Civ Draw Settle Target"
+      },
+      {
+        "enum_name": "ArrowsOnlyForCursorCities",
+        "translation": "仅光标城市箭头",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_arrows",
+        "section_index": 3,
+        "order": 3,
+        "prefab_text_id": 277517,
+        "prefab_text": "Arrows Only For Cursor Cities"
+      },
+      {
+        "enum_name": "ArrowsUnitsAttackTargets",
+        "translation": "单位攻击目标箭头",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_arrows",
+        "section_index": 3,
+        "order": 4,
+        "prefab_text_id": 197822,
+        "prefab_text": "Arrows Units Attack Targets"
+      },
+      {
+        "enum_name": "ArrowUnitsBehActorTarget",
+        "translation": "单位行为目标箭头",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_arrows",
+        "section_index": 3,
+        "order": 5,
+        "prefab_text_id": 285608,
+        "prefab_text": "Arrow Units Beh Actor Target"
+      },
+      {
+        "enum_name": "ArrowsUnitsNavigationTargets",
+        "translation": "单位导航目标箭头",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_arrows",
+        "section_index": 3,
+        "order": 6,
+        "prefab_text_id": 247775,
+        "prefab_text": "Arrows Units Navigation Targets"
+      },
+      {
+        "enum_name": "ArrowsUnitsPaths",
+        "translation": "单位路径箭头",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_arrows",
+        "section_index": 3,
+        "order": 7,
+        "prefab_text_id": 233441,
+        "prefab_text": "Arrows Units Paths"
+      },
+      {
+        "enum_name": "ArrowsUnitsFavoritesOnly",
+        "translation": "仅收藏单位箭头",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_arrows",
+        "section_index": 3,
+        "order": 8,
+        "prefab_text_id": 200216,
+        "prefab_text": "Arrows Units Favorites Only"
+      },
+      {
+        "enum_name": "ArrowsUnitsNextStepPosition",
+        "translation": "下一步位置箭头",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_arrows",
+        "section_index": 3,
+        "order": 9,
+        "prefab_text_id": 254379,
+        "prefab_text": "Arrows Units Next Step Position"
+      },
+      {
+        "enum_name": "ArrowsUnitsNextStepTile",
+        "translation": "下一步地块箭头",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_arrows",
+        "section_index": 3,
+        "order": 10,
+        "prefab_text_id": 248451,
+        "prefab_text": "Arrows Units Next Step Tile"
+      },
+      {
+        "enum_name": "ArrowsUnitsCurrentPosition",
+        "translation": "单位当前位置箭头",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_arrows",
+        "section_index": 3,
+        "order": 11,
+        "prefab_text_id": 248928,
+        "prefab_text": "Arrows Units Current Position"
+      },
+      {
+        "enum_name": "BoatPassengerLines",
+        "translation": "船只乘客线路",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_arrows",
+        "section_index": 3,
+        "order": 12,
+        "prefab_text_id": 187942,
+        "prefab_text": "Boat Passenger Lines"
+      },
+      {
+        "enum_name": "BuildingResidents",
+        "translation": "建筑居民",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_arrows",
+        "section_index": 3,
+        "order": 13,
+        "prefab_text_id": 280430,
+        "prefab_text": "Building Residents"
+      },
+      {
+        "enum_name": "Lovers",
+        "translation": "爱人",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_arrows",
+        "section_index": 3,
+        "order": 14,
+        "prefab_text_id": 183539,
+        "prefab_text": "Lovers"
+      },
+      {
+        "enum_name": "CivDrawCityClaimZone",
+        "translation": "文明绘制宣称区",
+        "source_file": "general_overlay.json",
+        "section_key": "content_overlay_arrows",
+        "section_index": 3,
+        "order": 15,
+        "prefab_text_id": 276631,
+        "prefab_text": "Civ Draw City Claim Zone"
+      },
+      {
+        "enum_name": "FastCultures",
+        "translation": "文化快速发展",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_cheats",
+        "section_index": 4,
+        "order": 1,
+        "prefab_text_id": 256052,
+        "prefab_text": "Fast Cultures"
+      },
+      {
+        "enum_name": "CityInfiniteResources",
+        "translation": "城市无限资源",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_cheats",
+        "section_index": 4,
+        "order": 2,
+        "prefab_text_id": 185860,
+        "prefab_text": "City Infinite Resources"
+      },
+      {
+        "enum_name": "CityFastConstruction",
+        "translation": "城市快速建造",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_cheats",
+        "section_index": 4,
+        "order": 3,
+        "prefab_text_id": 257658,
+        "prefab_text": "City Fast Construction"
+      },
+      {
+        "enum_name": "CityFastPopGrowth",
+        "translation": "城市人口快速增长",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_cheats",
+        "section_index": 4,
+        "order": 4,
+        "prefab_text_id": 230208,
+        "prefab_text": "City Fast Pop Growth"
+      },
+      {
+        "enum_name": "CityFastZonesGrowth",
+        "translation": "城市快速扩张",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_cheats",
+        "section_index": 4,
+        "order": 5,
+        "prefab_text_id": 271254,
+        "prefab_text": "City Fast Zones Growth"
+      },
+      {
+        "enum_name": "CityFastUpgrades",
+        "translation": "城市快速升级",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_cheats",
+        "section_index": 4,
+        "order": 6,
+        "prefab_text_id": 238107,
+        "prefab_text": "City Fast Upgrades"
+      },
+      {
+        "enum_name": "CityUnlimitedHouses",
+        "translation": "城市无限房屋",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_cheats",
+        "section_index": 4,
+        "order": 7,
+        "prefab_text_id": 241693,
+        "prefab_text": "City Unlimited Houses"
+      },
+      {
+        "enum_name": "CityUnlimitedZoneRange",
+        "translation": "城市无限区域范围",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_cheats",
+        "section_index": 4,
+        "order": 8,
+        "prefab_text_id": 227383,
+        "prefab_text": "City Unlimited Zone Range"
+      },
+      {
+        "enum_name": "UnitsAlwaysFast",
+        "translation": "单位始终高速",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_cheats",
+        "section_index": 4,
+        "order": 9,
+        "prefab_text_id": 237245,
+        "prefab_text": "Units Always Fast"
+      },
+      {
+        "enum_name": "CursorChunk",
+        "translation": "光标区块",
+        "source_file": "map_cursor.json",
+        "section_key": "content_cursor",
+        "section_index": 5,
+        "order": 1,
+        "prefab_text_id": 230890,
+        "prefab_text": "Cursor Chunk"
+      },
+      {
+        "enum_name": "ChunkEdges",
+        "translation": "区块边缘",
+        "source_file": "map_cursor.json",
+        "section_key": "content_cursor",
+        "section_index": 5,
+        "order": 2,
+        "prefab_text_id": 230918,
+        "prefab_text": "Chunk Edges"
+      },
+      {
+        "enum_name": "Region",
+        "translation": "地区",
+        "source_file": "map_cursor.json",
+        "section_key": "content_cursor",
+        "section_index": 5,
+        "order": 3,
+        "prefab_text_id": 230920,
+        "prefab_text": "Region"
+      },
+      {
+        "enum_name": "RegionNeighbours",
+        "translation": "相邻地区",
+        "source_file": "map_cursor.json",
+        "section_key": "content_cursor",
+        "section_index": 5,
+        "order": 4,
+        "prefab_text_id": 230886,
+        "prefab_text": "Region Neighbours"
+      },
+      {
+        "enum_name": "Connections",
+        "translation": "连接",
+        "source_file": "map_cursor.json",
+        "section_key": "content_cursor",
+        "section_index": 5,
+        "order": 5,
+        "prefab_text_id": 230902,
+        "prefab_text": "Connections"
+      },
+      {
+        "enum_name": "PossibleCityReach",
+        "translation": "城市可达范围",
+        "source_file": "map_cursor.json",
+        "section_key": "content_cursor",
+        "section_index": 5,
+        "order": 6,
+        "prefab_text_id": 189850,
+        "prefab_text": "Possible City Reach"
+      },
+      {
+        "enum_name": "ConnectedZones",
+        "translation": "相连区域",
+        "source_file": "map_cursor.json",
+        "section_key": "content_cursor",
+        "section_index": 5,
+        "order": 7,
+        "prefab_text_id": 230445,
+        "prefab_text": "Connected Zones"
+      },
+      {
+        "enum_name": "RenderIslands",
+        "translation": "渲染岛屿",
+        "source_file": "map_cursor.json",
+        "section_key": "content_cursor",
+        "section_index": 5,
+        "order": 8,
+        "prefab_text_id": 210222,
+        "prefab_text": "Render Islands"
+      },
+      {
+        "enum_name": "RenderConnectedIslands",
+        "translation": "渲染相连岛屿",
+        "source_file": "map_cursor.json",
+        "section_key": "content_cursor",
+        "section_index": 5,
+        "order": 9,
+        "prefab_text_id": 286383,
+        "prefab_text": "Render Connected Islands"
+      },
+      {
+        "enum_name": "RenderIslandsTileCorners",
+        "translation": "渲染岛屿地块角",
+        "source_file": "map_cursor.json",
+        "section_key": "content_cursor",
+        "section_index": 5,
+        "order": 10,
+        "prefab_text_id": 220627,
+        "prefab_text": "Render Islands Tile Corners"
+      },
+      {
+        "enum_name": "RenderRegionOutsideRegionCorners",
+        "translation": "渲染地区外围角",
+        "source_file": "map_cursor.json",
+        "section_key": "content_cursor",
+        "section_index": 5,
+        "order": 11,
+        "prefab_text_id": 198385,
+        "prefab_text": "Render Region Outside Region Corners"
+      },
+      {
+        "enum_name": "RenderIslandsInsideRegionCorners",
+        "translation": "渲染地区内岛屿角",
+        "source_file": "map_cursor.json",
+        "section_key": "content_cursor",
+        "section_index": 5,
+        "order": 12,
+        "prefab_text_id": 262124,
+        "prefab_text": "Render Islands Inside Region Corners"
+      },
+      {
+        "enum_name": "RenderMapRegionEdges",
+        "translation": "渲染地图地区边缘",
+        "source_file": "map_cursor.json",
+        "section_key": "content_cursor",
+        "section_index": 5,
+        "order": 13,
+        "prefab_text_id": 204896,
+        "prefab_text": "Render Map Region Edges"
+      },
+      {
+        "enum_name": "RenderIslandCenterRegions",
+        "translation": "渲染岛屿中心地区",
+        "source_file": "map_cursor.json",
+        "section_key": "content_cursor",
+        "section_index": 5,
+        "order": 14,
+        "prefab_text_id": 182343,
+        "prefab_text": "Render Island Center Regions"
+      },
+      {
+        "enum_name": "CursorCityZoneRange",
+        "translation": "光标城市区域范围",
+        "source_file": "map_cursor.json",
+        "section_key": "content_cursor",
+        "section_index": 5,
+        "order": 15,
+        "prefab_text_id": 270927,
+        "prefab_text": "Cursor City Zone Range"
+      },
+      {
+        "enum_name": "CursorEnemyFinderChunks",
+        "translation": "光标寻敌区块",
+        "source_file": "map_cursor.json",
+        "section_key": "content_cursor",
+        "section_index": 5,
+        "order": 16,
+        "prefab_text_id": 240094,
+        "prefab_text": "Cursor Enemy Finder Chunks"
+      },
+      {
+        "enum_name": "PathRegions",
+        "translation": "路径地区",
+        "source_file": "map_cursor.json",
+        "section_key": "content_paths",
+        "section_index": 6,
+        "order": 1,
+        "prefab_text_id": 230896,
+        "prefab_text": "Path Regions"
+      },
+      {
+        "enum_name": "ActivePaths",
+        "translation": "活动路径",
+        "source_file": "map_cursor.json",
+        "section_key": "content_paths",
+        "section_index": 6,
+        "order": 2,
+        "prefab_text_id": 230877,
+        "prefab_text": "Active Paths"
+      },
+      {
+        "enum_name": "LastPath",
+        "translation": "上次路径",
+        "source_file": "map_cursor.json",
+        "section_key": "content_paths",
+        "section_index": 6,
+        "order": 3,
+        "prefab_text_id": 230903,
+        "prefab_text": "Last Path"
+      },
+      {
+        "enum_name": "Chunks",
+        "translation": "区块",
+        "source_file": "map_cursor.json",
+        "section_key": "content_display",
+        "section_index": 7,
+        "order": 1,
+        "prefab_text_id": 230913,
+        "prefab_text": "Chunks"
+      },
+      {
+        "enum_name": "CityZones",
+        "translation": "城市区域",
+        "source_file": "map_cursor.json",
+        "section_key": "content_display",
+        "section_index": 7,
+        "order": 2,
+        "prefab_text_id": 230891,
+        "prefab_text": "City Zones"
+      },
+      {
+        "enum_name": "Buildings",
+        "translation": "建筑",
+        "source_file": "map_cursor.json",
+        "section_key": "content_display",
+        "section_index": 7,
+        "order": 3,
+        "prefab_text_id": 230915,
+        "prefab_text": "Buildings"
+      },
+      {
+        "enum_name": "CityPlaces",
+        "translation": "城市地点",
+        "source_file": "map_cursor.json",
+        "section_key": "content_display",
+        "section_index": 7,
+        "order": 4,
+        "prefab_text_id": 230900,
+        "prefab_text": "City Places"
+      },
+      {
+        "enum_name": "CitySettleCalc",
+        "translation": "城市定居计算",
+        "source_file": "map_cursor.json",
+        "section_key": "content_display",
+        "section_index": 7,
+        "order": 5,
+        "prefab_text_id": 278862,
+        "prefab_text": "City Settle Calc"
+      },
+      {
+        "enum_name": "DisplayUnitTiles",
+        "translation": "显示单位地块",
+        "source_file": "map_cursor.json",
+        "section_key": "content_display",
+        "section_index": 7,
+        "order": 6,
+        "prefab_text_id": 230910,
+        "prefab_text": "Display Unit Tiles"
+      },
+      {
+        "enum_name": "RenderCityDangerZones",
+        "translation": "渲染城市危险区域",
+        "source_file": "map_cursor.json",
+        "section_key": "content_display",
+        "section_index": 7,
+        "order": 7,
+        "prefab_text_id": 248812,
+        "prefab_text": "Render City Danger Zones"
+      },
+      {
+        "enum_name": "RenderCityCenterZones",
+        "translation": "渲染城市中心区域",
+        "source_file": "map_cursor.json",
+        "section_key": "content_display",
+        "section_index": 7,
+        "order": 8,
+        "prefab_text_id": 278650,
+        "prefab_text": "Render City Center Zones"
+      },
+      {
+        "enum_name": "RenderCityFarmPlaces",
+        "translation": "渲染城市农田位置",
+        "source_file": "map_cursor.json",
+        "section_key": "content_display",
+        "section_index": 7,
+        "order": 9,
+        "prefab_text_id": 218918,
+        "prefab_text": "Render City Farm Places"
+      },
+      {
+        "enum_name": "RenderVisibleZones",
+        "translation": "渲染可见区域",
+        "source_file": "map_cursor.json",
+        "section_key": "content_display",
+        "section_index": 7,
+        "order": 10,
+        "prefab_text_id": 232622,
+        "prefab_text": "Render Visible Zones"
+      },
+      {
+        "enum_name": "ChunksDirty",
+        "translation": "变动区块",
+        "source_file": "map_cursor.json",
+        "section_key": "content_dirty",
+        "section_index": 8,
+        "order": 1,
+        "prefab_text_id": 230881,
+        "prefab_text": "Chunks Dirty"
+      },
+      {
+        "enum_name": "ShowMushInfection",
+        "translation": "显示蘑菇感染",
+        "source_file": "system_misc.json",
+        "section_key": "content_random",
+        "section_index": 9,
+        "order": 1,
+        "prefab_text_id": 181400,
+        "prefab_text": "Show Mush Infection"
+      },
+      {
+        "enum_name": "ShowPlagueInfection",
+        "translation": "显示瘟疫感染",
+        "source_file": "system_misc.json",
+        "section_key": "content_random",
+        "section_index": 9,
+        "order": 2,
+        "prefab_text_id": 247178,
+        "prefab_text": "Show Plague Infection"
+      },
+      {
+        "enum_name": "ShowCursed",
+        "translation": "显示诅咒",
+        "source_file": "system_misc.json",
+        "section_key": "content_random",
+        "section_index": 9,
+        "order": 3,
+        "prefab_text_id": 229920,
+        "prefab_text": "Show Cursed"
+      },
+      {
+        "enum_name": "ShowZombieInfection",
+        "translation": "显示丧尸病毒",
+        "source_file": "system_misc.json",
+        "section_key": "content_random",
+        "section_index": 9,
+        "order": 4,
+        "prefab_text_id": 221150,
+        "prefab_text": "Show Zombie Infection"
+      },
+      {
+        "enum_name": "ShowPopulationTotal",
+        "translation": "显示人口总数",
+        "source_file": "system_misc.json",
+        "section_key": "content_random",
+        "section_index": 9,
+        "order": 5,
+        "prefab_text_id": 249499,
+        "prefab_text": "Show Population Total"
+      },
+      {
+        "enum_name": "DeadUnits",
+        "translation": "死亡单位",
+        "source_file": "system_misc.json",
+        "section_key": "content_random",
+        "section_index": 9,
+        "order": 6,
+        "prefab_text_id": 259801,
+        "prefab_text": "Dead Units"
+      },
+      {
+        "enum_name": "CursorUnitAttackRange",
+        "translation": "光标单位攻击范围",
+        "source_file": "system_misc.json",
+        "section_key": "content_random",
+        "section_index": 9,
+        "order": 7,
+        "prefab_text_id": 187560,
+        "prefab_text": "Cursor Unit Attack Range"
+      },
+      {
+        "enum_name": "CursorUnitAttackChunks",
+        "translation": "光标单位攻击区块",
+        "source_file": "system_misc.json",
+        "section_key": "content_random",
+        "section_index": 9,
+        "order": 8,
+        "prefab_text_id": 262680,
+        "prefab_text": "Cursor Unit Attack Chunks"
+      },
+      {
+        "enum_name": "ShowDragonTargetting",
+        "translation": "显示龙的目标",
+        "source_file": "system_misc.json",
+        "section_key": "content_random",
+        "section_index": 9,
+        "order": 9,
+        "prefab_text_id": 191132,
+        "prefab_text": "Show Dragon Targetting"
+      },
+      {
+        "enum_name": "ShowSwimToIslandLogic",
+        "translation": "显示游向岛屿逻辑",
+        "source_file": "system_misc.json",
+        "section_key": "content_random",
+        "section_index": 9,
+        "order": 10,
+        "prefab_text_id": 206535,
+        "prefab_text": "Show Swim To Island Logic"
+      },
+      {
+        "enum_name": "Greg",
+        "translation": "格雷格",
+        "source_file": "system_misc.json",
+        "section_key": "content_greg",
+        "section_index": 10,
+        "order": 1,
+        "prefab_text_id": 274939,
+        "prefab_text": "Greg"
+      },
+      {
+        "enum_name": "ProKing",
+        "translation": "国王职业",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_professions",
+        "section_index": 11,
+        "order": 1,
+        "prefab_text_id": 230887,
+        "prefab_text": "Pro King"
+      },
+      {
+        "enum_name": "ProLeader",
+        "translation": "领主职业",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_professions",
+        "section_index": 11,
+        "order": 2,
+        "prefab_text_id": 230914,
+        "prefab_text": "Pro Leader"
+      },
+      {
+        "enum_name": "ProUnit",
+        "translation": "单位职业",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_professions",
+        "section_index": 11,
+        "order": 3,
+        "prefab_text_id": 230921,
+        "prefab_text": "Pro Unit"
+      },
+      {
+        "enum_name": "ProWarrior",
+        "translation": "战士职业",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_professions",
+        "section_index": 11,
+        "order": 4,
+        "prefab_text_id": 230912,
+        "prefab_text": "Pro Warrior"
+      },
+      {
+        "enum_name": "DrawCitizenJobIcons",
+        "translation": "绘制职业图标",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_jobs",
+        "section_index": 12,
+        "order": 1,
+        "prefab_text_id": 270233,
+        "prefab_text": "Draw Citizen Job Icons"
+      },
+      {
+        "enum_name": "DrawCitizenJobIconsAll",
+        "translation": "绘制全部职业图标",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_jobs",
+        "section_index": 12,
+        "order": 2,
+        "prefab_text_id": 249907,
+        "prefab_text": "Draw Citizen Job Icons All"
+      },
+      {
+        "enum_name": "CitizenJobFireman",
+        "translation": "消防员",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_jobs",
+        "section_index": 12,
+        "order": 3,
+        "prefab_text_id": 230885,
+        "prefab_text": "Citizen Job Fireman"
+      },
+      {
+        "enum_name": "CitizenJobBuilder",
+        "translation": "建筑工",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_jobs",
+        "section_index": 12,
+        "order": 4,
+        "prefab_text_id": 230906,
+        "prefab_text": "Citizen Job Builder"
+      },
+      {
+        "enum_name": "CitizenJobGathererBushes",
+        "translation": "采集灌木",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_jobs",
+        "section_index": 12,
+        "order": 5,
+        "prefab_text_id": 230876,
+        "prefab_text": "Citizen Job Gatherer Bushes"
+      },
+      {
+        "enum_name": "CitizenJobGathererHerbs",
+        "translation": "采集香草",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_jobs",
+        "section_index": 12,
+        "order": 6,
+        "prefab_text_id": 230884,
+        "prefab_text": "Citizen Job Gatherer Herbs"
+      },
+      {
+        "enum_name": "CitizenJobFarmer",
+        "translation": "农民",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_jobs",
+        "section_index": 12,
+        "order": 7,
+        "prefab_text_id": 230907,
+        "prefab_text": "Citizen Job Farmer"
+      },
+      {
+        "enum_name": "CitizenJobHunter",
+        "translation": "猎人",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_jobs",
+        "section_index": 12,
+        "order": 8,
+        "prefab_text_id": 230909,
+        "prefab_text": "Citizen Job Hunter"
+      },
+      {
+        "enum_name": "CitizenJobWoodcutter",
+        "translation": "伐木工",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_jobs",
+        "section_index": 12,
+        "order": 9,
+        "prefab_text_id": 230878,
+        "prefab_text": "Citizen Job Woodcutter"
+      },
+      {
+        "enum_name": "CitizenJobMiner",
+        "translation": "矿工",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_jobs",
+        "section_index": 12,
+        "order": 10,
+        "prefab_text_id": 230897,
+        "prefab_text": "Citizen Job Miner"
+      },
+      {
+        "enum_name": "CitizenJobMinerDeposit",
+        "translation": "矿床开采",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_jobs",
+        "section_index": 12,
+        "order": 11,
+        "prefab_text_id": 230883,
+        "prefab_text": "Citizen Job Miner Deposit"
+      },
+      {
+        "enum_name": "CitizenJobRoadBuilder",
+        "translation": "筑路工",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_jobs",
+        "section_index": 12,
+        "order": 12,
+        "prefab_text_id": 230882,
+        "prefab_text": "Citizen Job Road Builder"
+      },
+      {
+        "enum_name": "CitizenJobCleaner",
+        "translation": "清洁工",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_jobs",
+        "section_index": 12,
+        "order": 13,
+        "prefab_text_id": 240062,
+        "prefab_text": "Citizen Job Cleaner"
+      },
+      {
+        "enum_name": "CitizenJobAttacker",
+        "translation": "攻击者",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_unit_jobs",
+        "section_index": 12,
+        "order": 14,
+        "prefab_text_id": 250072,
+        "prefab_text": "Citizen Job Attacker"
+      },
+      {
+        "enum_name": "UnitsInside",
+        "translation": "建筑内单位",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_highlight_other",
+        "section_index": 13,
+        "order": 1,
+        "prefab_text_id": 230892,
+        "prefab_text": "Units Inside"
+      },
+      {
+        "enum_name": "TargetedBy",
+        "translation": "被瞄准目标",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_highlight_other",
+        "section_index": 13,
+        "order": 2,
+        "prefab_text_id": 230905,
+        "prefab_text": "Targeted By"
+      },
+      {
+        "enum_name": "UnitKingdoms",
+        "translation": "单位所属王国",
+        "source_file": "civ_jobs.json",
+        "section_key": "content_highlight_other",
+        "section_index": 13,
+        "order": 3,
+        "prefab_text_id": 230898,
+        "prefab_text": "Unit Kingdoms"
+      },
+      {
+        "enum_name": "DisablePremium",
+        "translation": "禁用高级版",
+        "source_file": "system_misc.json",
+        "section_key": "content_mobile",
+        "section_index": 14,
+        "order": 1,
+        "prefab_text_id": 254012,
+        "prefab_text": "Disable Premium"
+      },
+      {
+        "enum_name": "SystemUnitPathfinding",
+        "translation": "单位寻路",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 1,
+        "prefab_text_id": 230904,
+        "prefab_text": "System Unit Pathfinding"
+      },
+      {
+        "enum_name": "SystemZoneGrowth",
+        "translation": "区域成长",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 2,
+        "prefab_text_id": 230893,
+        "prefab_text": "System Zone Growth"
+      },
+      {
+        "enum_name": "SystemBuildTick",
+        "translation": "建造更新",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 3,
+        "prefab_text_id": 230874,
+        "prefab_text": "System Build Tick"
+      },
+      {
+        "enum_name": "SystemCityPlaceFinder",
+        "translation": "城市选址",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 4,
+        "prefab_text_id": 230901,
+        "prefab_text": "System City Place Finder"
+      },
+      {
+        "enum_name": "SystemWorldBehaviours",
+        "translation": "世界行为",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 5,
+        "prefab_text_id": 230899,
+        "prefab_text": "System World Behaviours"
+      },
+      {
+        "enum_name": "SystemProduceNewCitizens",
+        "translation": "产生新市民",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 6,
+        "prefab_text_id": 230916,
+        "prefab_text": "System Produce New Citizens"
+      },
+      {
+        "enum_name": "SystemCheckUnitAction",
+        "translation": "检查单位行为",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 7,
+        "prefab_text_id": 230879,
+        "prefab_text": "System Check Unit Action"
+      },
+      {
+        "enum_name": "SystemRedrawMap",
+        "translation": "重绘地图",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 8,
+        "prefab_text_id": 230895,
+        "prefab_text": "System Redraw Map"
+      },
+      {
+        "enum_name": "SystemUpdateUnits",
+        "translation": "更新单位",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 9,
+        "prefab_text_id": 230888,
+        "prefab_text": "System Update Units"
+      },
+      {
+        "enum_name": "SystemUpdateBuildings",
+        "translation": "更新建筑",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 10,
+        "prefab_text_id": 230908,
+        "prefab_text": "System Update Buildings"
+      },
+      {
+        "enum_name": "SystemUpdateCities",
+        "translation": "更新城市",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 11,
+        "prefab_text_id": 230873,
+        "prefab_text": "System Update Cities"
+      },
+      {
+        "enum_name": "SystemCityTasks",
+        "translation": "城市任务",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 12,
+        "prefab_text_id": 230911,
+        "prefab_text": "System City Tasks"
+      },
+      {
+        "enum_name": "SystemUpdateDirtyChunks",
+        "translation": "更新变动区块",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 13,
+        "prefab_text_id": 230889,
+        "prefab_text": "System Update Dirty Chunks"
+      },
+      {
+        "enum_name": "UseGlobalPathLock",
+        "translation": "使用全局路径锁",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 14,
+        "prefab_text_id": 230880,
+        "prefab_text": "Use Global Path Lock"
+      },
+      {
+        "enum_name": "SystemCheckGoodForBoat",
+        "translation": "检查适航性",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 15,
+        "prefab_text_id": 199985,
+        "prefab_text": "System Check Good For Boat"
+      },
+      {
+        "enum_name": "SystemSplitAstar",
+        "translation": "拆分A*寻路",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 16,
+        "prefab_text_id": 222582,
+        "prefab_text": "System Split Astar"
+      },
+      {
+        "enum_name": "UseCacheForRegionPath",
+        "translation": "使用地区路径缓存",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 17,
+        "prefab_text_id": 240595,
+        "prefab_text": "Use Cache For Region Path"
+      },
+      {
+        "enum_name": "ParallelJobsUpdater",
+        "translation": "并行作业更新器",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 18,
+        "prefab_text_id": 222087,
+        "prefab_text": "Parallel Jobs Updater"
+      },
+      {
+        "enum_name": "ParallelChunks",
+        "translation": "并行区块",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 19,
+        "prefab_text_id": 213567,
+        "prefab_text": "Parallel Chunks"
+      },
+      {
+        "enum_name": "ChunkBatches",
+        "translation": "区块批次",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 20,
+        "prefab_text_id": 216488,
+        "prefab_text": "Chunk Batches"
+      },
+      {
+        "enum_name": "ScaleEffectEnabled",
+        "translation": "缩放效果已启用",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 21,
+        "prefab_text_id": 238155,
+        "prefab_text": "Scale Effect Enabled"
+      },
+      {
+        "enum_name": "UseCameraAspect",
+        "translation": "使用相机宽高比",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 22,
+        "prefab_text_id": 190408,
+        "prefab_text": "Use Camera Aspect"
+      },
+      {
+        "enum_name": "AddJobManagerSkips",
+        "translation": "添加职业管理跳过",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 23,
+        "prefab_text_id": 254209,
+        "prefab_text": "Add Job Manager Skips"
+      },
+      {
+        "enum_name": "MakeUnitsFollowCursor",
+        "translation": "让单位跟随光标",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 24,
+        "prefab_text_id": 278935,
+        "prefab_text": "Make Units Follow Cursor"
+      },
+      {
+        "enum_name": "DrawBadLinksDiag",
+        "translation": "绘制错误链接诊断",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 25,
+        "prefab_text_id": 221098,
+        "prefab_text": "Draw Bad Links Diag"
+      },
+      {
+        "enum_name": "DebugIdleSounds",
+        "translation": "调试闲置音效",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 26,
+        "prefab_text_id": 238715,
+        "prefab_text": "Debug Idle Sounds"
+      },
+      {
+        "enum_name": "PauseOnStart",
+        "translation": "启动时暂停",
+        "source_file": "system_misc.json",
+        "section_key": "content_system",
+        "section_index": 15,
+        "order": 27,
+        "prefab_text_id": 266088,
+        "prefab_text": "Pause On Start"
+      },
+      {
+        "enum_name": "ArtForceSkinLeader",
+        "translation": "强制领袖皮肤",
+        "source_file": "system_misc.json",
+        "section_key": "content_art",
+        "section_index": null,
+        "order": 1,
+        "prefab_text_id": 249176,
+        "prefab_text": "Art Force Skin Leader"
+      },
+      {
+        "enum_name": "ArtForceSkinKing",
+        "translation": "强制国王皮肤",
+        "source_file": "system_misc.json",
+        "section_key": "content_art",
+        "section_index": null,
+        "order": 2,
+        "prefab_text_id": 284736,
+        "prefab_text": "Art Force Skin King"
+      },
+      {
+        "enum_name": "ArtForceSkinWarrior",
+        "translation": "强制战士皮肤",
+        "source_file": "system_misc.json",
+        "section_key": "content_art",
+        "section_index": null,
+        "order": 3,
+        "prefab_text_id": 216239,
+        "prefab_text": "Art Force Skin Warrior"
+      },
+      {
+        "enum_name": "ArtForceSkinBaby",
+        "translation": "强制婴儿皮肤",
+        "source_file": "system_misc.json",
+        "section_key": "content_art",
+        "section_index": null,
+        "order": 4,
+        "prefab_text_id": 270860,
+        "prefab_text": "Art Force Skin Baby"
+      }
+    ],
+    "static": [
+      {
+        "text_id": 244882,
+        "semantic_id": "static.244882",
+        "role": "template_placeholder",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_actors/actor_element_place (1)/actor_1/BG_TITLE/TitleBG/TEXT_TITLE",
+        "old": "Actor #1",
+        "new": "实体#1",
+        "source_file": "extras.json"
+      },
+      {
+        "text_id": 272457,
+        "semantic_id": "section.content_actors.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_actors/actor_element_place (2)/actor_1/BG_TITLE/TitleBG/TEXT_TITLE",
+        "old": "Actor #1",
+        "new": "实体#1",
+        "source_file": "civ_jobs.json"
+      },
+      {
+        "text_id": 254900,
+        "semantic_id": "static.254900",
+        "role": "template_placeholder",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_actors/actor_element_place (3)/actor_1/BG_TITLE/TitleBG/TEXT_TITLE",
+        "old": "Actor #1",
+        "new": "实体#1",
+        "source_file": "extras.json"
+      },
+      {
+        "text_id": 224618,
+        "semantic_id": "static.224618",
+        "role": "template_placeholder",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_actors/actor_element_place (4)/actor_1/BG_TITLE/TitleBG/TEXT_TITLE",
+        "old": "Actor #1",
+        "new": "实体#1",
+        "source_file": "extras.json"
+      },
+      {
+        "text_id": 222144,
+        "semantic_id": "static.222144",
+        "role": "template_placeholder",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_actors/actor_element_place/actor_1/BG_TITLE/TitleBG/TEXT_TITLE",
+        "old": "Actor #1",
+        "new": "实体#1",
+        "source_file": "extras.json"
+      },
+      {
+        "text_id": 241943,
+        "semantic_id": "section.content_art.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_art/TitleBG/TEXT_TITLE",
+        "old": "Art Stuff\nPENGUIN ZONE",
+        "new": "美术内容\n企鹅区",
+        "source_file": "system_misc.json"
+      },
+      {
+        "text_id": 282495,
+        "semantic_id": "autotester.Text.282495",
+        "role": "legacy_autotester_label",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/auto_play/Text",
+        "old": "Auto Play",
+        "new": "自动游玩",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 203396,
+        "semantic_id": "autotester.Text.203396",
+        "role": "legacy_autotester_label",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/destroy_sim_objects/Text",
+        "old": "Destroy Sim Objects",
+        "new": "销毁模拟对象",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 253442,
+        "semantic_id": "autotester.Text.253442",
+        "role": "legacy_autotester_label",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_chart_windows/Text",
+        "old": "Test Chart Windows",
+        "new": "测试图表窗口",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 181577,
+        "semantic_id": "autotester.Text.181577",
+        "role": "legacy_autotester_label",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_gene_editor/Text",
+        "old": "Test Gene Editor",
+        "new": "测试基因编辑器",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 255670,
+        "semantic_id": "autotester.Text.255670",
+        "role": "legacy_autotester_label",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_gene_editor/Text",
+        "old": "Test Gene Editor",
+        "new": "测试基因编辑器",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 247109,
+        "semantic_id": "autotester.Text.247109",
+        "role": "legacy_autotester_label",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_meta_windows/Text",
+        "old": "Test Meta Windows",
+        "new": "测试元对象窗口",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 271699,
+        "semantic_id": "autotester.Text.271699",
+        "role": "legacy_autotester_label",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_multi_chart/Text",
+        "old": "Test Multi Chart",
+        "new": "测试多图表",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 263041,
+        "semantic_id": "autotester.Text.263041",
+        "role": "legacy_autotester_label",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_random_power/Text",
+        "old": "Test Random Power",
+        "new": "测试随机权能",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 284408,
+        "semantic_id": "autotester.Text.284408",
+        "role": "legacy_autotester_label",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_spawn_buildings/Text",
+        "old": "Test Spawn Buildings",
+        "new": "测试生成建筑",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 218498,
+        "semantic_id": "autotester.Text.218498",
+        "role": "legacy_autotester_label",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_spawn_units/Text",
+        "old": "Test Spawn Units",
+        "new": "测试生成单位",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 230603,
+        "semantic_id": "autotester.Text.230603",
+        "role": "legacy_autotester_label",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_unit_selection/Text",
+        "old": "Test Unit Selection",
+        "new": "测试单位选择",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 230462,
+        "semantic_id": "autotester.Text.230462",
+        "role": "legacy_autotester_label",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_windows/Text",
+        "old": "Test Windows",
+        "new": "测试窗口",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 265123,
+        "semantic_id": "autotester.Text.265123",
+        "role": "legacy_autotester_label",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_windows_tooltips/Text",
+        "old": "Test Windows Tooltips",
+        "new": "测试窗口工具提示",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 251632,
+        "semantic_id": "autotester.Text.251632",
+        "role": "legacy_autotester_label",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_world_change/Text",
+        "old": "Test World Change",
+        "new": "测试世界变化",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 227825,
+        "semantic_id": "autotester.Text.227825",
+        "role": "legacy_autotester_label",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_world_lava/Text",
+        "old": "Test World Lava",
+        "new": "测试世界熔岩",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 276909,
+        "semantic_id": "autotester.Text.276909",
+        "role": "legacy_autotester_label",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/Grid/test_world_pit/Text",
+        "old": "Test World Pit",
+        "new": "测试世界坑洞",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 193700,
+        "semantic_id": "section.content_autotester.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_autotester/TitleBG/TEXT_TITLE",
+        "old": "Autotester",
+        "new": "自动检测程序",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 270659,
+        "semantic_id": "section.content_buildings.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_buildings/building_element_place (1)/debug_building_element/BG_TITLE/TitleBG/TEXT_TITLE",
+        "old": "Building #1",
+        "new": "建筑#1",
+        "source_file": "civ_jobs.json"
+      },
+      {
+        "text_id": 219611,
+        "semantic_id": "static.219611",
+        "role": "template_placeholder",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_buildings/building_element_place/debug_building_element/BG_TITLE/TitleBG/TEXT_TITLE",
+        "old": "Building #1",
+        "new": "建筑#1",
+        "source_file": "extras.json"
+      },
+      {
+        "text_id": 265409,
+        "semantic_id": "section.content_catch.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_catch",
+        "old": "Can't catch them all \n¯\\_(ツ)_/¯",
+        "new": "一个都抓不到\n¯\\_(ツ)_/¯",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 184692,
+        "semantic_id": "section.content_cheats.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_cheats/TitleBG/TEXT_TITLE",
+        "old": "Civ Cheats for debug/testing\ngame mechanics/balance breaking stuff. Some City+ stuff will\n seriously break civ logic for unexpected weird behaviour",
+        "new": "文明作弊，用于调试/测试\n会破坏游戏机制/平衡的内容。部分城市相关内容会\n严重破坏文明逻辑，导致意想不到的怪异行为",
+        "source_file": "civ_jobs.json"
+      },
+      {
+        "text_id": 266314,
+        "semantic_id": "section.content_cursor.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_cursor/TitleBG/TEXT_TITLE",
+        "old": "Cursor Highlight\nHighlight zones/regions/chunks",
+        "new": "光标高亮\n高亮显示区域/地区/区块",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 271038,
+        "semantic_id": "section.content_dirty.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_dirty/TitleBG/TEXT_TITLE",
+        "old": "Dirty\nvisualize what just updated",
+        "new": "有变动\n可视化刚刚更新的内容",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 277882,
+        "semantic_id": "section.content_display.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_display/TitleBG/TEXT_TITLE",
+        "old": "Display Map Overlay\nLaggy",
+        "new": "显示地图叠加层\n卡顿",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 190746,
+        "semantic_id": "section.content_general.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_general/TitleBG/TEXT_TITLE",
+        "old": "General\nfor general things",
+        "new": "一般\n一般事项",
+        "source_file": "general_overlay.json"
+      },
+      {
+        "text_id": 272801,
+        "semantic_id": "section.content_greg.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_greg/TitleBG/TEXT_TITLE",
+        "old": "Greg\nDon't press this ever. Greg",
+        "new": "格雷格\n千万别按。格雷格",
+        "source_file": "system_misc.json"
+      },
+      {
+        "text_id": 220935,
+        "semantic_id": "section.content_highlight_other.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_highlight_other/TitleBG/TEXT_TITLE",
+        "old": "Highlight Other Stuff\nand things",
+        "new": "高亮显示其他内容\n之类的",
+        "source_file": "civ_jobs.json"
+      },
+      {
+        "text_id": 215397,
+        "semantic_id": "section.content_mobile.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_mobile/TitleBG/TEXT_TITLE",
+        "old": "Mobile - it won't remove your purchase\nRestart the game to get it back",
+        "new": "移动端——不会移除你的购买内容\n重启游戏即可恢复",
+        "source_file": "system_misc.json"
+      },
+      {
+        "text_id": 289371,
+        "semantic_id": "section.content_overlay_arrows.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_overlay_arrows/TitleBG/TEXT_TITLE",
+        "old": "Arrows\nShows what civs and units are up to\nSome options can be laggy if many units are visible",
+        "new": "箭头\n显示文明与单位的动向\n单位较多时，部分选项可能会卡顿",
+        "source_file": "general_overlay.json"
+      },
+      {
+        "text_id": 264037,
+        "semantic_id": "section.content_overlay_debug_text.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_overlay_debug_text/TitleBG/TEXT_TITLE",
+        "old": "Overlay Debug Text\nUseful info for finding what's wrong with AI",
+        "new": "叠加调试文本\n排查AI问题的实用信息",
+        "source_file": "general_overlay.json"
+      },
+      {
+        "text_id": 181045,
+        "semantic_id": "section.content_paths.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_paths/TitleBG/TEXT_TITLE",
+        "old": "Paths\nVisualize pathfinding. Very laggy",
+        "new": "路径\n可视化寻路。非常卡顿",
+        "source_file": "map_cursor.json"
+      },
+      {
+        "text_id": 221293,
+        "semantic_id": "section.content_random.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_random/TitleBG/TEXT_TITLE",
+        "old": "other stuff\nand things",
+        "new": "其他内容\n之类的",
+        "source_file": "system_misc.json"
+      },
+      {
+        "text_id": 284853,
+        "semantic_id": "section.content_system.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_system/TitleBG/TEXT_TITLE",
+        "old": "System - AKA SUStem\ncould mess your game and crash it. We use it for finding bugs. \nBetter move along",
+        "new": "系统——又名 SUStem\n可能弄坏游戏导致崩溃。我们用它排查问题。\n最好别碰",
+        "source_file": "system_misc.json"
+      },
+      {
+        "text_id": 211475,
+        "semantic_id": "section.content_unit_jobs.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_unit_jobs/TitleBG/TEXT_TITLE",
+        "old": "Draw Unit Citizen Jobs\nWITH ICONS",
+        "new": "绘制单位市民职业\n用图标显示！",
+        "source_file": "civ_jobs.json"
+      },
+      {
+        "text_id": 184411,
+        "semantic_id": "section.content_unit_professions.title",
+        "role": "section_title",
+        "path": "debug/Background/Scroll View/Viewport/Content/content_unit_professions/TitleBG/TEXT_TITLE",
+        "old": "Highlight Unit Professions\nWITH PIXELS",
+        "new": "高亮显示单位职业\n用方块标出！",
+        "source_file": "civ_jobs.json"
+      },
+      {
+        "text_id": 216448,
+        "semantic_id": "panel.title",
+        "role": "panel_title",
+        "path": "debug/Background/Title",
+        "old": "Debug Tools",
+        "new": "调试工具",
+        "source_file": "general_overlay.json"
+      }
+    ],
+    "locale": [
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "actor",
+        "translation": "实体",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "actor_description",
+        "translation": "打开此实体的调试窗口",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "building",
+        "translation": "建筑",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "building_description",
+        "translation": "打开此建筑的调试窗口",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "idle_adult",
+        "translation": "待机(成年)",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "idle_child",
+        "translation": "待机(幼年)",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "walk_adult",
+        "translation": "行走(成年)",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "walk_child",
+        "translation": "行走(幼年)",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "swim_adult",
+        "translation": "游泳(成年)",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "swim_child",
+        "translation": "游泳(幼年)",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "random_kingdom_colors",
+        "translation": "随机王国颜色",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "random_skin_colors",
+        "translation": "随机皮肤颜色",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "change_sex",
+        "translation": "切换性别",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "unban_all_signals",
+        "translation": "解封全部信号",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "clear_all_achievements",
+        "translation": "清除全部成就",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "clear_all_progress",
+        "translation": "清除全部进度",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "unlock_all_achievements",
+        "translation": "解锁全部成就",
+        "source_file": "extras.json"
+      },
+      {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "key": "unlock_all_progress",
+        "translation": "解锁全部进度",
+        "source_file": "extras.json"
+      }
+    ],
+    "warnings": [],
+    "override_log": [
+      "override button FastSpawn: '快速生成' (sample.zh-CN.json) -> '快速生成' (general_overlay.json)",
+      "override button Graphy: 'Graphy 性能图表' (sample.zh-CN.json) -> 'Graphy' (general_overlay.json)",
+      "override button SonicSpeed: '音速模式' (sample.zh-CN.json) -> '超音速' (general_overlay.json)",
+      "override button ShowAmountNearArmy: '显示军队数量' (sample.zh-CN.json) -> '显示军队附近数量' (general_overlay.json)",
+      "override button RenderBigItems: '渲染大型物品' (sample.zh-CN.json) -> '渲染大型物品' (general_overlay.json)",
+      "override static 190746: '通用\\n通用设置（样例）' (sample.zh-CN.json) -> '一般\\n一般事项' (general_overlay.json)",
+      "override static 264037: '覆盖层调试文字\\n寻找 AI 问题成因的实用信息（样例）' (sample.zh-CN.json) -> '叠加调试文本\\n排查AI问题的实用信息' (general_overlay.json)"
+    ]
+  },
+  "outputs": {
+    "resources_assets": {
+      "path": "D:\\DS Bot\\worldbox-debug-cn\\patch\\out\\resources.assets",
+      "size": 116473392,
+      "sha256": "afe9c678f52d11d893ae91fcacddc3a7e0d0493671c38b875d29abb597baab7a"
+    },
+    "assembly_csharp_dll": {
+      "path": "D:\\DS Bot\\worldbox-debug-cn\\patch\\out\\Assembly-CSharp.dll",
+      "size": 4526080,
+      "sha256": "9595622956d6493283283f46f58744f9a311239e66da55574c9665beb4b0d9d2"
+    },
+    "button_map_tsv": {
+      "path": "D:\\DS Bot\\worldbox-debug-cn\\patch\\out\\button_map.tsv",
+      "sha256": "9600b757d39c43321baf7594b10f216c8165133803108710837e459784a6f09a"
+    },
+    "static_map_json": {
+      "path": "D:\\DS Bot\\worldbox-debug-cn\\patch\\out\\static_map.json",
+      "sha256": "2c90ad369491adaded41348f033b5a88ebc24e39b854626f9fe4a7cedbba3a2a"
+    },
+    "locale_cz_map_json": {
+      "path": "D:\\DS Bot\\worldbox-debug-cn\\patch\\out\\locale_cz_map.json",
+      "sha256": "bf34082b9ec0e3a2cc460161856d151fe9b7cf1b88d415675b971b2687c00b79"
+    }
+  },
+  "verification": {
+    "dll": {
+      "ildump_original_ok": true,
+      "ildump_patched_ok": true,
+      "awake_unchanged": true,
+      "awake_contains_enum_parse": true,
+      "start_original_no_helper": true,
+      "start_has_helper_call": true,
+      "start_helper_before_set_text": true,
+      "ildump_helper_ok": true,
+      "runtime_helper_smoke_ok": true
+    },
+    "runtime_helper_output": "OK: runtime helper returned 145 translated names; unmapped/empty/null fallbacks preserved",
+    "assets": {
+      "ok": true,
+      "object_count": 290154,
+      "object_diff_count": 43,
+      "expected_diff_count": 43,
+      "diff_count_matches": true,
+      "static_changed_count": 42,
+      "unexpected_diff_count": 0,
+      "readback_all_ok": true,
+      "file_size_delta": 752,
+      "metadata_size_delta": 0,
+      "data_offset_delta": 0,
+      "locale": {
+        "language": "cz",
+        "resource_path": "locales/cz/debug",
+        "path_id": 9881,
+        "container_file_id": 4,
+        "container_external": "resources.assets",
+        "textasset_name": "debug",
+        "json_valid": true,
+        "added_count": 18,
+        "added_keys": [
+          "actor",
+          "actor_description",
+          "building",
+          "building_description",
+          "idle_adult",
+          "idle_child",
+          "walk_adult",
+          "walk_child",
+          "swim_adult",
+          "swim_child",
+          "random_kingdom_colors",
+          "random_skin_colors",
+          "change_sex",
+          "unban_all_signals",
+          "clear_all_achievements",
+          "clear_all_progress",
+          "unlock_all_achievements",
+          "unlock_all_progress"
+        ],
+        "original_key_count": 39,
+        "final_key_count": 57,
+        "original_keys_order_preserved": true,
+        "appended_order_matches": true,
+        "appended_values_ok": true,
+        "count_ok": true,
+        "collisions_with_original": [],
+        "script_chars_before": 1285,
+        "script_chars_after": 1829,
+        "english_debug": {
+          "resource_path": "locales/en/debug",
+          "path_id": 10813,
+          "file_id": 4,
+          "external": "resources.assets",
+          "unchanged": true,
+          "m_Name": "debug"
+        }
+      }
+    },
+    "ildump_patched_start": "  METHOD Void Start()\n  IL_0000: ldarg.0 \n  IL_0001: ldfld UiDebugButton.text\n  IL_0006: ldarg.0 \n  IL_0007: call UnityEngine.Component.get_transform\n  IL_000C: callvirt UnityEngine.Component.get_gameObject\n  IL_0011: callvirt UnityEngine.Object.get_name\n  IL_0016: call DebugToolsI18n.GetDisplayName\n  IL_001B: callvirt UnityEngine.UI.Text.set_text\n  IL_0020: ldarg.0 \n  IL_0021: call UiDebugButton.checkButtonGraphics\n  IL_0026: ret",
+    "ildump_awake_unchanged": true
+  }
+}

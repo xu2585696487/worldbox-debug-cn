@@ -1,0 +1,142 @@
+TYPE UiDebugButton
+  base: UnityEngine.MonoBehaviour
+  FIELD Sprite button_on
+  FIELD Sprite button_off
+  FIELD Text text
+  FIELD Image iconOn
+  FIELD Button button
+  FIELD DebugOption _debug_option
+  CTOR()
+  IL_0000: ldarg.0 
+  IL_0001: call UnityEngine.MonoBehaviour..ctor
+  IL_0006: ret 
+
+  METHOD Void Awake()
+  IL_0000: ldarg.0 
+  IL_0001: call UnityEngine.Component.get_gameObject
+  IL_0006: callvirt UnityEngine.GameObject.get_transform
+  IL_000B: callvirt UnityEngine.Object.get_name
+  IL_0010: stloc.0 
+  IL_0011: ldarg.0 
+  IL_0012: ldtoken DebugOption
+  IL_0017: call System.Type.GetTypeFromHandle
+  IL_001C: ldloc.0 
+  IL_001D: call System.Enum.Parse
+  IL_0022: unbox.any DebugOption
+  IL_0027: stfld UiDebugButton._debug_option
+  IL_002C: leave.s IL_0041
+  IL_002E: pop 
+  IL_002F: ldstr "THERE'S NO DEBUG OPTION CALLED "
+  IL_0034: ldloc.0 
+  IL_0035: call System.String.Concat
+  IL_003A: call UnityEngine.Debug.LogError
+  IL_003F: rethrow 
+  IL_0041: ldarg.0 
+  IL_0042: ldfld UiDebugButton.button
+  IL_0047: callvirt UnityEngine.UI.Button.get_onClick
+  IL_004C: ldarg.0 
+  IL_004D: ldftn UiDebugButton.click
+  IL_0053: newobj UnityEngine.Events.UnityAction..ctor
+  IL_0058: callvirt UnityEngine.Events.UnityEvent.AddListener
+  IL_005D: ret 
+
+  METHOD Void Start()
+  IL_0000: ldarg.0 
+  IL_0001: ldfld UiDebugButton.text
+  IL_0006: ldarg.0 
+  IL_0007: call UnityEngine.Component.get_transform
+  IL_000C: callvirt UnityEngine.Component.get_gameObject
+  IL_0011: callvirt UnityEngine.Object.get_name
+  IL_0016: callvirt UnityEngine.UI.Text.set_text
+  IL_001B: ldarg.0 
+  IL_001C: call UiDebugButton.checkButtonGraphics
+  IL_0021: ret 
+
+  METHOD Void OnEnable()
+  IL_0000: ldarg.0 
+  IL_0001: call UiDebugButton.checkButtonGraphics
+  IL_0006: ret 
+
+  METHOD Void OnValidate()
+  IL_0000: ldarg.0 
+  IL_0001: call UnityEngine.Component.get_gameObject
+  IL_0006: callvirt UnityEngine.GameObject.get_transform
+  IL_000B: callvirt UnityEngine.Object.get_name
+  IL_0010: ldstr ""
+  IL_0015: stloc.0 
+  IL_0016: ldc.i4.0 
+  IL_0017: stloc.1 
+  IL_0018: stloc.2 
+  IL_0019: ldc.i4.0 
+  IL_001A: stloc.3 
+  IL_001B: br.s IL_0064
+  IL_001D: ldloc.2 
+  IL_001E: ldloc.3 
+  IL_001F: callvirt System.String.get_Chars
+  IL_0024: stloc.s 4
+  IL_0026: ldloc.1 
+  IL_0027: brtrue.s IL_0039
+  IL_0029: ldloc.0 
+  IL_002A: ldloca.s 4
+  IL_002C: call System.Char.ToString
+  IL_0031: call System.String.Concat
+  IL_0036: stloc.0 
+  IL_0037: br.s IL_005C
+  IL_0039: ldloc.s 4
+  IL_003B: call System.Char.IsUpper
+  IL_0040: brfalse.s IL_004E
+  IL_0042: ldloc.0 
+  IL_0043: ldstr " "
+  IL_0048: call System.String.Concat
+  IL_004D: stloc.0 
+  IL_004E: ldloc.0 
+  IL_004F: ldloca.s 4
+  IL_0051: call System.Char.ToString
+  IL_0056: call System.String.Concat
+  IL_005B: stloc.0 
+  IL_005C: ldloc.1 
+  IL_005D: ldc.i4.1 
+  IL_005E: add 
+  IL_005F: stloc.1 
+  IL_0060: ldloc.3 
+  IL_0061: ldc.i4.1 
+  IL_0062: add 
+  IL_0063: stloc.3 
+  IL_0064: ldloc.3 
+  IL_0065: ldloc.2 
+  IL_0066: callvirt System.String.get_Length
+  IL_006B: blt.s IL_001D
+  IL_006D: ldarg.0 
+  IL_006E: ldfld UiDebugButton.text
+  IL_0073: ldloc.0 
+  IL_0074: callvirt UnityEngine.UI.Text.set_text
+  IL_0079: ret 
+
+  METHOD Void click()
+  IL_0000: ldarg.0 
+  IL_0001: ldfld UiDebugButton._debug_option
+  IL_0006: call DebugConfig.switchOption
+  IL_000B: ldarg.0 
+  IL_000C: call UiDebugButton.checkButtonGraphics
+  IL_0011: ret 
+
+  METHOD Void checkButtonGraphics()
+  IL_0000: ldarg.0 
+  IL_0001: ldfld UiDebugButton._debug_option
+  IL_0006: call DebugConfig.isOn
+  IL_000B: brfalse.s IL_0024
+  IL_000D: ldarg.0 
+  IL_000E: ldfld UiDebugButton.button
+  IL_0013: callvirt UnityEngine.Component.GetComponent
+  IL_0018: ldarg.0 
+  IL_0019: ldfld UiDebugButton.button_on
+  IL_001E: callvirt UnityEngine.UI.Image.set_sprite
+  IL_0023: ret 
+  IL_0024: ldarg.0 
+  IL_0025: ldfld UiDebugButton.button
+  IL_002A: callvirt UnityEngine.Component.GetComponent
+  IL_002F: ldarg.0 
+  IL_0030: ldfld UiDebugButton.button_off
+  IL_0035: callvirt UnityEngine.UI.Image.set_sprite
+  IL_003A: ret 
+

@@ -1,0 +1,565 @@
+{
+  "input": "D:\\steam\\steamapps\\common\\worldbox\\worldbox_Data\\resources.assets",
+  "input_sha256": "ae23bc338c820745a332458aae8006e2d120ef96f2710197adf8eb8d8b3e6ce4",
+  "output": "D:\\DS Bot\\worldbox-debug-cn\\patch\\out\\resources.assets",
+  "output_size": 116473392,
+  "output_sha256": "afe9c678f52d11d893ae91fcacddc3a7e0d0493671c38b875d29abb597baab7a",
+  "static_map": "D:\\DS Bot\\worldbox-debug-cn\\patch\\out\\static_map.json",
+  "locale_map": "D:\\DS Bot\\worldbox-debug-cn\\patch\\out\\locale_cz_map.json",
+  "targets": [
+    {
+      "text_path_id": 244882,
+      "old": "Actor #1",
+      "new": "实体#1",
+      "old_byte_size": 156,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 156
+    },
+    {
+      "text_path_id": 272457,
+      "old": "Actor #1",
+      "new": "实体#1",
+      "old_byte_size": 156,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 156
+    },
+    {
+      "text_path_id": 254900,
+      "old": "Actor #1",
+      "new": "实体#1",
+      "old_byte_size": 156,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 156
+    },
+    {
+      "text_path_id": 224618,
+      "old": "Actor #1",
+      "new": "实体#1",
+      "old_byte_size": 156,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 156
+    },
+    {
+      "text_path_id": 222144,
+      "old": "Actor #1",
+      "new": "实体#1",
+      "old_byte_size": 156,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 156
+    },
+    {
+      "text_path_id": 241943,
+      "old": "Art Stuff\nPENGUIN ZONE",
+      "new": "美术内容\n企鹅区",
+      "old_byte_size": 172,
+      "changed": true,
+      "old_newline_count": 1,
+      "new_newline_count": 1,
+      "new_byte_size": 172
+    },
+    {
+      "text_path_id": 282495,
+      "old": "Auto Play",
+      "new": "自动游玩",
+      "old_byte_size": 160,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 160
+    },
+    {
+      "text_path_id": 203396,
+      "old": "Destroy Sim Objects",
+      "new": "销毁模拟对象",
+      "old_byte_size": 168,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 168
+    },
+    {
+      "text_path_id": 253442,
+      "old": "Test Chart Windows",
+      "new": "测试图表窗口",
+      "old_byte_size": 168,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 168
+    },
+    {
+      "text_path_id": 181577,
+      "old": "Test Gene Editor",
+      "new": "测试基因编辑器",
+      "old_byte_size": 164,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 164
+    },
+    {
+      "text_path_id": 255670,
+      "old": "Test Gene Editor",
+      "new": "测试基因编辑器",
+      "old_byte_size": 164,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 164
+    },
+    {
+      "text_path_id": 247109,
+      "old": "Test Meta Windows",
+      "new": "测试元对象窗口",
+      "old_byte_size": 168,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 168
+    },
+    {
+      "text_path_id": 271699,
+      "old": "Test Multi Chart",
+      "new": "测试多图表",
+      "old_byte_size": 164,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 164
+    },
+    {
+      "text_path_id": 263041,
+      "old": "Test Random Power",
+      "new": "测试随机权能",
+      "old_byte_size": 168,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 168
+    },
+    {
+      "text_path_id": 284408,
+      "old": "Test Spawn Buildings",
+      "new": "测试生成建筑",
+      "old_byte_size": 168,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 168
+    },
+    {
+      "text_path_id": 218498,
+      "old": "Test Spawn Units",
+      "new": "测试生成单位",
+      "old_byte_size": 164,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 164
+    },
+    {
+      "text_path_id": 230603,
+      "old": "Test Unit Selection",
+      "new": "测试单位选择",
+      "old_byte_size": 168,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 168
+    },
+    {
+      "text_path_id": 230462,
+      "old": "Test Windows",
+      "new": "测试窗口",
+      "old_byte_size": 160,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 160
+    },
+    {
+      "text_path_id": 265123,
+      "old": "Test Windows Tooltips",
+      "new": "测试窗口工具提示",
+      "old_byte_size": 172,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 172
+    },
+    {
+      "text_path_id": 251632,
+      "old": "Test World Change",
+      "new": "测试世界变化",
+      "old_byte_size": 168,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 168
+    },
+    {
+      "text_path_id": 227825,
+      "old": "Test World Lava",
+      "new": "测试世界熔岩",
+      "old_byte_size": 164,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 164
+    },
+    {
+      "text_path_id": 276909,
+      "old": "Test World Pit",
+      "new": "测试世界坑洞",
+      "old_byte_size": 164,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 164
+    },
+    {
+      "text_path_id": 193700,
+      "old": "Autotester",
+      "new": "自动检测程序",
+      "old_byte_size": 160,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 160
+    },
+    {
+      "text_path_id": 270659,
+      "old": "Building #1",
+      "new": "建筑#1",
+      "old_byte_size": 160,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 160
+    },
+    {
+      "text_path_id": 219611,
+      "old": "Building #1",
+      "new": "建筑#1",
+      "old_byte_size": 160,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 160
+    },
+    {
+      "text_path_id": 265409,
+      "old": "Can't catch them all \n¯\\_(ツ)_/¯",
+      "new": "一个都抓不到\n¯\\_(ツ)_/¯",
+      "old_byte_size": 184,
+      "changed": true,
+      "old_newline_count": 1,
+      "new_newline_count": 1,
+      "new_byte_size": 184
+    },
+    {
+      "text_path_id": 184692,
+      "old": "Civ Cheats for debug/testing\ngame mechanics/balance breaking stuff. Some City+ stuff will\n seriously break civ logic for unexpected weird behaviour",
+      "new": "文明作弊，用于调试/测试\n会破坏游戏机制/平衡的内容。部分城市相关内容会\n严重破坏文明逻辑，导致意想不到的怪异行为",
+      "old_byte_size": 296,
+      "changed": true,
+      "old_newline_count": 2,
+      "new_newline_count": 2,
+      "new_byte_size": 296
+    },
+    {
+      "text_path_id": 266314,
+      "old": "Cursor Highlight\nHighlight zones/regions/chunks",
+      "new": "光标高亮\n高亮显示区域/地区/区块",
+      "old_byte_size": 196,
+      "changed": true,
+      "old_newline_count": 1,
+      "new_newline_count": 1,
+      "new_byte_size": 196
+    },
+    {
+      "text_path_id": 271038,
+      "old": "Dirty\nvisualize what just updated",
+      "new": "有变动\n可视化刚刚更新的内容",
+      "old_byte_size": 184,
+      "changed": true,
+      "old_newline_count": 1,
+      "new_newline_count": 1,
+      "new_byte_size": 184
+    },
+    {
+      "text_path_id": 277882,
+      "old": "Display Map Overlay\nLaggy",
+      "new": "显示地图叠加层\n卡顿",
+      "old_byte_size": 176,
+      "changed": true,
+      "old_newline_count": 1,
+      "new_newline_count": 1,
+      "new_byte_size": 176
+    },
+    {
+      "text_path_id": 190746,
+      "old": "General\nfor general things",
+      "new": "一般\n一般事项",
+      "old_byte_size": 176,
+      "changed": true,
+      "old_newline_count": 1,
+      "new_newline_count": 1,
+      "new_byte_size": 176
+    },
+    {
+      "text_path_id": 272801,
+      "old": "Greg\nDon't press this ever. Greg",
+      "new": "格雷格\n千万别按。格雷格",
+      "old_byte_size": 180,
+      "changed": true,
+      "old_newline_count": 1,
+      "new_newline_count": 1,
+      "new_byte_size": 180
+    },
+    {
+      "text_path_id": 220935,
+      "old": "Highlight Other Stuff\nand things",
+      "new": "高亮显示其他内容\n之类的",
+      "old_byte_size": 180,
+      "changed": true,
+      "old_newline_count": 1,
+      "new_newline_count": 1,
+      "new_byte_size": 180
+    },
+    {
+      "text_path_id": 215397,
+      "old": "Mobile - it won't remove your purchase\nRestart the game to get it back",
+      "new": "移动端——不会移除你的购买内容\n重启游戏即可恢复",
+      "old_byte_size": 220,
+      "changed": true,
+      "old_newline_count": 1,
+      "new_newline_count": 1,
+      "new_byte_size": 220
+    },
+    {
+      "text_path_id": 289371,
+      "old": "Arrows\nShows what civs and units are up to\nSome options can be laggy if many units are visible",
+      "new": "箭头\n显示文明与单位的动向\n单位较多时，部分选项可能会卡顿",
+      "old_byte_size": 244,
+      "changed": true,
+      "old_newline_count": 2,
+      "new_newline_count": 2,
+      "new_byte_size": 244
+    },
+    {
+      "text_path_id": 264037,
+      "old": "Overlay Debug Text\nUseful info for finding what's wrong with AI",
+      "new": "叠加调试文本\n排查AI问题的实用信息",
+      "old_byte_size": 212,
+      "changed": true,
+      "old_newline_count": 1,
+      "new_newline_count": 1,
+      "new_byte_size": 212
+    },
+    {
+      "text_path_id": 181045,
+      "old": "Paths\nVisualize pathfinding. Very laggy",
+      "new": "路径\n可视化寻路。非常卡顿",
+      "old_byte_size": 188,
+      "changed": true,
+      "old_newline_count": 1,
+      "new_newline_count": 1,
+      "new_byte_size": 188
+    },
+    {
+      "text_path_id": 221293,
+      "old": "other stuff\nand things",
+      "new": "其他内容\n之类的",
+      "old_byte_size": 172,
+      "changed": true,
+      "old_newline_count": 1,
+      "new_newline_count": 1,
+      "new_byte_size": 172
+    },
+    {
+      "text_path_id": 284853,
+      "old": "System - AKA SUStem\ncould mess your game and crash it. We use it for finding bugs. \nBetter move along",
+      "new": "系统——又名 SUStem\n可能弄坏游戏导致崩溃。我们用它排查问题。\n最好别碰",
+      "old_byte_size": 252,
+      "changed": true,
+      "old_newline_count": 2,
+      "new_newline_count": 2,
+      "new_byte_size": 252
+    },
+    {
+      "text_path_id": 211475,
+      "old": "Draw Unit Citizen Jobs\nWITH ICONS",
+      "new": "绘制单位市民职业\n用图标显示！",
+      "old_byte_size": 184,
+      "changed": true,
+      "old_newline_count": 1,
+      "new_newline_count": 1,
+      "new_byte_size": 184
+    },
+    {
+      "text_path_id": 184411,
+      "old": "Highlight Unit Professions\nWITH PIXELS",
+      "new": "高亮显示单位职业\n用方块标出！",
+      "old_byte_size": 188,
+      "changed": true,
+      "old_newline_count": 1,
+      "new_newline_count": 1,
+      "new_byte_size": 188
+    },
+    {
+      "text_path_id": 216448,
+      "old": "Debug Tools",
+      "new": "调试工具",
+      "old_byte_size": 160,
+      "changed": true,
+      "old_newline_count": 0,
+      "new_newline_count": 0,
+      "new_byte_size": 160
+    }
+  ],
+  "changed_count": 42,
+  "locale": {
+    "language": "cz",
+    "resource_path": "locales/cz/debug",
+    "path_id": 9881,
+    "container_resolved_path_id": 9881,
+    "container_file_id": 4,
+    "container_external": "resources.assets",
+    "textasset_name": "debug",
+    "added_count": 18,
+    "original_key_count": 39,
+    "final_key_count": 57,
+    "original_keys": [
+      "button_debug_button",
+      "debug_avatars",
+      "debug_no",
+      "debug_plot_can_be_done_by_clan_member",
+      "debug_plot_can_be_done_by_king",
+      "debug_plot_can_be_done_by_leader",
+      "debug_plot_min_diplomacy",
+      "debug_plot_min_intelligence",
+      "debug_plot_min_level",
+      "debug_plot_min_stewardship",
+      "debug_plot_min_warfare",
+      "debug_yes",
+      "dt_enable_bench",
+      "dt_hide_zeroes",
+      "dt_order_normal_reverse",
+      "dt_pause",
+      "dt_percent_slowest",
+      "dt_show_averages",
+      "dt_show_counter",
+      "dt_show_frame_budget",
+      "dt_show_max",
+      "dt_show_percents",
+      "dt_show_seconds",
+      "dt_show_time_spent",
+      "dt_sort_by_name",
+      "search_by_asset_id",
+      "search_by_field_name",
+      "tab_debug_actors",
+      "tab_debug_arrows",
+      "tab_debug_art",
+      "tab_debug_autotester",
+      "tab_debug_avatars",
+      "tab_debug_buildings",
+      "tab_debug_cheats",
+      "tab_debug_cursor",
+      "tab_debug_everything",
+      "tab_debug_kingdoms",
+      "tab_debug_map",
+      "tab_debug_system"
+    ],
+    "added": [
+      {
+        "key": "actor",
+        "value": "实体"
+      },
+      {
+        "key": "actor_description",
+        "value": "打开此实体的调试窗口"
+      },
+      {
+        "key": "building",
+        "value": "建筑"
+      },
+      {
+        "key": "building_description",
+        "value": "打开此建筑的调试窗口"
+      },
+      {
+        "key": "idle_adult",
+        "value": "待机(成年)"
+      },
+      {
+        "key": "idle_child",
+        "value": "待机(幼年)"
+      },
+      {
+        "key": "walk_adult",
+        "value": "行走(成年)"
+      },
+      {
+        "key": "walk_child",
+        "value": "行走(幼年)"
+      },
+      {
+        "key": "swim_adult",
+        "value": "游泳(成年)"
+      },
+      {
+        "key": "swim_child",
+        "value": "游泳(幼年)"
+      },
+      {
+        "key": "random_kingdom_colors",
+        "value": "随机王国颜色"
+      },
+      {
+        "key": "random_skin_colors",
+        "value": "随机皮肤颜色"
+      },
+      {
+        "key": "change_sex",
+        "value": "切换性别"
+      },
+      {
+        "key": "unban_all_signals",
+        "value": "解封全部信号"
+      },
+      {
+        "key": "clear_all_achievements",
+        "value": "清除全部成就"
+      },
+      {
+        "key": "clear_all_progress",
+        "value": "清除全部进度"
+      },
+      {
+        "key": "unlock_all_achievements",
+        "value": "解锁全部成就"
+      },
+      {
+        "key": "unlock_all_progress",
+        "value": "解锁全部进度"
+      }
+    ],
+    "original_order_preserved": true,
+    "original_roundtrip_identical": true,
+    "script_chars_before": 1285,
+    "script_chars_after": 1829,
+    "byte_size_before": 1648,
+    "byte_size_after": 1648
+  }
+}

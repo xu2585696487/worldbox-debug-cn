@@ -1,0 +1,4373 @@
+{
+ "meta": {
+  "title": "WorldBox DebugOption 199 个枚举名的建议中文译法",
+  "version": "1.0",
+  "source_enum": "analysis/il_DebugOption.txt（199 项，值 0..198）",
+  "source_panel": "inventory/debug_texts.json（面板内 145 个按钮、54 个未在面板出现）",
+  "rule": "本表是「建议译法」清单，不是官方术语表；只有 status=official 的条目是官方英文整词与官方简中完全相同（可在 glossary/zh_official.json 的 source_key 查到）。其余 recommended_zh 均按 glossary.json 的官方术语 + 建议词组合而成。basis 在 components[].basis 中逐项标注（official: key / 建议词）。",
+  "length_rule": "面板按钮建议 ≤6 个汉字、硬上限 8–9 个汉字；ASCII 字符按 0.5 个汉字折算；不换行、不加省略号。",
+  "total": 199,
+  "official_exact": [
+   "Buildings",
+   "Greg"
+  ],
+  "over_limit_buttons": [
+   {
+    "enum": "SystemCheckUnitAction",
+    "zh": "系统：检查单位行为",
+    "units": 9
+   },
+   {
+    "enum": "SystemUpdateDirtyChunks",
+    "zh": "系统：更新变动区块",
+    "units": 9
+   },
+   {
+    "enum": "ArrowsUnitsNextStepPosition",
+    "zh": "单位下一步位置箭头",
+    "units": 9
+   },
+   {
+    "enum": "ArrowsUnitsNextStepTile",
+    "zh": "单位下一步地块箭头",
+    "units": 9
+   },
+   {
+    "enum": "CivDrawCityClaimZone",
+    "zh": "文明绘制城市宣称区",
+    "units": 9
+   },
+   {
+    "enum": "OverlayActorFavoritesOnly",
+    "zh": "仅叠加显示收藏实体",
+    "units": 9
+   },
+   {
+    "enum": "OverlayActorGroupLeaderOnly",
+    "zh": "仅叠加显示群体领袖",
+    "units": 9
+   }
+  ]
+ },
+ "entries": [
+  {
+   "enum": "Nothing",
+   "value": 0,
+   "term_en": "Nothing",
+   "recommended_zh": "无",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [],
+   "note": "枚举占位值，不显示为按钮。官方 gene_empty 把 Nothing 译作“空”，那是基因语境，这里的占位值建议“无”。"
+  },
+  {
+   "enum": "DisablePremium",
+   "value": 1,
+   "term_en": "Disable Premium",
+   "recommended_zh": "禁用高级版",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Premium",
+     "zh": "高级版",
+     "basis": "官方 premium_restore_title：Restore Premium→恢复高级版"
+    }
+   ],
+   "note": "Premium 官方 premium_restore_title→恢复高级版。"
+  },
+  {
+   "enum": "TestAds",
+   "value": 2,
+   "term_en": "Test Ads",
+   "recommended_zh": "测试广告",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Ads",
+     "zh": "广告",
+     "basis": "官方 loading_ads：Loading ads...→广告加载中……"
+    }
+   ],
+   "note": "Ads 官方 loading_ads→广告加载中……。"
+  },
+  {
+   "enum": "Connections",
+   "value": 3,
+   "term_en": "Connections",
+   "recommended_zh": "连接",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [],
+   "note": ""
+  },
+  {
+   "enum": "LastPath",
+   "value": 4,
+   "term_en": "Last Path",
+   "recommended_zh": "上次路径",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Path",
+     "zh": "路径",
+     "basis": "官方 fire_elemental_description：path→路径"
+    }
+   ],
+   "note": "Path→路径（官方 fire_elemental_description）。"
+  },
+  {
+   "enum": "CursorChunk",
+   "value": 5,
+   "term_en": "Cursor Chunk",
+   "recommended_zh": "光标区块",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Cursor",
+     "zh": "光标",
+     "basis": "官方 tab_debug_cursor：Cursor→光标"
+    },
+    {
+     "component": "Chunk",
+     "zh": "区块",
+     "basis": "建议词（glossary: recommended，官方无 Chunk 词条）"
+    }
+   ],
+   "note": "Chunk 官方无词条，建议“区块”。"
+  },
+  {
+   "enum": "Region",
+   "value": 6,
+   "term_en": "Region",
+   "recommended_zh": "地区",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Region",
+     "zh": "地区",
+     "basis": "建议词（无官方整词；temperature_description 有“地区”）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ConnectedZones",
+   "value": 7,
+   "term_en": "Connected Zones",
+   "recommended_zh": "相连区域",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Zone",
+     "zh": "区域",
+     "basis": "官方 zones：Zones→区域"
+    }
+   ],
+   "note": "Zone→区域；Connected→相连。"
+  },
+  {
+   "enum": "RegionNeighbours",
+   "value": 8,
+   "term_en": "Region Neighbours",
+   "recommended_zh": "相邻地区",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Region",
+     "zh": "地区",
+     "basis": "建议词（无官方整词；temperature_description 有“地区”）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CityZones",
+   "value": 9,
+   "term_en": "City Zones",
+   "recommended_zh": "城市区域",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    },
+    {
+     "component": "Zone",
+     "zh": "区域",
+     "basis": "官方 zones：Zones→区域"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "Chunks",
+   "value": 10,
+   "term_en": "Chunks",
+   "recommended_zh": "区块",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Chunk",
+     "zh": "区块",
+     "basis": "建议词（glossary: recommended，官方无 Chunk 词条）"
+    }
+   ],
+   "note": "Chunk 官方无词条，建议“区块”。"
+  },
+  {
+   "enum": "ChunksDirty",
+   "value": 11,
+   "term_en": "Chunks Dirty",
+   "recommended_zh": "变动区块",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Chunk",
+     "zh": "区块",
+     "basis": "建议词（glossary: recommended，官方无 Chunk 词条）"
+    }
+   ],
+   "note": "Dirty 指被标记为已变更的数据；为控长作“变动区块”。"
+  },
+  {
+   "enum": "RegionsDirty",
+   "value": 12,
+   "term_en": "Regions Dirty",
+   "recommended_zh": "变动地区",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Region",
+     "zh": "地区",
+     "basis": "建议词（无官方整词；temperature_description 有“地区”）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CityPlaces",
+   "value": 13,
+   "term_en": "City Places",
+   "recommended_zh": "城市地点",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CitySettleCalc",
+   "value": 14,
+   "term_en": "City Settle Calc",
+   "recommended_zh": "城市定居计算",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    }
+   ],
+   "note": "Settle=定居；Calc=计算。"
+  },
+  {
+   "enum": "ChunkEdges",
+   "value": 15,
+   "term_en": "Chunk Edges",
+   "recommended_zh": "区块边缘",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Chunk",
+     "zh": "区块",
+     "basis": "建议词（glossary: recommended，官方无 Chunk 词条）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ChunkBounds",
+   "value": 16,
+   "term_en": "Chunk Bounds",
+   "recommended_zh": "区块边界",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Chunk",
+     "zh": "区块",
+     "basis": "建议词（glossary: recommended，官方无 Chunk 词条）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "PathRegions",
+   "value": 17,
+   "term_en": "Path Regions",
+   "recommended_zh": "路径地区",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Path",
+     "zh": "路径",
+     "basis": "官方 fire_elemental_description：path→路径"
+    },
+    {
+     "component": "Region",
+     "zh": "地区",
+     "basis": "建议词（无官方整词；temperature_description 有“地区”）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ActivePaths",
+   "value": 18,
+   "term_en": "Active Paths",
+   "recommended_zh": "活动路径",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Path",
+     "zh": "路径",
+     "basis": "官方 fire_elemental_description：path→路径"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "Greg",
+   "value": 19,
+   "term_en": "Greg",
+   "recommended_zh": "格雷格",
+   "status": "official",
+   "source_key": "achievement_greg",
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Greg",
+     "zh": "格雷格",
+     "basis": "官方 greg：Greg→格雷格"
+    }
+   ],
+   "note": "官方 greg、achievement_greg：Greg→格雷格。"
+  },
+  {
+   "enum": "Graphy",
+   "value": 20,
+   "term_en": "Graphy",
+   "recommended_zh": "Graphy",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Graphy",
+     "zh": "Graphy",
+     "basis": "插件名，保留英文（glossary: recommended）"
+    }
+   ],
+   "note": "第三方性能监控插件名，保留英文。"
+  },
+  {
+   "enum": "UnlockAllTraits",
+   "value": 21,
+   "term_en": "Unlock All Traits",
+   "recommended_zh": "解锁全部特质",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Unlock",
+     "zh": "解锁",
+     "basis": "官方 achievement_creatures_explorer_description：Unlock→解锁"
+    },
+    {
+     "component": "Trait",
+     "zh": "特质",
+     "basis": "官方 trait：Trait→特质"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "UnlockAllEquipment",
+   "value": 22,
+   "term_en": "Unlock All Equipment",
+   "recommended_zh": "解锁全部装备",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Unlock",
+     "zh": "解锁",
+     "basis": "官方 achievement_creatures_explorer_description：Unlock→解锁"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "UnlockAllGenes",
+   "value": 23,
+   "term_en": "Unlock All Genes",
+   "recommended_zh": "解锁全部基因",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Unlock",
+     "zh": "解锁",
+     "basis": "官方 achievement_creatures_explorer_description：Unlock→解锁"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "UnlockAllActors",
+   "value": 24,
+   "term_en": "Unlock All Actors",
+   "recommended_zh": "解锁全部实体",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Unlock",
+     "zh": "解锁",
+     "basis": "官方 achievement_creatures_explorer_description：Unlock→解锁"
+    },
+    {
+     "component": "Actor",
+     "zh": "实体",
+     "basis": "官方 tab_debug_actors：Actors→实体"
+    }
+   ],
+   "note": "Actor→实体（官方 tab_debug_actors）。"
+  },
+  {
+   "enum": "UnlockAllPlots",
+   "value": 25,
+   "term_en": "Unlock All Plots",
+   "recommended_zh": "解锁全部谋划",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Unlock",
+     "zh": "解锁",
+     "basis": "官方 achievement_creatures_explorer_description：Unlock→解锁"
+    }
+   ],
+   "note": "Plot 官方 meta_plots→谋划。"
+  },
+  {
+   "enum": "Buildings",
+   "value": 26,
+   "term_en": "Buildings",
+   "recommended_zh": "建筑",
+   "status": "official",
+   "source_key": "tab_debug_buildings",
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Building",
+     "zh": "建筑",
+     "basis": "官方 buildings：Buildings→建筑"
+    }
+   ],
+   "note": "官方 buildings 等：Buildings→建筑。"
+  },
+  {
+   "enum": "FastSpawn",
+   "value": 27,
+   "term_en": "Fast Spawn",
+   "recommended_zh": "快速生成",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Fast",
+     "zh": "快速",
+     "basis": "官方 culture_trait_fast_learners：Fast Learners→快速学习"
+    },
+    {
+     "component": "Spawn",
+     "zh": "生成",
+     "basis": "官方 world_laws_tab_spawn：Spawn→生成"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "UltraFastSpawn",
+   "value": 28,
+   "term_en": "Ultra Fast Spawn",
+   "recommended_zh": "极速生成",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Fast",
+     "zh": "快速",
+     "basis": "官方 culture_trait_fast_learners：Fast Learners→快速学习"
+    },
+    {
+     "component": "Spawn",
+     "zh": "生成",
+     "basis": "官方 world_laws_tab_spawn：Spawn→生成"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "SonicSpeed",
+   "value": 29,
+   "term_en": "Sonic Speed",
+   "recommended_zh": "超音速",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Speed",
+     "zh": "速度",
+     "basis": "官方 mod_speed：Speed→速度"
+    }
+   ],
+   "note": "官方 speed_x120：Super Sonic Speed→超音速。"
+  },
+  {
+   "enum": "KillAllUnitsOnLoad",
+   "value": 30,
+   "term_en": "Kill All Units On Load",
+   "recommended_zh": "加载时杀死全部单位",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    }
+   ],
+   "note": "非面板按钮，长度放宽。“全部”与 All 一致。"
+  },
+  {
+   "enum": "PauseOnStart",
+   "value": 31,
+   "term_en": "Pause On Start",
+   "recommended_zh": "启动时暂停",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Pause",
+     "zh": "暂停",
+     "basis": "官方 dt_pause：Pause→暂停"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "MemoryCaptureOnClearWorld",
+   "value": 32,
+   "term_en": "Memory Capture On Clear World",
+   "recommended_zh": "清除世界时捕获内存",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [],
+   "note": "非面板按钮，长度放宽。"
+  },
+  {
+   "enum": "ExportAssetLibraries",
+   "value": 33,
+   "term_en": "Export Asset Libraries",
+   "recommended_zh": "导出资产库",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [],
+   "note": "官方 search_by_asset_id 用“资产”译 asset。"
+  },
+  {
+   "enum": "GenerateGameplayReport",
+   "value": 34,
+   "term_en": "Generate Gameplay Report",
+   "recommended_zh": "生成玩法报告",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [],
+   "note": ""
+  },
+  {
+   "enum": "PauseDrops",
+   "value": 35,
+   "term_en": "Pause Drops",
+   "recommended_zh": "暂停掉落物",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Pause",
+     "zh": "暂停",
+     "basis": "官方 dt_pause：Pause→暂停"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "PauseEffects",
+   "value": 36,
+   "term_en": "Pause Effects",
+   "recommended_zh": "暂停特效",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Pause",
+     "zh": "暂停",
+     "basis": "官方 dt_pause：Pause→暂停"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "DebugZones",
+   "value": 37,
+   "term_en": "Debug Zones",
+   "recommended_zh": "调试区域",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Debug",
+     "zh": "调试",
+     "basis": "官方 button_debug_button：Debug menu→调试菜单"
+    },
+    {
+     "component": "Zone",
+     "zh": "区域",
+     "basis": "官方 zones：Zones→区域"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "TargetedBy",
+   "value": 38,
+   "term_en": "Targeted By",
+   "recommended_zh": "被锁定目标",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [],
+   "note": "指显示“被谁锁定/针对”，与 Targeted 对应；备选“被针对”。"
+  },
+  {
+   "enum": "DrawCitizenJobIcons",
+   "value": 39,
+   "term_en": "Draw Citizen Job Icons",
+   "recommended_zh": "绘制市民职业图标",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Draw",
+     "zh": "绘制",
+     "basis": "官方 border_brush_description：Draw city borders→绘制城市边界"
+    },
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    },
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    },
+    {
+     "component": "Icons",
+     "zh": "图标",
+     "basis": "官方 icons_happiness：Show Happiness Icons→显示幸福图标"
+    }
+   ],
+   "note": "8 字，按钮上限内。"
+  },
+  {
+   "enum": "DrawCitizenJobIconsAll",
+   "value": 40,
+   "term_en": "Draw Citizen Job Icons All",
+   "recommended_zh": "绘制全部职业图标",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Draw",
+     "zh": "绘制",
+     "basis": "官方 border_brush_description：Draw city borders→绘制城市边界"
+    },
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    },
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    },
+    {
+     "component": "Icons",
+     "zh": "图标",
+     "basis": "官方 icons_happiness：Show Happiness Icons→显示幸福图标"
+    }
+   ],
+   "note": "原意含 Citizen，为控长省“市民”；可作“绘制全部市民职业图标”（10 字，超按钮上限）。"
+  },
+  {
+   "enum": "CitizenJobFireman",
+   "value": 41,
+   "term_en": "Citizen Job Fireman",
+   "recommended_zh": "消防员",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    },
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    }
+   ],
+   "note": "职业名用短词，不放“市民职业：”前缀。"
+  },
+  {
+   "enum": "CitizenJobBuilder",
+   "value": 42,
+   "term_en": "Citizen Job Builder",
+   "recommended_zh": "建筑工",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    },
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CitizenJobGathererBushes",
+   "value": 43,
+   "term_en": "Citizen Job Gatherer Bushes",
+   "recommended_zh": "采集灌木",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    },
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    }
+   ],
+   "note": "Gatherer=采集者；Bushes=灌木。"
+  },
+  {
+   "enum": "CitizenJobGathererHerbs",
+   "value": 44,
+   "term_en": "Citizen Job Gatherer Herbs",
+   "recommended_zh": "采集香草",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    },
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    }
+   ],
+   "note": "官方 herbs：Herbs→香草（二轮审校更正）。"
+  },
+  {
+   "enum": "CitizenJobGathererHoney",
+   "value": 45,
+   "term_en": "Citizen Job Gatherer Honey",
+   "recommended_zh": "采集蜂蜜",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    },
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CitizenJobFarmer",
+   "value": 46,
+   "term_en": "Citizen Job Farmer",
+   "recommended_zh": "农民",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    },
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    }
+   ],
+   "note": "官方 village_statistics_farmers：Farmers→农民（二轮审校更正）。"
+  },
+  {
+   "enum": "CitizenJobHunter",
+   "value": 47,
+   "term_en": "Citizen Job Hunter",
+   "recommended_zh": "猎人",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    },
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CitizenJobWoodcutter",
+   "value": 48,
+   "term_en": "Citizen Job Woodcutter",
+   "recommended_zh": "伐木工",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    },
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CitizenJobMiner",
+   "value": 49,
+   "term_en": "Citizen Job Miner",
+   "recommended_zh": "矿工",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    },
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CitizenJobMinerDeposit",
+   "value": 50,
+   "term_en": "Citizen Job Miner Deposit",
+   "recommended_zh": "矿床开采",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    },
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    }
+   ],
+   "note": "Miner Deposit 指开采矿床；备选“矿脉开采”。"
+  },
+  {
+   "enum": "CitizenJobRoadBuilder",
+   "value": 51,
+   "term_en": "Citizen Job Road Builder",
+   "recommended_zh": "筑路工",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    },
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    }
+   ],
+   "note": "Road→道路（官方 roads）。"
+  },
+  {
+   "enum": "CitizenJobCleaner",
+   "value": 52,
+   "term_en": "Citizen Job Cleaner",
+   "recommended_zh": "清洁工",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    },
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CitizenJobManureCleaner",
+   "value": 53,
+   "term_en": "Citizen Job Manure Cleaner",
+   "recommended_zh": "清理粪便",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    },
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CitizenJobAttacker",
+   "value": 54,
+   "term_en": "Citizen Job Attacker",
+   "recommended_zh": "攻击者",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    },
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    },
+    {
+     "component": "Attack",
+     "zh": "攻击",
+     "basis": "官方 possession_tip_attack：Attack→攻击"
+    }
+   ],
+   "note": "Attack→攻击（官方 possession_tip_attack）。"
+  },
+  {
+   "enum": "UnitsInside",
+   "value": 55,
+   "term_en": "Units Inside",
+   "recommended_zh": "建筑内单位",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    }
+   ],
+   "note": "指显示建筑内的单位，补出“建筑”以便理解。"
+  },
+  {
+   "enum": "UnitKingdoms",
+   "value": 56,
+   "term_en": "Unit Kingdoms",
+   "recommended_zh": "单位所属王国",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    },
+    {
+     "component": "Kingdom",
+     "zh": "王国",
+     "basis": "官方 kingdom：Kingdom→王国"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "SystemUnitPathfinding",
+   "value": 57,
+   "term_en": "System Unit Pathfinding",
+   "recommended_zh": "系统：单位寻路",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    },
+    {
+     "component": "Pathfinding",
+     "zh": "寻路",
+     "basis": "建议词（glossary: recommended，无官方词条；相关官方 fire_elemental_description→路径）"
+    }
+   ],
+   "note": "System 为分组前缀；官方 tab_debug_system→系统。Pathfinding 建议“寻路”。"
+  },
+  {
+   "enum": "SystemZoneGrowth",
+   "value": 58,
+   "term_en": "System Zone Growth",
+   "recommended_zh": "系统：区域成长",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    },
+    {
+     "component": "Zone",
+     "zh": "区域",
+     "basis": "官方 zones：Zones→区域"
+    }
+   ],
+   "note": "Growth 官方 mind 块有“成长”译法。"
+  },
+  {
+   "enum": "SystemBuildTick",
+   "value": 59,
+   "term_en": "System Build Tick",
+   "recommended_zh": "系统：建造更新",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    }
+   ],
+   "note": "Tick=逻辑帧/刻；面向玩家用“更新”，备选“系统：建造刻”。"
+  },
+  {
+   "enum": "SystemCityPlaceFinder",
+   "value": 60,
+   "term_en": "System City Place Finder",
+   "recommended_zh": "系统：城市选址",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    },
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "SystemWorldBehaviours",
+   "value": 61,
+   "term_en": "System World Behaviours",
+   "recommended_zh": "系统：世界行为",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "SystemProduceNewCitizens",
+   "value": 62,
+   "term_en": "System Produce New Citizens",
+   "recommended_zh": "系统：产生新市民",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    },
+    {
+     "component": "Citizen",
+     "zh": "市民",
+     "basis": "建议词（glossary: recommended；官方 citizens→公民、residents→居民）"
+    }
+   ],
+   "note": "按钮 8 字，达上限。"
+  },
+  {
+   "enum": "SystemCheckUnitAction",
+   "value": 63,
+   "term_en": "System Check Unit Action",
+   "recommended_zh": "系统：检查单位行为",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    }
+   ],
+   "note": "9 字（含冒号）超建议值；非必要可缩“系统：检查动作”（7）。"
+  },
+  {
+   "enum": "SystemUpdateUnits",
+   "value": 64,
+   "term_en": "System Update Units",
+   "recommended_zh": "系统：更新单位",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "SystemUpdateBuildings",
+   "value": 65,
+   "term_en": "System Update Buildings",
+   "recommended_zh": "系统：更新建筑",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    },
+    {
+     "component": "Building",
+     "zh": "建筑",
+     "basis": "官方 buildings：Buildings→建筑"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "SystemRedrawMap",
+   "value": 66,
+   "term_en": "System Redraw Map",
+   "recommended_zh": "系统：重绘地图",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "SystemUpdateCities",
+   "value": 67,
+   "term_en": "System Update Cities",
+   "recommended_zh": "系统：更新城市",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    },
+    {
+     "component": "Cities",
+     "zh": "城市",
+     "basis": "官方 history_group_cities：Cities→城市"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "SystemCityTasks",
+   "value": 68,
+   "term_en": "System City Tasks",
+   "recommended_zh": "系统：城市任务",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    },
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    },
+    {
+     "component": "Task",
+     "zh": "任务",
+     "basis": "官方 task：Task→任务"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "AddJobManagerSkips",
+   "value": 69,
+   "term_en": "Add Job Manager Skips",
+   "recommended_zh": "添加职业管理跳过",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    }
+   ],
+   "note": "Job 在这里指职业管理器的作业项，为避免与“职业”混淆，备选“添加作业跳过项”。"
+  },
+  {
+   "enum": "ProKing",
+   "value": 70,
+   "term_en": "Pro King",
+   "recommended_zh": "国王职业",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "King",
+     "zh": "国王",
+     "basis": "官方 king：King→国王"
+    }
+   ],
+   "note": "Pro=Profession（职业），与分区标题 Highlight Unit Professions 对应；这组是“按职业高亮”的开关。"
+  },
+  {
+   "enum": "ProLeader",
+   "value": 71,
+   "term_en": "Pro Leader",
+   "recommended_zh": "领主职业",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Leader",
+     "zh": "领主",
+     "basis": "官方 loyalty_leader：Leader→领主（村镇统计标签）"
+    }
+   ],
+   "note": "Leader 作为村镇领袖的职业名，从官方村镇面板标签 loyalty_leader：Leader→领主；与“领袖”条目不矛盾（此处是职业名）。"
+  },
+  {
+   "enum": "ProUnit",
+   "value": 72,
+   "term_en": "Pro Unit",
+   "recommended_zh": "单位职业",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    }
+   ],
+   "note": "Pro Unit 即普通单位职业，直译保留对应关系。"
+  },
+  {
+   "enum": "ProWarrior",
+   "value": 73,
+   "term_en": "Pro Warrior",
+   "recommended_zh": "战士职业",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Warrior",
+     "zh": "战士",
+     "basis": "官方 warriors：Warriors→战士"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "SystemUpdateDirtyChunks",
+   "value": 74,
+   "term_en": "System Update Dirty Chunks",
+   "recommended_zh": "系统：更新变动区块",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    },
+    {
+     "component": "Chunk",
+     "zh": "区块",
+     "basis": "建议词（glossary: recommended，官方无 Chunk 词条）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "DisplayUnitTiles",
+   "value": 75,
+   "term_en": "Display Unit Tiles",
+   "recommended_zh": "显示单位地块",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    }
+   ],
+   "note": "Tile=地块（游戏里的一句“pixels”官方作“方块”，此处的 tile 用“地块”）。"
+  },
+  {
+   "enum": "UseGlobalPathLock",
+   "value": 76,
+   "term_en": "Use Global Path Lock",
+   "recommended_zh": "使用全局路径锁",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Path",
+     "zh": "路径",
+     "basis": "官方 fire_elemental_description：path→路径"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ConstructionTiles",
+   "value": 77,
+   "term_en": "Construction Tiles",
+   "recommended_zh": "建造地块",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [],
+   "note": ""
+  },
+  {
+   "enum": "SystemMusic",
+   "value": 78,
+   "term_en": "System Music",
+   "recommended_zh": "系统：音乐",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "RenderBigItems",
+   "value": 79,
+   "term_en": "Render Big Items",
+   "recommended_zh": "渲染大型物品",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Render",
+     "zh": "渲染",
+     "basis": "官方 option_description_preload_buildings：rendering→渲染"
+    },
+    {
+     "component": "Items",
+     "zh": "物品",
+     "basis": "官方 items：Items→物品"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "RenderFavoriteFoods",
+   "value": 80,
+   "term_en": "Render Favorite Foods",
+   "recommended_zh": "渲染收藏食物",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Render",
+     "zh": "渲染",
+     "basis": "官方 option_description_preload_buildings：rendering→渲染"
+    },
+    {
+     "component": "Favorite",
+     "zh": "收藏",
+     "basis": "官方 favorite_items：Favorite Items→收藏物品"
+    },
+    {
+     "component": "Food",
+     "zh": "食物",
+     "basis": "官方 food：Food→食物"
+    }
+   ],
+   "note": "Favorite Food 官方 creature_statistics_favorite_food→收藏食物。"
+  },
+  {
+   "enum": "RenderHoldingResources",
+   "value": 81,
+   "term_en": "Render Holding Resources",
+   "recommended_zh": "渲染手持资源",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Render",
+     "zh": "渲染",
+     "basis": "官方 option_description_preload_buildings：rendering→渲染"
+    },
+    {
+     "component": "Resources",
+     "zh": "资源",
+     "basis": "官方 resources：Resources→资源"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ShowMushInfection",
+   "value": 82,
+   "term_en": "Show Mush Infection",
+   "recommended_zh": "显示蘑菇感染",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Show",
+     "zh": "显示",
+     "basis": "官方 dt_show_averages：Show average values→显示平均值"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ShowPlagueInfection",
+   "value": 83,
+   "term_en": "Show Plague Infection",
+   "recommended_zh": "显示瘟疫感染",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Show",
+     "zh": "显示",
+     "basis": "官方 dt_show_averages：Show average values→显示平均值"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ShowZombieInfection",
+   "value": 84,
+   "term_en": "Show Zombie Infection",
+   "recommended_zh": "显示丧尸病毒",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Show",
+     "zh": "显示",
+     "basis": "官方 dt_show_averages：Show average values→显示平均值"
+    },
+    {
+     "component": "Zombie",
+     "zh": "丧尸",
+     "basis": "官方 zombie：Zombie→丧尸"
+    }
+   ],
+   "note": "官方 zombie_infection：Zombie Infection→丧尸病毒（二轮审校更正）；Zombie→丧尸。"
+  },
+  {
+   "enum": "ShowCursed",
+   "value": 85,
+   "term_en": "Show Cursed",
+   "recommended_zh": "显示诅咒",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Show",
+     "zh": "显示",
+     "basis": "官方 dt_show_averages：Show average values→显示平均值"
+    },
+    {
+     "component": "Cursed",
+     "zh": "诅咒",
+     "basis": "官方 trait_cursed：Cursed→诅咒"
+    }
+   ],
+   "note": "官方 trait_cursed：Cursed→诅咒。"
+  },
+  {
+   "enum": "ShowPopulationTotal",
+   "value": 86,
+   "term_en": "Show Population Total",
+   "recommended_zh": "显示人口总数",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Show",
+     "zh": "显示",
+     "basis": "官方 dt_show_averages：Show average values→显示平均值"
+    },
+    {
+     "component": "Population",
+     "zh": "人口",
+     "basis": "官方 population：Population→人口"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ShowDragonTargetting",
+   "value": 87,
+   "term_en": "Show Dragon Targetting",
+   "recommended_zh": "显示龙的目标",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Show",
+     "zh": "显示",
+     "basis": "官方 dt_show_averages：Show average values→显示平均值"
+    },
+    {
+     "component": "Dragon",
+     "zh": "龙",
+     "basis": "官方 dragon：Dragon→龙"
+    }
+   ],
+   "note": "官方 dragon→龙。"
+  },
+  {
+   "enum": "ShowGodFingerTargetting",
+   "value": 88,
+   "term_en": "Show God Finger Targetting",
+   "recommended_zh": "显示神之指目标",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Show",
+     "zh": "显示",
+     "basis": "官方 dt_show_averages：Show average values→显示平均值"
+    },
+    {
+     "component": "God Finger",
+     "zh": "神之指",
+     "basis": "官方 god_finger：God Finger→神之指"
+    }
+   ],
+   "note": "官方 god_finger：God Finger→神之指。"
+  },
+  {
+   "enum": "ShowSwimToIslandLogic",
+   "value": 89,
+   "term_en": "Show Swim To Island Logic",
+   "recommended_zh": "显示游向岛屿逻辑",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Show",
+     "zh": "显示",
+     "basis": "官方 dt_show_averages：Show average values→显示平均值"
+    },
+    {
+     "component": "Island",
+     "zh": "岛屿",
+     "basis": "官方 world_statistics_islands：Islands→岛屿"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "RenderMapRegionEdges",
+   "value": 90,
+   "term_en": "Render Map Region Edges",
+   "recommended_zh": "渲染地图地区边缘",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Render",
+     "zh": "渲染",
+     "basis": "官方 option_description_preload_buildings：rendering→渲染"
+    },
+    {
+     "component": "Region",
+     "zh": "地区",
+     "basis": "建议词（无官方整词；temperature_description 有“地区”）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "SystemUpdateUnitAnimation",
+   "value": 91,
+   "term_en": "System Update Unit Animation",
+   "recommended_zh": "系统：更新单位动画",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "RenderIslands",
+   "value": 92,
+   "term_en": "Render Islands",
+   "recommended_zh": "渲染岛屿",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Render",
+     "zh": "渲染",
+     "basis": "官方 option_description_preload_buildings：rendering→渲染"
+    },
+    {
+     "component": "Islands",
+     "zh": "岛屿",
+     "basis": "官方 world_statistics_islands：Islands→岛屿"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "RenderConnectedIslands",
+   "value": 93,
+   "term_en": "Render Connected Islands",
+   "recommended_zh": "渲染相连岛屿",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Render",
+     "zh": "渲染",
+     "basis": "官方 option_description_preload_buildings：rendering→渲染"
+    },
+    {
+     "component": "Islands",
+     "zh": "岛屿",
+     "basis": "官方 world_statistics_islands：Islands→岛屿"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "RenderIslandsTileCorners",
+   "value": 94,
+   "term_en": "Render Islands Tile Corners",
+   "recommended_zh": "渲染岛屿地块角",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Render",
+     "zh": "渲染",
+     "basis": "官方 option_description_preload_buildings：rendering→渲染"
+    },
+    {
+     "component": "Islands",
+     "zh": "岛屿",
+     "basis": "官方 world_statistics_islands：Islands→岛屿"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "RenderIslandCenterRegions",
+   "value": 95,
+   "term_en": "Render Island Center Regions",
+   "recommended_zh": "渲染岛屿中心地区",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Render",
+     "zh": "渲染",
+     "basis": "官方 option_description_preload_buildings：rendering→渲染"
+    },
+    {
+     "component": "Island",
+     "zh": "岛屿",
+     "basis": "官方 world_statistics_islands：Islands→岛屿"
+    },
+    {
+     "component": "Region",
+     "zh": "地区",
+     "basis": "建议词（无官方整词；temperature_description 有“地区”）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "RenderRegionOutsideRegionCorners",
+   "value": 96,
+   "term_en": "Render Region Outside Region Corners",
+   "recommended_zh": "渲染地区外围角",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Render",
+     "zh": "渲染",
+     "basis": "官方 option_description_preload_buildings：rendering→渲染"
+    },
+    {
+     "component": "Region",
+     "zh": "地区",
+     "basis": "建议词（无官方整词；temperature_description 有“地区”）"
+    }
+   ],
+   "note": "英文含两个 Region，为控长合为“地区外围角”。"
+  },
+  {
+   "enum": "RenderIslandsInsideRegionCorners",
+   "value": 97,
+   "term_en": "Render Islands Inside Region Corners",
+   "recommended_zh": "渲染地区内岛屿角",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Render",
+     "zh": "渲染",
+     "basis": "官方 option_description_preload_buildings：rendering→渲染"
+    },
+    {
+     "component": "Islands",
+     "zh": "岛屿",
+     "basis": "官方 world_statistics_islands：Islands→岛屿"
+    },
+    {
+     "component": "Region",
+     "zh": "地区",
+     "basis": "建议词（无官方整词；temperature_description 有“地区”）"
+    }
+   ],
+   "note": "8 字。"
+  },
+  {
+   "enum": "ShowAmountNearArmy",
+   "value": 98,
+   "term_en": "Show Amount Near Army",
+   "recommended_zh": "显示军队附近数量",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Show",
+     "zh": "显示",
+     "basis": "官方 dt_show_averages：Show average values→显示平均值"
+    },
+    {
+     "component": "Army",
+     "zh": "军队",
+     "basis": "官方 army：Army→军队"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ShowWarriorsCityText",
+   "value": 99,
+   "term_en": "Show Warriors City Text",
+   "recommended_zh": "显示城市战士文本",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Show",
+     "zh": "显示",
+     "basis": "官方 dt_show_averages：Show average values→显示平均值"
+    },
+    {
+     "component": "Warrior",
+     "zh": "战士",
+     "basis": "官方 warriors：Warriors→战士"
+    },
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ShowFoodCityText",
+   "value": 100,
+   "term_en": "Show Food City Text",
+   "recommended_zh": "显示城市食物文本",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Show",
+     "zh": "显示",
+     "basis": "官方 dt_show_averages：Show average values→显示平均值"
+    },
+    {
+     "component": "Food",
+     "zh": "食物",
+     "basis": "官方 food：Food→食物"
+    },
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ShowCityWeaponsText",
+   "value": 101,
+   "term_en": "Show City Weapons Text",
+   "recommended_zh": "显示城市武器文本",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Show",
+     "zh": "显示",
+     "basis": "官方 dt_show_averages：Show average values→显示平均值"
+    },
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "RenderCityDangerZones",
+   "value": 102,
+   "term_en": "Render City Danger Zones",
+   "recommended_zh": "渲染城市危险区域",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Render",
+     "zh": "渲染",
+     "basis": "官方 option_description_preload_buildings：rendering→渲染"
+    },
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    },
+    {
+     "component": "Zone",
+     "zh": "区域",
+     "basis": "官方 zones：Zones→区域"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "RenderCityCenterZones",
+   "value": 103,
+   "term_en": "Render City Center Zones",
+   "recommended_zh": "渲染城市中心区域",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Render",
+     "zh": "渲染",
+     "basis": "官方 option_description_preload_buildings：rendering→渲染"
+    },
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    },
+    {
+     "component": "Zone",
+     "zh": "区域",
+     "basis": "官方 zones：Zones→区域"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "RenderCityFarmPlaces",
+   "value": 104,
+   "term_en": "Render City Farm Places",
+   "recommended_zh": "渲染城市农田位置",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Render",
+     "zh": "渲染",
+     "basis": "官方 option_description_preload_buildings：rendering→渲染"
+    },
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "PossibleCityReach",
+   "value": 105,
+   "term_en": "Possible City Reach",
+   "recommended_zh": "城市可达范围",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "RenderVisibleZones",
+   "value": 106,
+   "term_en": "Render Visible Zones",
+   "recommended_zh": "渲染可见区域",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Render",
+     "zh": "渲染",
+     "basis": "官方 option_description_preload_buildings：rendering→渲染"
+    },
+    {
+     "component": "Zone",
+     "zh": "区域",
+     "basis": "官方 zones：Zones→区域"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ArrowsUnitsAttackTargets",
+   "value": 107,
+   "term_en": "Arrows Units Attack Targets",
+   "recommended_zh": "单位攻击目标箭头",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Arrows",
+     "zh": "箭头",
+     "basis": "官方 tab_debug_arrows：Debug Arrows→调试箭头"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    },
+    {
+     "component": "Attack",
+     "zh": "攻击",
+     "basis": "官方 possession_tip_attack：Attack→攻击"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ArrowUnitsBehActorTarget",
+   "value": 108,
+   "term_en": "Arrow Units Beh Actor Target",
+   "recommended_zh": "单位行为目标箭头",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Arrow",
+     "zh": "箭头",
+     "basis": "官方 tab_debug_arrows：Debug Arrows→调试箭头"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    },
+    {
+     "component": "Actor",
+     "zh": "实体",
+     "basis": "官方 tab_debug_actors：Actors→实体"
+    }
+   ],
+   "note": "Beh=Behaviour，行为。"
+  },
+  {
+   "enum": "ArrowsUnitsPaths",
+   "value": 109,
+   "term_en": "Arrows Units Paths",
+   "recommended_zh": "单位路径箭头",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Arrows",
+     "zh": "箭头",
+     "basis": "官方 tab_debug_arrows：Debug Arrows→调试箭头"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    },
+    {
+     "component": "Path",
+     "zh": "路径",
+     "basis": "官方 fire_elemental_description：path→路径"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ArrowsUnitsNavigationTargets",
+   "value": 110,
+   "term_en": "Arrows Units Navigation Targets",
+   "recommended_zh": "单位导航目标箭头",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Arrows",
+     "zh": "箭头",
+     "basis": "官方 tab_debug_arrows：Debug Arrows→调试箭头"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ArrowsUnitsHeight",
+   "value": 111,
+   "term_en": "Arrows Units Height",
+   "recommended_zh": "单位高度箭头",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Arrows",
+     "zh": "箭头",
+     "basis": "官方 tab_debug_arrows：Debug Arrows→调试箭头"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ArrowsUnitsFavoritesOnly",
+   "value": 112,
+   "term_en": "Arrows Units Favorites Only",
+   "recommended_zh": "仅收藏单位箭头",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Arrows",
+     "zh": "箭头",
+     "basis": "官方 tab_debug_arrows：Debug Arrows→调试箭头"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    },
+    {
+     "component": "Favorite",
+     "zh": "收藏",
+     "basis": "官方 favorite_items：Favorite Items→收藏物品"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ArrowsUnitsNextStepPosition",
+   "value": 113,
+   "term_en": "Arrows Units Next Step Position",
+   "recommended_zh": "单位下一步位置箭头",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Arrows",
+     "zh": "箭头",
+     "basis": "官方 tab_debug_arrows：Debug Arrows→调试箭头"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    }
+   ],
+   "note": "9 字，非按钮可接受。"
+  },
+  {
+   "enum": "ArrowsUnitsNextStepTile",
+   "value": 114,
+   "term_en": "Arrows Units Next Step Tile",
+   "recommended_zh": "单位下一步地块箭头",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Arrows",
+     "zh": "箭头",
+     "basis": "官方 tab_debug_arrows：Debug Arrows→调试箭头"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    }
+   ],
+   "note": "9 字。"
+  },
+  {
+   "enum": "ArrowsUnitsCurrentPosition",
+   "value": 115,
+   "term_en": "Arrows Units Current Position",
+   "recommended_zh": "单位当前位置箭头",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Arrows",
+     "zh": "箭头",
+     "basis": "官方 tab_debug_arrows：Debug Arrows→调试箭头"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ArrowsOnlyForCursorCities",
+   "value": 116,
+   "term_en": "Arrows Only For Cursor Cities",
+   "recommended_zh": "仅光标城市箭头",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Arrows",
+     "zh": "箭头",
+     "basis": "官方 tab_debug_arrows：Debug Arrows→调试箭头"
+    },
+    {
+     "component": "Cursor",
+     "zh": "光标",
+     "basis": "官方 tab_debug_cursor：Cursor→光标"
+    },
+    {
+     "component": "Cities",
+     "zh": "城市",
+     "basis": "官方 history_group_cities：Cities→城市"
+    }
+   ],
+   "note": "为控长省略“所在”；完整可作“仅光标所在城市箭头”。"
+  },
+  {
+   "enum": "CursorUnitAttackRange",
+   "value": 117,
+   "term_en": "Cursor Unit Attack Range",
+   "recommended_zh": "光标单位攻击范围",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Cursor",
+     "zh": "光标",
+     "basis": "官方 tab_debug_cursor：Cursor→光标"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    },
+    {
+     "component": "Attack",
+     "zh": "攻击",
+     "basis": "官方 possession_tip_attack：Attack→攻击"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CursorUnitSize",
+   "value": 118,
+   "term_en": "Cursor Unit Size",
+   "recommended_zh": "光标单位体形",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Cursor",
+     "zh": "光标",
+     "basis": "官方 tab_debug_cursor：Cursor→光标"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    }
+   ],
+   "note": "官方 size→体形（属性面板用词）。"
+  },
+  {
+   "enum": "CursorUnitAttackChunks",
+   "value": 119,
+   "term_en": "Cursor Unit Attack Chunks",
+   "recommended_zh": "光标单位攻击区块",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Cursor",
+     "zh": "光标",
+     "basis": "官方 tab_debug_cursor：Cursor→光标"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    },
+    {
+     "component": "Attack",
+     "zh": "攻击",
+     "basis": "官方 possession_tip_attack：Attack→攻击"
+    },
+    {
+     "component": "Chunk",
+     "zh": "区块",
+     "basis": "建议词（glossary: recommended，官方无 Chunk 词条）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CursorCityZoneRange",
+   "value": 120,
+   "term_en": "Cursor City Zone Range",
+   "recommended_zh": "光标城市区域范围",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Cursor",
+     "zh": "光标",
+     "basis": "官方 tab_debug_cursor：Cursor→光标"
+    },
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    },
+    {
+     "component": "Zone",
+     "zh": "区域",
+     "basis": "官方 zones：Zones→区域"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CursorEnemyFinderChunks",
+   "value": 121,
+   "term_en": "Cursor Enemy Finder Chunks",
+   "recommended_zh": "光标寻敌区块",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Cursor",
+     "zh": "光标",
+     "basis": "官方 tab_debug_cursor：Cursor→光标"
+    },
+    {
+     "component": "Chunk",
+     "zh": "区块",
+     "basis": "建议词（glossary: recommended，官方无 Chunk 词条）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "KingdomDrawAttackTarget",
+   "value": 122,
+   "term_en": "Kingdom Draw Attack Target",
+   "recommended_zh": "王国绘制攻击目标",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Kingdom",
+     "zh": "王国",
+     "basis": "官方 kingdom：Kingdom→王国"
+    },
+    {
+     "component": "Draw",
+     "zh": "绘制",
+     "basis": "官方 border_brush_description：Draw city borders→绘制城市边界"
+    },
+    {
+     "component": "Attack",
+     "zh": "攻击",
+     "basis": "官方 possession_tip_attack：Attack→攻击"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CivDrawSettleTarget",
+   "value": 123,
+   "term_en": "Civ Draw Settle Target",
+   "recommended_zh": "文明绘制定居目标",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Civ",
+     "zh": "文明",
+     "basis": "官方 sort_by_civs：civ→文明"
+    },
+    {
+     "component": "Draw",
+     "zh": "绘制",
+     "basis": "官方 border_brush_description：Draw city borders→绘制城市边界"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CivDrawCityClaimZone",
+   "value": 124,
+   "term_en": "Civ Draw City Claim Zone",
+   "recommended_zh": "文明绘制城市宣称区",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Civ",
+     "zh": "文明",
+     "basis": "官方 sort_by_civs：civ→文明"
+    },
+    {
+     "component": "Draw",
+     "zh": "绘制",
+     "basis": "官方 border_brush_description：Draw city borders→绘制城市边界"
+    },
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    },
+    {
+     "component": "Zone",
+     "zh": "区域",
+     "basis": "官方 zones：Zones→区域"
+    }
+   ],
+   "note": "9 字；Claim Zone=宣称区域，控长省“域”。"
+  },
+  {
+   "enum": "KingdomHeads",
+   "value": 125,
+   "term_en": "Kingdom Heads",
+   "recommended_zh": "王国首脑",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Kingdom",
+     "zh": "王国",
+     "basis": "官方 kingdom：Kingdom→王国"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ActorGizmosBoatTaxiRequestTargets",
+   "value": 126,
+   "term_en": "Actor Gizmos Boat Taxi Request Targets",
+   "recommended_zh": "实体：船只接送请求目标",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Actor",
+     "zh": "实体",
+     "basis": "官方 tab_debug_actors：Actors→实体"
+    },
+    {
+     "component": "Boat",
+     "zh": "船",
+     "basis": "官方 boat：Boat→船"
+    }
+   ],
+   "note": "非按钮，长度放宽；Gizmos=调试图形。"
+  },
+  {
+   "enum": "ActorGizmosBoatTaxiTarget",
+   "value": 127,
+   "term_en": "Actor Gizmos Boat Taxi Target",
+   "recommended_zh": "实体：船只接送目标",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Actor",
+     "zh": "实体",
+     "basis": "官方 tab_debug_actors：Actors→实体"
+    },
+    {
+     "component": "Boat",
+     "zh": "船",
+     "basis": "官方 boat：Boat→船"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "SystemCheckGoodForBoat",
+   "value": 128,
+   "term_en": "System Check Good For Boat",
+   "recommended_zh": "系统：检查适航性",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    },
+    {
+     "component": "Boat",
+     "zh": "船",
+     "basis": "官方 boat：Boat→船"
+    }
+   ],
+   "note": "GoodForBoat=检查单位是否适合乘船；备选“系统：检查可乘船”。"
+  },
+  {
+   "enum": "MakeUnitsFollowCursor",
+   "value": 129,
+   "term_en": "Make Units Follow Cursor",
+   "recommended_zh": "让单位跟随光标",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    },
+    {
+     "component": "Cursor",
+     "zh": "光标",
+     "basis": "官方 tab_debug_cursor：Cursor→光标"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "SystemSplitAstar",
+   "value": 130,
+   "term_en": "System Split Astar",
+   "recommended_zh": "系统：拆分A*寻路",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "System",
+     "zh": "系统",
+     "basis": "官方 tab_debug_system：System→系统"
+    }
+   ],
+   "note": "Astar=A*（A 星）寻路；用 A* 保留常用写法。"
+  },
+  {
+   "enum": "ParallelJobsUpdater",
+   "value": 131,
+   "term_en": "Parallel Jobs Updater",
+   "recommended_zh": "并行作业更新器",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Job",
+     "zh": "职业",
+     "basis": "建议词（glossary: recommended；官方 task_unit_find_city_job 求职中）"
+    }
+   ],
+   "note": "此 Jobs 指并行作业，不是职业。"
+  },
+  {
+   "enum": "ParallelChunks",
+   "value": 132,
+   "term_en": "Parallel Chunks",
+   "recommended_zh": "并行区块",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Chunk",
+     "zh": "区块",
+     "basis": "建议词（glossary: recommended，官方无 Chunk 词条）"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ChunkBatches",
+   "value": 133,
+   "term_en": "Chunk Batches",
+   "recommended_zh": "区块批次",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Chunk",
+     "zh": "区块",
+     "basis": "建议词（glossary: recommended，官方无 Chunk 词条）"
+    },
+    {
+     "component": "Batch",
+     "zh": "批次",
+     "basis": "建议词（glossary: recommended，官方无 Batch 词条）"
+    }
+   ],
+   "note": "Chunk、Batch 官方无词条，均为建议词。"
+  },
+  {
+   "enum": "UseCacheForRegionPath",
+   "value": 134,
+   "term_en": "Use Cache For Region Path",
+   "recommended_zh": "地区路径使用缓存",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Region",
+     "zh": "地区",
+     "basis": "建议词（无官方整词；temperature_description 有“地区”）"
+    },
+    {
+     "component": "Path",
+     "zh": "路径",
+     "basis": "官方 fire_elemental_description：path→路径"
+    }
+   ],
+   "note": "8 字。"
+  },
+  {
+   "enum": "FastCultures",
+   "value": 135,
+   "term_en": "Fast Cultures",
+   "recommended_zh": "快速文化",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Fast",
+     "zh": "快速",
+     "basis": "官方 culture_trait_fast_learners：Fast Learners→快速学习"
+    },
+    {
+     "component": "Culture",
+     "zh": "文化",
+     "basis": "官方 culture：Culture→文化"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CityFastZonesGrowth",
+   "value": 136,
+   "term_en": "City Fast Zones Growth",
+   "recommended_zh": "城市区域快速成长",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    },
+    {
+     "component": "Fast",
+     "zh": "快速",
+     "basis": "官方 culture_trait_fast_learners：Fast Learners→快速学习"
+    },
+    {
+     "component": "Zone",
+     "zh": "区域",
+     "basis": "官方 zones：Zones→区域"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "FmodZones",
+   "value": 137,
+   "term_en": "Fmod Zones",
+   "recommended_zh": "FMOD区域",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Zone",
+     "zh": "区域",
+     "basis": "官方 zones：Zones→区域"
+    }
+   ],
+   "note": "FMOD 为音频中间件名，保留；官方无译名。"
+  },
+  {
+   "enum": "CityInfiniteResources",
+   "value": 138,
+   "term_en": "City Infinite Resources",
+   "recommended_zh": "城市无限资源",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    },
+    {
+     "component": "Resources",
+     "zh": "资源",
+     "basis": "官方 resources：Resources→资源"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CityFastConstruction",
+   "value": 139,
+   "term_en": "City Fast Construction",
+   "recommended_zh": "城市快速建造",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    },
+    {
+     "component": "Fast",
+     "zh": "快速",
+     "basis": "官方 culture_trait_fast_learners：Fast Learners→快速学习"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CityFastUpgrades",
+   "value": 140,
+   "term_en": "City Fast Upgrades",
+   "recommended_zh": "城市快速升级",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    },
+    {
+     "component": "Fast",
+     "zh": "快速",
+     "basis": "官方 culture_trait_fast_learners：Fast Learners→快速学习"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CityFastPopGrowth",
+   "value": 141,
+   "term_en": "City Fast Pop Growth",
+   "recommended_zh": "城市人口快速增长",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    },
+    {
+     "component": "Fast",
+     "zh": "快速",
+     "basis": "官方 culture_trait_fast_learners：Fast Learners→快速学习"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CityUnlimitedHouses",
+   "value": 142,
+   "term_en": "City Unlimited Houses",
+   "recommended_zh": "城市无限房屋",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    },
+    {
+     "component": "House",
+     "zh": "房屋",
+     "basis": "官方 house：House→房屋"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "CityUnlimitedZoneRange",
+   "value": 143,
+   "term_en": "City Unlimited Zone Range",
+   "recommended_zh": "城市无限区域范围",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    },
+    {
+     "component": "Zone",
+     "zh": "区域",
+     "basis": "官方 zones：Zones→区域"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "UnitsAlwaysFast",
+   "value": 144,
+   "term_en": "Units Always Fast",
+   "recommended_zh": "单位始终高速",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    },
+    {
+     "component": "Fast",
+     "zh": "快速",
+     "basis": "官方 culture_trait_fast_learners：Fast Learners→快速学习"
+    }
+   ],
+   "note": "指单位始终高速移动；备选“单位始终快速”。"
+  },
+  {
+   "enum": "OverlaySoundsAttached",
+   "value": 145,
+   "term_en": "Overlay Sounds Attached",
+   "recommended_zh": "叠加显示附着音效",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "Sounds",
+     "zh": "声音",
+     "basis": "官方 sounds：Sounds→声音"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "OverlaySounds",
+   "value": 146,
+   "term_en": "Overlay Sounds",
+   "recommended_zh": "叠加显示音效",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "Sounds",
+     "zh": "声音",
+     "basis": "官方 sounds：Sounds→声音"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "OverlaySoundsActive",
+   "value": 147,
+   "term_en": "Overlay Sounds Active",
+   "recommended_zh": "叠加显示活动音效",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "Sounds",
+     "zh": "声音",
+     "basis": "官方 sounds：Sounds→声音"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "OverlayActorCivs",
+   "value": 148,
+   "term_en": "Overlay Actor Civs",
+   "recommended_zh": "叠加显示文明实体",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "Actor",
+     "zh": "实体",
+     "basis": "官方 tab_debug_actors：Actors→实体"
+    },
+    {
+     "component": "Civ",
+     "zh": "文明",
+     "basis": "官方 sort_by_civs：civ→文明"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "OverlayBoatTransport",
+   "value": 149,
+   "term_en": "Overlay Boat Transport",
+   "recommended_zh": "叠加显示船只运输",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "Boat",
+     "zh": "船",
+     "basis": "官方 boat：Boat→船"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "OverlayActorMobs",
+   "value": 150,
+   "term_en": "Overlay Actor Mobs",
+   "recommended_zh": "叠加显示生物实体",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "Actor",
+     "zh": "实体",
+     "basis": "官方 tab_debug_actors：Actors→实体"
+    },
+    {
+     "component": "Mob",
+     "zh": "生物",
+     "basis": "官方 mobs：Mobs→生物"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "OverlayCursorActor",
+   "value": 151,
+   "term_en": "Overlay Cursor Actor",
+   "recommended_zh": "叠加显示光标实体",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "Cursor",
+     "zh": "光标",
+     "basis": "官方 tab_debug_cursor：Cursor→光标"
+    },
+    {
+     "component": "Actor",
+     "zh": "实体",
+     "basis": "官方 tab_debug_actors：Actors→实体"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "OverlayActorFavoritesOnly",
+   "value": 152,
+   "term_en": "Overlay Actor Favorites Only",
+   "recommended_zh": "仅叠加显示收藏实体",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "Actor",
+     "zh": "实体",
+     "basis": "官方 tab_debug_actors：Actors→实体"
+    },
+    {
+     "component": "Favorite",
+     "zh": "收藏",
+     "basis": "官方 favorite_items：Favorite Items→收藏物品"
+    }
+   ],
+   "note": "9 字；按钮上限边缘，观察是否溢出。"
+  },
+  {
+   "enum": "OverlayActorGroupLeaderOnly",
+   "value": 153,
+   "term_en": "Overlay Actor Group Leader Only",
+   "recommended_zh": "仅叠加显示群体领袖",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "Actor",
+     "zh": "实体",
+     "basis": "官方 tab_debug_actors：Actors→实体"
+    },
+    {
+     "component": "Leader",
+     "zh": "领袖",
+     "basis": "官方 happiness_become_leader：Became a leader→成为领袖"
+    }
+   ],
+   "note": "9 字；Group Leader=群体领袖，备选“仅叠加显示领袖”。"
+  },
+  {
+   "enum": "OverlayArmies",
+   "value": 154,
+   "term_en": "Overlay Armies",
+   "recommended_zh": "叠加显示军队",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "Army",
+     "zh": "军队",
+     "basis": "官方 army：Army→军队"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "OverlayCivBuildings",
+   "value": 155,
+   "term_en": "Overlay Civ Buildings",
+   "recommended_zh": "叠加显示文明建筑",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "Civ",
+     "zh": "文明",
+     "basis": "官方 sort_by_civs：civ→文明"
+    },
+    {
+     "component": "Building",
+     "zh": "建筑",
+     "basis": "官方 buildings：Buildings→建筑"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "OverlayTrees",
+   "value": 156,
+   "term_en": "Overlay Trees",
+   "recommended_zh": "叠加显示树木",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "Trees",
+     "zh": "树木",
+     "basis": "官方 world_laws_tab_trees：Trees→树木"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "OverlayPlants",
+   "value": 157,
+   "term_en": "Overlay Plants",
+   "recommended_zh": "叠加显示植物",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "Plants",
+     "zh": "植物",
+     "basis": "官方 world_laws_tab_plants：Plants→植物"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "OverlayOtherBuildings",
+   "value": 158,
+   "term_en": "Overlay Other Buildings",
+   "recommended_zh": "叠加显示其他建筑",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "Building",
+     "zh": "建筑",
+     "basis": "官方 buildings：Buildings→建筑"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "OverlayCity",
+   "value": 159,
+   "term_en": "Overlay City",
+   "recommended_zh": "叠加显示城市",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "OverlayCityTasks",
+   "value": 160,
+   "term_en": "Overlay City Tasks",
+   "recommended_zh": "叠加显示城市任务",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    },
+    {
+     "component": "Task",
+     "zh": "任务",
+     "basis": "官方 task：Task→任务"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "OverlayKingdom",
+   "value": 161,
+   "term_en": "Overlay Kingdom",
+   "recommended_zh": "叠加显示王国",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Overlay",
+     "zh": "叠加显示",
+     "basis": "建议词（glossary: recommended；官方 map_names_description 有“地图叠加层”，age_overlay_effect 译“纪元滤镜强度”）"
+    },
+    {
+     "component": "Kingdom",
+     "zh": "王国",
+     "basis": "官方 kingdom：Kingdom→王国"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "BoatPassengerLines",
+   "value": 162,
+   "term_en": "Boat Passenger Lines",
+   "recommended_zh": "船只乘客线路",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Boat",
+     "zh": "船",
+     "basis": "官方 boat：Boat→船"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "BuildingResidents",
+   "value": 163,
+   "term_en": "Building Residents",
+   "recommended_zh": "建筑居民",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Building",
+     "zh": "建筑",
+     "basis": "官方 buildings：Buildings→建筑"
+    },
+    {
+     "component": "Residents",
+     "zh": "居民",
+     "basis": "官方 residents：Residents→居民"
+    }
+   ],
+   "note": "Residents 官方→居民。"
+  },
+  {
+   "enum": "Lovers",
+   "value": 164,
+   "term_en": "Lovers",
+   "recommended_zh": "爱人",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [],
+   "note": "官方 lover：Lover→爱人（二轮审校更正）。"
+  },
+  {
+   "enum": "ShowMoneyIcons",
+   "value": 165,
+   "term_en": "Show Money Icons",
+   "recommended_zh": "显示金钱图标",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Show",
+     "zh": "显示",
+     "basis": "官方 dt_show_averages：Show average values→显示平均值"
+    },
+    {
+     "component": "Money",
+     "zh": "金钱",
+     "basis": "官方 attackers_money：Attackers Money→进攻方金钱"
+    },
+    {
+     "component": "Icons",
+     "zh": "图标",
+     "basis": "官方 icons_happiness：Show Happiness Icons→显示幸福图标"
+    }
+   ],
+   "note": "官方 attackers_money：Money→金钱。"
+  },
+  {
+   "enum": "ShowKingdomIcons",
+   "value": 166,
+   "term_en": "Show Kingdom Icons",
+   "recommended_zh": "显示王国图标",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Show",
+     "zh": "显示",
+     "basis": "官方 dt_show_averages：Show average values→显示平均值"
+    },
+    {
+     "component": "Kingdom",
+     "zh": "王国",
+     "basis": "官方 kingdom：Kingdom→王国"
+    },
+    {
+     "component": "Icons",
+     "zh": "图标",
+     "basis": "官方 icons_happiness：Show Happiness Icons→显示幸福图标"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "DeadUnits",
+   "value": 167,
+   "term_en": "Dead Units",
+   "recommended_zh": "死亡单位",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "DrawBadLinksDiag",
+   "value": 168,
+   "term_en": "Draw Bad Links Diag",
+   "recommended_zh": "绘制错误链接诊断",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Draw",
+     "zh": "绘制",
+     "basis": "官方 border_brush_description：Draw city borders→绘制城市边界"
+    }
+   ],
+   "note": "Bad Links=错误链接；Diag=诊断。"
+  },
+  {
+   "enum": "UseCameraAspect",
+   "value": 169,
+   "term_en": "Use Camera Aspect",
+   "recommended_zh": "使用相机宽高比",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [],
+   "note": ""
+  },
+  {
+   "enum": "ScaleEffectEnabled",
+   "value": 170,
+   "term_en": "Scale Effect Enabled",
+   "recommended_zh": "缩放效果已启用",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Enabled",
+     "zh": "已启用",
+     "basis": "官方 genes_enabled：Genes Enabled→基因已启用"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "LavaGlow",
+   "value": 171,
+   "term_en": "Lava Glow",
+   "recommended_zh": "熔岩发光",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Lava",
+     "zh": "熔岩",
+     "basis": "官方 lava：Lava→熔岩"
+    }
+   ],
+   "note": "官方 lava→熔岩。"
+  },
+  {
+   "enum": "TesterLibs",
+   "value": 172,
+   "term_en": "Tester Libs",
+   "recommended_zh": "测试器库",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [],
+   "note": ""
+  },
+  {
+   "enum": "ShowLayoutGroupGrid",
+   "value": 173,
+   "term_en": "Show Layout Group Grid",
+   "recommended_zh": "显示布局网格",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Show",
+     "zh": "显示",
+     "basis": "官方 dt_show_averages：Show average values→显示平均值"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ShowHiddenStats",
+   "value": 174,
+   "term_en": "Show Hidden Stats",
+   "recommended_zh": "显示隐藏属性",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Show",
+     "zh": "显示",
+     "basis": "官方 dt_show_averages：Show average values→显示平均值"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "OverrideUnitShooting",
+   "value": 175,
+   "term_en": "Override Unit Shooting",
+   "recommended_zh": "接管单位射击",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    }
+   ],
+   "note": "Override 在调试里是“强制接管/覆盖”；备选“覆盖单位射击”。"
+  },
+  {
+   "enum": "OverrideUnitWalking",
+   "value": 176,
+   "term_en": "Override Unit Walking",
+   "recommended_zh": "接管单位行走",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "IgnoreDamage",
+   "value": 177,
+   "term_en": "Ignore Damage",
+   "recommended_zh": "无视伤害",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Damage",
+     "zh": "伤害",
+     "basis": "官方 damage：Damage→伤害"
+    }
+   ],
+   "note": "Damage 官方 damage→伤害。"
+  },
+  {
+   "enum": "DebugTooltipUI",
+   "value": 178,
+   "term_en": "Debug Tooltip UI",
+   "recommended_zh": "调试控件工具提示",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Debug",
+     "zh": "调试",
+     "basis": "官方 button_debug_button：Debug menu→调试菜单"
+    }
+   ],
+   "note": "UI 官方 show_ui→控件。"
+  },
+  {
+   "enum": "DebugTooltipActorAI",
+   "value": 179,
+   "term_en": "Debug Tooltip Actor AI",
+   "recommended_zh": "调试实体AI工具提示",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Debug",
+     "zh": "调试",
+     "basis": "官方 button_debug_button：Debug menu→调试菜单"
+    },
+    {
+     "component": "Actor",
+     "zh": "实体",
+     "basis": "官方 tab_debug_actors：Actors→实体"
+    },
+    {
+     "component": "AI",
+     "zh": "AI",
+     "basis": "建议保留英文（glossary: recommended）"
+    }
+   ],
+   "note": "含 AI 与实体；9 个单位（AI 计 2）。"
+  },
+  {
+   "enum": "DebugCityReproduction",
+   "value": 180,
+   "term_en": "Debug City Reproduction",
+   "recommended_zh": "调试城市繁殖",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Debug",
+     "zh": "调试",
+     "basis": "官方 button_debug_button：Debug menu→调试菜单"
+    },
+    {
+     "component": "City",
+     "zh": "城市",
+     "basis": "官方 happiness_conquered_city：a city→城市"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "DebugPowerBarTooltipTaxonomy",
+   "value": 181,
+   "term_en": "Debug Power Bar Tooltip Taxonomy",
+   "recommended_zh": "调试权能栏分类提示",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Debug",
+     "zh": "调试",
+     "basis": "官方 button_debug_button：Debug menu→调试菜单"
+    }
+   ],
+   "note": "Taxonomy=分类；权能栏为 power bar 的常用译法。"
+  },
+  {
+   "enum": "DebugPowerBarTooltipStartingCivMetas",
+   "value": 182,
+   "term_en": "Debug Power Bar Tooltip Starting Civ Metas",
+   "recommended_zh": "调试权能栏初始文明元数据",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Debug",
+     "zh": "调试",
+     "basis": "官方 button_debug_button：Debug menu→调试菜单"
+    },
+    {
+     "component": "Civ",
+     "zh": "文明",
+     "basis": "官方 sort_by_civs：civ→文明"
+    }
+   ],
+   "note": "非按钮，长度放宽；Metas=元数据。"
+  },
+  {
+   "enum": "DebugPowerBarTooltipSpeciesTraits",
+   "value": 183,
+   "term_en": "Debug Power Bar Tooltip Species Traits",
+   "recommended_zh": "调试权能栏物种特质提示",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Debug",
+     "zh": "调试",
+     "basis": "官方 button_debug_button：Debug menu→调试菜单"
+    },
+    {
+     "component": "Trait",
+     "zh": "特质",
+     "basis": "官方 trait：Trait→特质"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "DebugTownPlans",
+   "value": 184,
+   "term_en": "Debug Town Plans",
+   "recommended_zh": "调试城镇计划",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Debug",
+     "zh": "调试",
+     "basis": "官方 button_debug_button：Debug menu→调试菜单"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "InspectObjectsOnClick",
+   "value": 185,
+   "term_en": "Inspect Objects On Click",
+   "recommended_zh": "点击检查对象",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [],
+   "note": ""
+  },
+  {
+   "enum": "BenchAiEnabled",
+   "value": 186,
+   "term_en": "Bench Ai Enabled",
+   "recommended_zh": "AI基准测试已启用",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "AI",
+     "zh": "AI",
+     "basis": "建议保留英文（glossary: recommended）"
+    },
+    {
+     "component": "Enabled",
+     "zh": "已启用",
+     "basis": "官方 genes_enabled：Genes Enabled→基因已启用"
+    }
+   ],
+   "note": "Bench=基准测试（官方 dt_enable_bench：启用所有基准）。"
+  },
+  {
+   "enum": "ArtForceSkinLeader",
+   "value": 187,
+   "term_en": "Art Force Skin Leader",
+   "recommended_zh": "强制领袖皮肤",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Leader",
+     "zh": "领袖",
+     "basis": "官方 happiness_become_leader：Became a leader→成为领袖"
+    }
+   ],
+   "note": "位于美术分区 content_art（tab_debug_art→艺术）；为控长不加“美术：”前缀。"
+  },
+  {
+   "enum": "ArtForceSkinKing",
+   "value": 188,
+   "term_en": "Art Force Skin King",
+   "recommended_zh": "强制国王皮肤",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "King",
+     "zh": "国王",
+     "basis": "官方 king：King→国王"
+    }
+   ],
+   "note": "位于美术分区 content_art。"
+  },
+  {
+   "enum": "ArtForceSkinWarrior",
+   "value": 189,
+   "term_en": "Art Force Skin Warrior",
+   "recommended_zh": "强制战士皮肤",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Warrior",
+     "zh": "战士",
+     "basis": "官方 warriors：Warriors→战士"
+    }
+   ],
+   "note": "位于美术分区 content_art。"
+  },
+  {
+   "enum": "ArtForceSkinBaby",
+   "value": 190,
+   "term_en": "Art Force Skin Baby",
+   "recommended_zh": "强制婴儿皮肤",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [],
+   "note": "位于美术分区 content_art。"
+  },
+  {
+   "enum": "DebugFocusUnitTasks",
+   "value": 191,
+   "term_en": "Debug Focus Unit Tasks",
+   "recommended_zh": "调试：聚焦单位任务",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Debug",
+     "zh": "调试",
+     "basis": "官方 button_debug_button：Debug menu→调试菜单"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    },
+    {
+     "component": "Task",
+     "zh": "任务",
+     "basis": "官方 task：Task→任务"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "DebugUnitHotkeys",
+   "value": 192,
+   "term_en": "Debug Unit Hotkeys",
+   "recommended_zh": "调试：单位热键",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Debug",
+     "zh": "调试",
+     "basis": "官方 button_debug_button：Debug menu→调试菜单"
+    },
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    },
+    {
+     "component": "Hotkey",
+     "zh": "热键",
+     "basis": "官方 hotkey_cancel：Hotkey→热键"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "DebugWindowHotkeys",
+   "value": 193,
+   "term_en": "Debug Window Hotkeys",
+   "recommended_zh": "调试：窗口热键",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Debug",
+     "zh": "调试",
+     "basis": "官方 button_debug_button：Debug menu→调试菜单"
+    },
+    {
+     "component": "Hotkey",
+     "zh": "热键",
+     "basis": "官方 hotkey_cancel：Hotkey→热键"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "DebugMonolith",
+   "value": 194,
+   "term_en": "Debug Monolith",
+   "recommended_zh": "调试黑色方碑",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Debug",
+     "zh": "调试",
+     "basis": "官方 button_debug_button：Debug menu→调试菜单"
+    },
+    {
+     "component": "Monolith",
+     "zh": "黑色方碑",
+     "basis": "官方 monolith：Monolith→黑色方碑"
+    }
+   ],
+   "note": "官方 monolith→黑色方碑。"
+  },
+  {
+   "enum": "DebugButton",
+   "value": 195,
+   "term_en": "Debug Button",
+   "recommended_zh": "调试按钮",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Debug",
+     "zh": "调试",
+     "basis": "官方 button_debug_button：Debug menu→调试菜单"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "ControlledUnitsAttackRaycast",
+   "value": 196,
+   "term_en": "Controlled Units Attack Raycast",
+   "recommended_zh": "受控单位攻击射线",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Unit",
+     "zh": "单位",
+     "basis": "官方 world_laws_tab_units：Units→单位"
+    },
+    {
+     "component": "Attack",
+     "zh": "攻击",
+     "basis": "官方 possession_tip_attack：Attack→攻击"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "enum": "GenerateNewMapOnMapLoadingError",
+   "value": 197,
+   "term_en": "Generate New Map On Map Loading Error",
+   "recommended_zh": "地图加载出错时生成新地图",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": false,
+   "section_key": null,
+   "components": [],
+   "note": "非按钮，长度放宽。"
+  },
+  {
+   "enum": "DebugIdleSounds",
+   "value": 198,
+   "term_en": "Debug Idle Sounds",
+   "recommended_zh": "调试闲置音效",
+   "status": "recommended",
+   "source_key": null,
+   "in_panel": true,
+   "section_key": null,
+   "components": [
+    {
+     "component": "Debug",
+     "zh": "调试",
+     "basis": "官方 button_debug_button：Debug menu→调试菜单"
+    },
+    {
+     "component": "Sounds",
+     "zh": "声音",
+     "basis": "官方 sounds：Sounds→声音"
+    }
+   ],
+   "note": ""
+  }
+ ]
+}

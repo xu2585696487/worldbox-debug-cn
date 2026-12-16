@@ -1,0 +1,706 @@
+{
+  "ok": true,
+  "problems": [],
+  "original": {
+    "object_count": 290154,
+    "type_counts": {
+      "Material": 72,
+      "Texture2D": 7911,
+      "Shader": 26,
+      "TextAsset": 2881,
+      "AnimationClip": 22,
+      "AudioClip": 1,
+      "AnimatorController": 11,
+      "MonoScript": 1,
+      "Font": 18,
+      "Sprite": 25307,
+      "GameObject": 49768,
+      "Transform": 1058,
+      "MeshRenderer": 12,
+      "MeshFilter": 7,
+      "BoxCollider": 5,
+      "AudioSource": 1,
+      "Animator": 2071,
+      "TextMesh": 5,
+      "Animation": 1,
+      "SphereCollider": 7,
+      "ParticleSystem": 8,
+      "ParticleSystemRenderer": 8,
+      "SpriteRenderer": 147,
+      "CanvasRenderer": 40149,
+      "Canvas": 9,
+      "RectTransform": 48710,
+      "CanvasGroup": 1771,
+      "TilemapRenderer": 1,
+      "SpriteAtlas": 2,
+      "Tilemap": 1,
+      "MonoBehaviour": 110163
+    },
+    "unity_version": "2022.3.60f1",
+    "header_version": 22,
+    "file_size": 116472640,
+    "metadata_size": 6995678,
+    "data_offset": 6995728,
+    "path": "D:\\steam\\steamapps\\common\\worldbox\\worldbox_Data\\resources.assets",
+    "sha256": "ae23bc338c820745a332458aae8006e2d120ef96f2710197adf8eb8d8b3e6ce4"
+  },
+  "patched": {
+    "object_count": 290154,
+    "type_counts": {
+      "Material": 72,
+      "Texture2D": 7911,
+      "Shader": 26,
+      "TextAsset": 2881,
+      "AnimationClip": 22,
+      "AudioClip": 1,
+      "AnimatorController": 11,
+      "MonoScript": 1,
+      "Font": 18,
+      "Sprite": 25307,
+      "GameObject": 49768,
+      "Transform": 1058,
+      "MeshRenderer": 12,
+      "MeshFilter": 7,
+      "BoxCollider": 5,
+      "AudioSource": 1,
+      "Animator": 2071,
+      "TextMesh": 5,
+      "Animation": 1,
+      "SphereCollider": 7,
+      "ParticleSystem": 8,
+      "ParticleSystemRenderer": 8,
+      "SpriteRenderer": 147,
+      "CanvasRenderer": 40149,
+      "Canvas": 9,
+      "RectTransform": 48710,
+      "CanvasGroup": 1771,
+      "TilemapRenderer": 1,
+      "SpriteAtlas": 2,
+      "Tilemap": 1,
+      "MonoBehaviour": 110163
+    },
+    "unity_version": "2022.3.60f1",
+    "header_version": 22,
+    "file_size": 116473392,
+    "metadata_size": 6995678,
+    "data_offset": 6995728,
+    "path": "D:\\DS Bot\\worldbox-debug-cn\\patch\\out\\resources.assets",
+    "sha256": "afe9c678f52d11d893ae91fcacddc3a7e0d0493671c38b875d29abb597baab7a"
+  },
+  "size_delta": 752,
+  "metadata_size_delta": 0,
+  "data_offset_delta": 0,
+  "object_diffs": [
+    {
+      "path_id": 9881,
+      "type": "TextAsset",
+      "old_byte_size": 1648,
+      "new_byte_size": 2380
+    },
+    {
+      "path_id": 181045,
+      "type": "MonoBehaviour",
+      "old_byte_size": 188,
+      "new_byte_size": 188
+    },
+    {
+      "path_id": 181577,
+      "type": "MonoBehaviour",
+      "old_byte_size": 164,
+      "new_byte_size": 172
+    },
+    {
+      "path_id": 184411,
+      "type": "MonoBehaviour",
+      "old_byte_size": 188,
+      "new_byte_size": 192
+    },
+    {
+      "path_id": 184692,
+      "type": "MonoBehaviour",
+      "old_byte_size": 296,
+      "new_byte_size": 312
+    },
+    {
+      "path_id": 190746,
+      "type": "MonoBehaviour",
+      "old_byte_size": 176,
+      "new_byte_size": 168
+    },
+    {
+      "path_id": 193700,
+      "type": "MonoBehaviour",
+      "old_byte_size": 160,
+      "new_byte_size": 168
+    },
+    {
+      "path_id": 203396,
+      "type": "MonoBehaviour",
+      "old_byte_size": 168,
+      "new_byte_size": 168
+    },
+    {
+      "path_id": 211475,
+      "type": "MonoBehaviour",
+      "old_byte_size": 184,
+      "new_byte_size": 192
+    },
+    {
+      "path_id": 215397,
+      "type": "MonoBehaviour",
+      "old_byte_size": 220,
+      "new_byte_size": 220
+    },
+    {
+      "path_id": 216448,
+      "type": "MonoBehaviour",
+      "old_byte_size": 160,
+      "new_byte_size": 160
+    },
+    {
+      "path_id": 218498,
+      "type": "MonoBehaviour",
+      "old_byte_size": 164,
+      "new_byte_size": 168
+    },
+    {
+      "path_id": 219611,
+      "type": "MonoBehaviour",
+      "old_byte_size": 160,
+      "new_byte_size": 156
+    },
+    {
+      "path_id": 220935,
+      "type": "MonoBehaviour",
+      "old_byte_size": 180,
+      "new_byte_size": 184
+    },
+    {
+      "path_id": 221293,
+      "type": "MonoBehaviour",
+      "old_byte_size": 172,
+      "new_byte_size": 172
+    },
+    {
+      "path_id": 222144,
+      "type": "MonoBehaviour",
+      "old_byte_size": 156,
+      "new_byte_size": 156
+    },
+    {
+      "path_id": 224618,
+      "type": "MonoBehaviour",
+      "old_byte_size": 156,
+      "new_byte_size": 156
+    },
+    {
+      "path_id": 227825,
+      "type": "MonoBehaviour",
+      "old_byte_size": 164,
+      "new_byte_size": 168
+    },
+    {
+      "path_id": 230462,
+      "type": "MonoBehaviour",
+      "old_byte_size": 160,
+      "new_byte_size": 160
+    },
+    {
+      "path_id": 230603,
+      "type": "MonoBehaviour",
+      "old_byte_size": 168,
+      "new_byte_size": 168
+    },
+    {
+      "path_id": 241943,
+      "type": "MonoBehaviour",
+      "old_byte_size": 172,
+      "new_byte_size": 172
+    },
+    {
+      "path_id": 244882,
+      "type": "MonoBehaviour",
+      "old_byte_size": 156,
+      "new_byte_size": 156
+    },
+    {
+      "path_id": 247109,
+      "type": "MonoBehaviour",
+      "old_byte_size": 168,
+      "new_byte_size": 172
+    },
+    {
+      "path_id": 251632,
+      "type": "MonoBehaviour",
+      "old_byte_size": 168,
+      "new_byte_size": 168
+    },
+    {
+      "path_id": 253442,
+      "type": "MonoBehaviour",
+      "old_byte_size": 168,
+      "new_byte_size": 168
+    },
+    {
+      "path_id": 254900,
+      "type": "MonoBehaviour",
+      "old_byte_size": 156,
+      "new_byte_size": 156
+    },
+    {
+      "path_id": 255670,
+      "type": "MonoBehaviour",
+      "old_byte_size": 164,
+      "new_byte_size": 172
+    },
+    {
+      "path_id": 263041,
+      "type": "MonoBehaviour",
+      "old_byte_size": 168,
+      "new_byte_size": 168
+    },
+    {
+      "path_id": 264037,
+      "type": "MonoBehaviour",
+      "old_byte_size": 212,
+      "new_byte_size": 196
+    },
+    {
+      "path_id": 265123,
+      "type": "MonoBehaviour",
+      "old_byte_size": 172,
+      "new_byte_size": 172
+    },
+    {
+      "path_id": 265409,
+      "type": "MonoBehaviour",
+      "old_byte_size": 184,
+      "new_byte_size": 180
+    },
+    {
+      "path_id": 266314,
+      "type": "MonoBehaviour",
+      "old_byte_size": 196,
+      "new_byte_size": 196
+    },
+    {
+      "path_id": 270659,
+      "type": "MonoBehaviour",
+      "old_byte_size": 160,
+      "new_byte_size": 156
+    },
+    {
+      "path_id": 271038,
+      "type": "MonoBehaviour",
+      "old_byte_size": 184,
+      "new_byte_size": 188
+    },
+    {
+      "path_id": 271699,
+      "type": "MonoBehaviour",
+      "old_byte_size": 164,
+      "new_byte_size": 164
+    },
+    {
+      "path_id": 272457,
+      "type": "MonoBehaviour",
+      "old_byte_size": 156,
+      "new_byte_size": 156
+    },
+    {
+      "path_id": 272801,
+      "type": "MonoBehaviour",
+      "old_byte_size": 180,
+      "new_byte_size": 184
+    },
+    {
+      "path_id": 276909,
+      "type": "MonoBehaviour",
+      "old_byte_size": 164,
+      "new_byte_size": 168
+    },
+    {
+      "path_id": 277882,
+      "type": "MonoBehaviour",
+      "old_byte_size": 176,
+      "new_byte_size": 176
+    },
+    {
+      "path_id": 282495,
+      "type": "MonoBehaviour",
+      "old_byte_size": 160,
+      "new_byte_size": 160
+    },
+    {
+      "path_id": 284408,
+      "type": "MonoBehaviour",
+      "old_byte_size": 168,
+      "new_byte_size": 168
+    },
+    {
+      "path_id": 284853,
+      "type": "MonoBehaviour",
+      "old_byte_size": 252,
+      "new_byte_size": 248
+    },
+    {
+      "path_id": 289371,
+      "type": "MonoBehaviour",
+      "old_byte_size": 244,
+      "new_byte_size": 232
+    }
+  ],
+  "object_diff_count": 43,
+  "allowed_diff_ids": [
+    9881,
+    181045,
+    181577,
+    184411,
+    184692,
+    190746,
+    193700,
+    203396,
+    211475,
+    215397,
+    216448,
+    218498,
+    219611,
+    220935,
+    221293,
+    222144,
+    224618,
+    227825,
+    230462,
+    230603,
+    241943,
+    244882,
+    247109,
+    251632,
+    253442,
+    254900,
+    255670,
+    263041,
+    264037,
+    265123,
+    265409,
+    266314,
+    270659,
+    271038,
+    271699,
+    272457,
+    272801,
+    276909,
+    277882,
+    282495,
+    284408,
+    284853,
+    289371
+  ],
+  "static_diff_ids": [
+    181045,
+    181577,
+    184411,
+    184692,
+    190746,
+    193700,
+    203396,
+    211475,
+    215397,
+    216448,
+    218498,
+    219611,
+    220935,
+    221293,
+    222144,
+    224618,
+    227825,
+    230462,
+    230603,
+    241943,
+    244882,
+    247109,
+    251632,
+    253442,
+    254900,
+    255670,
+    263041,
+    264037,
+    265123,
+    265409,
+    266314,
+    270659,
+    271038,
+    271699,
+    272457,
+    272801,
+    276909,
+    277882,
+    282495,
+    284408,
+    284853,
+    289371
+  ],
+  "locale_diff_ids": [
+    9881
+  ],
+  "unexpected_diffs": [],
+  "readback": {
+    "244882": {
+      "ok": true,
+      "expected": "实体#1",
+      "actual": "实体#1"
+    },
+    "272457": {
+      "ok": true,
+      "expected": "实体#1",
+      "actual": "实体#1"
+    },
+    "254900": {
+      "ok": true,
+      "expected": "实体#1",
+      "actual": "实体#1"
+    },
+    "224618": {
+      "ok": true,
+      "expected": "实体#1",
+      "actual": "实体#1"
+    },
+    "222144": {
+      "ok": true,
+      "expected": "实体#1",
+      "actual": "实体#1"
+    },
+    "241943": {
+      "ok": true,
+      "expected": "美术内容\n企鹅区",
+      "actual": "美术内容\n企鹅区"
+    },
+    "282495": {
+      "ok": true,
+      "expected": "自动游玩",
+      "actual": "自动游玩"
+    },
+    "203396": {
+      "ok": true,
+      "expected": "销毁模拟对象",
+      "actual": "销毁模拟对象"
+    },
+    "253442": {
+      "ok": true,
+      "expected": "测试图表窗口",
+      "actual": "测试图表窗口"
+    },
+    "181577": {
+      "ok": true,
+      "expected": "测试基因编辑器",
+      "actual": "测试基因编辑器"
+    },
+    "255670": {
+      "ok": true,
+      "expected": "测试基因编辑器",
+      "actual": "测试基因编辑器"
+    },
+    "247109": {
+      "ok": true,
+      "expected": "测试元对象窗口",
+      "actual": "测试元对象窗口"
+    },
+    "271699": {
+      "ok": true,
+      "expected": "测试多图表",
+      "actual": "测试多图表"
+    },
+    "263041": {
+      "ok": true,
+      "expected": "测试随机权能",
+      "actual": "测试随机权能"
+    },
+    "284408": {
+      "ok": true,
+      "expected": "测试生成建筑",
+      "actual": "测试生成建筑"
+    },
+    "218498": {
+      "ok": true,
+      "expected": "测试生成单位",
+      "actual": "测试生成单位"
+    },
+    "230603": {
+      "ok": true,
+      "expected": "测试单位选择",
+      "actual": "测试单位选择"
+    },
+    "230462": {
+      "ok": true,
+      "expected": "测试窗口",
+      "actual": "测试窗口"
+    },
+    "265123": {
+      "ok": true,
+      "expected": "测试窗口工具提示",
+      "actual": "测试窗口工具提示"
+    },
+    "251632": {
+      "ok": true,
+      "expected": "测试世界变化",
+      "actual": "测试世界变化"
+    },
+    "227825": {
+      "ok": true,
+      "expected": "测试世界熔岩",
+      "actual": "测试世界熔岩"
+    },
+    "276909": {
+      "ok": true,
+      "expected": "测试世界坑洞",
+      "actual": "测试世界坑洞"
+    },
+    "193700": {
+      "ok": true,
+      "expected": "自动检测程序",
+      "actual": "自动检测程序"
+    },
+    "270659": {
+      "ok": true,
+      "expected": "建筑#1",
+      "actual": "建筑#1"
+    },
+    "219611": {
+      "ok": true,
+      "expected": "建筑#1",
+      "actual": "建筑#1"
+    },
+    "265409": {
+      "ok": true,
+      "expected": "一个都抓不到\n¯\\_(ツ)_/¯",
+      "actual": "一个都抓不到\n¯\\_(ツ)_/¯"
+    },
+    "184692": {
+      "ok": true,
+      "expected": "文明作弊，用于调试/测试\n会破坏游戏机制/平衡的内容。部分城市相关内容会\n严重破坏文明逻辑，导致意想不到的怪异行为",
+      "actual": "文明作弊，用于调试/测试\n会破坏游戏机制/平衡的内容。部分城市相关内容会\n严重破坏文明逻辑，导致意想不到的怪异行为"
+    },
+    "266314": {
+      "ok": true,
+      "expected": "光标高亮\n高亮显示区域/地区/区块",
+      "actual": "光标高亮\n高亮显示区域/地区/区块"
+    },
+    "271038": {
+      "ok": true,
+      "expected": "有变动\n可视化刚刚更新的内容",
+      "actual": "有变动\n可视化刚刚更新的内容"
+    },
+    "277882": {
+      "ok": true,
+      "expected": "显示地图叠加层\n卡顿",
+      "actual": "显示地图叠加层\n卡顿"
+    },
+    "190746": {
+      "ok": true,
+      "expected": "一般\n一般事项",
+      "actual": "一般\n一般事项"
+    },
+    "272801": {
+      "ok": true,
+      "expected": "格雷格\n千万别按。格雷格",
+      "actual": "格雷格\n千万别按。格雷格"
+    },
+    "220935": {
+      "ok": true,
+      "expected": "高亮显示其他内容\n之类的",
+      "actual": "高亮显示其他内容\n之类的"
+    },
+    "215397": {
+      "ok": true,
+      "expected": "移动端——不会移除你的购买内容\n重启游戏即可恢复",
+      "actual": "移动端——不会移除你的购买内容\n重启游戏即可恢复"
+    },
+    "289371": {
+      "ok": true,
+      "expected": "箭头\n显示文明与单位的动向\n单位较多时，部分选项可能会卡顿",
+      "actual": "箭头\n显示文明与单位的动向\n单位较多时，部分选项可能会卡顿"
+    },
+    "264037": {
+      "ok": true,
+      "expected": "叠加调试文本\n排查AI问题的实用信息",
+      "actual": "叠加调试文本\n排查AI问题的实用信息"
+    },
+    "181045": {
+      "ok": true,
+      "expected": "路径\n可视化寻路。非常卡顿",
+      "actual": "路径\n可视化寻路。非常卡顿"
+    },
+    "221293": {
+      "ok": true,
+      "expected": "其他内容\n之类的",
+      "actual": "其他内容\n之类的"
+    },
+    "284853": {
+      "ok": true,
+      "expected": "系统——又名 SUStem\n可能弄坏游戏导致崩溃。我们用它排查问题。\n最好别碰",
+      "actual": "系统——又名 SUStem\n可能弄坏游戏导致崩溃。我们用它排查问题。\n最好别碰"
+    },
+    "211475": {
+      "ok": true,
+      "expected": "绘制单位市民职业\n用图标显示！",
+      "actual": "绘制单位市民职业\n用图标显示！"
+    },
+    "184411": {
+      "ok": true,
+      "expected": "高亮显示单位职业\n用方块标出！",
+      "actual": "高亮显示单位职业\n用方块标出！"
+    },
+    "216448": {
+      "ok": true,
+      "expected": "调试工具",
+      "actual": "调试工具"
+    }
+  },
+  "locale": {
+    "language": "cz",
+    "resource_path": "locales/cz/debug",
+    "path_id": 9881,
+    "container_file_id": 4,
+    "container_external": "resources.assets",
+    "textasset_name": "debug",
+    "json_valid": true,
+    "added_count": 18,
+    "added_keys": [
+      "actor",
+      "actor_description",
+      "building",
+      "building_description",
+      "idle_adult",
+      "idle_child",
+      "walk_adult",
+      "walk_child",
+      "swim_adult",
+      "swim_child",
+      "random_kingdom_colors",
+      "random_skin_colors",
+      "change_sex",
+      "unban_all_signals",
+      "clear_all_achievements",
+      "clear_all_progress",
+      "unlock_all_achievements",
+      "unlock_all_progress"
+    ],
+    "original_key_count": 39,
+    "final_key_count": 57,
+    "original_keys_order_preserved": true,
+    "appended_order_matches": true,
+    "appended_values_ok": true,
+    "count_ok": true,
+    "collisions_with_original": [],
+    "script_chars_before": 1285,
+    "script_chars_after": 1829,
+    "english_debug": {
+      "resource_path": "locales/en/debug",
+      "path_id": 10813,
+      "file_id": 4,
+      "external": "resources.assets",
+      "unchanged": true,
+      "m_Name": "debug"
+    }
+  }
+}

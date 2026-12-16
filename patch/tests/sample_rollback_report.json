@@ -1,0 +1,10 @@
+{
+    "schema_version":  1,
+    "rolled_back_utc":  "2026-12-16T18:13:11.1740102Z",
+    "backup_dir":  "D:\\DS Bot\\worldbox-debug-cn\\patch\\tests\\backups\\20261217-021309",
+    "target_data_dir":  "D:\\DS Bot\\worldbox-debug-cn\\patch\\tests\\target\\worldbox_Data",
+    "restored":  {
+                     "resources_assets_sha256":  "ae23bc338c820745a332458aae8006e2d120ef96f2710197adf8eb8d8b3e6ce4",
+                     "assembly_csharp_dll_sha256":  "51d275f0168be2f6ca26341ab292406714e694e0270eafcb25b999d5df6dd69f"
+                 }
+}

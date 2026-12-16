@@ -1,0 +1,63 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "sections": [
+      "content_general",
+      "content_overlay_debug_text",
+      "content_overlay_arrows"
+    ],
+    "author": "译文-通用"
+  },
+  "buttons": {
+    "FastSpawn": "快速生成",
+    "Graphy": "Graphy",
+    "SonicSpeed": "超音速",
+    "ShowAmountNearArmy": "显示军队附近数量",
+    "ShowWarriorsCityText": "显示城市战士文本",
+    "ShowCityWeaponsText": "显示城市武器文本",
+    "ShowFoodCityText": "显示城市食物文本",
+    "RenderBigItems": "渲染大型物品",
+    "RenderFavoriteFoods": "渲染收藏食物",
+    "RenderHoldingResources": "渲染手持资源",
+    "BenchAiEnabled": "AI基准已启用",
+
+    "OverlayCity": "叠加显示城市",
+    "OverlayKingdom": "叠加显示王国",
+    "OverlayActorCivs": "叠加显示文明实体",
+    "OverlayActorMobs": "叠加显示生物",
+    "OverlayActorGroupLeaderOnly": "仅叠加显示领袖",
+    "OverlayCursorActor": "叠加显示光标实体",
+    "OverlaySoundsActive": "叠加显示活动音效",
+    "OverlaySoundsAttached": "叠加显示附着音效",
+    "OverlaySounds": "叠加显示音效",
+    "OverlayBoatTransport": "叠加显示船只运输",
+    "OverlayArmies": "叠加显示军队",
+    "OverlayActorFavoritesOnly": "仅叠加显示收藏项",
+    "OverlayCivBuildings": "叠加显示文明建筑",
+    "OverlayTrees": "叠加显示树木",
+    "OverlayPlants": "叠加显示植物",
+    "OverlayOtherBuildings": "叠加显示其他建筑",
+
+    "KingdomDrawAttackTarget": "王国绘制攻击目标",
+    "CivDrawSettleTarget": "文明绘制定居目标",
+    "ArrowsOnlyForCursorCities": "仅光标城市箭头",
+    "ArrowsUnitsAttackTargets": "单位攻击目标箭头",
+    "ArrowUnitsBehActorTarget": "单位行为目标箭头",
+    "ArrowsUnitsNavigationTargets": "单位导航目标箭头",
+    "ArrowsUnitsPaths": "单位路径箭头",
+    "ArrowsUnitsFavoritesOnly": "仅收藏单位箭头",
+    "ArrowsUnitsNextStepPosition": "下一步位置箭头",
+    "ArrowsUnitsNextStepTile": "下一步地块箭头",
+    "ArrowsUnitsCurrentPosition": "单位当前位置箭头",
+    "BoatPassengerLines": "船只乘客线路",
+    "BuildingResidents": "建筑居民",
+    "Lovers": "爱人",
+    "CivDrawCityClaimZone": "文明绘制宣称区"
+  },
+  "static": {
+    "panel.title": "调试工具",
+    "section.content_general.title": "一般\n一般事项",
+    "section.content_overlay_debug_text.title": "叠加调试文本\n排查AI问题的实用信息",
+    "section.content_overlay_arrows.title": "箭头\n显示文明与单位的动向\n单位较多时，部分选项可能会卡顿"
+  }
+}

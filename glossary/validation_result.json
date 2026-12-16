@@ -1,0 +1,292 @@
+{
+ "files": {
+  "general_overlay.json": {
+   "size": 2665,
+   "has_bom": false,
+   "buttons": 42,
+   "static": 4,
+   "author": "译文-通用"
+  },
+  "map_cursor.json": {
+   "size": 2808,
+   "has_bom": false,
+   "buttons": 30,
+   "static": 22,
+   "author": "译文-地图"
+  },
+  "civ_jobs.json": {
+   "size": 2583,
+   "has_bom": false,
+   "buttons": 30,
+   "static": 6,
+   "author": "译文-文明"
+  },
+  "system_misc.json": {
+   "size": 3139,
+   "has_bom": false,
+   "buttons": 43,
+   "static": 5,
+   "author": "译文-系统"
+  }
+ },
+ "errors": [],
+ "warnings": [],
+ "summary": {
+  "files": 4,
+  "buttons_total": 145,
+  "buttons_in_panel_expected": 145,
+  "buttons_missing": 0,
+  "buttons_extra": 0,
+  "static_total": 37,
+  "static_expected": 37,
+  "static_numeric_keys": 22,
+  "static_semantic_keys": 15,
+  "static_roles": {
+   "legacy_autotester_label": 16,
+   "panel_title": 1,
+   "section_title": 20
+  },
+  "buttons_over_6_units": 47,
+  "buttons_over_8_units": 0,
+  "max_button_units": 8.0,
+  "errors": 0,
+  "warnings": 0
+ },
+ "buttons_over_6_units": [
+  {
+   "key": "ShowAmountNearArmy",
+   "zh": "显示军队附近数量",
+   "units": 8.0
+  },
+  {
+   "key": "ShowWarriorsCityText",
+   "zh": "显示城市战士文本",
+   "units": 8.0
+  },
+  {
+   "key": "ShowCityWeaponsText",
+   "zh": "显示城市武器文本",
+   "units": 8.0
+  },
+  {
+   "key": "ShowFoodCityText",
+   "zh": "显示城市食物文本",
+   "units": 8.0
+  },
+  {
+   "key": "OverlayActorCivs",
+   "zh": "叠加显示文明实体",
+   "units": 8.0
+  },
+  {
+   "key": "OverlayCursorActor",
+   "zh": "叠加显示光标实体",
+   "units": 8.0
+  },
+  {
+   "key": "OverlaySoundsActive",
+   "zh": "叠加显示活动音效",
+   "units": 8.0
+  },
+  {
+   "key": "OverlaySoundsAttached",
+   "zh": "叠加显示附着音效",
+   "units": 8.0
+  },
+  {
+   "key": "OverlayBoatTransport",
+   "zh": "叠加显示船只运输",
+   "units": 8.0
+  },
+  {
+   "key": "OverlayActorFavoritesOnly",
+   "zh": "仅叠加显示收藏项",
+   "units": 8.0
+  },
+  {
+   "key": "OverlayCivBuildings",
+   "zh": "叠加显示文明建筑",
+   "units": 8.0
+  },
+  {
+   "key": "OverlayOtherBuildings",
+   "zh": "叠加显示其他建筑",
+   "units": 8.0
+  },
+  {
+   "key": "KingdomDrawAttackTarget",
+   "zh": "王国绘制攻击目标",
+   "units": 8.0
+  },
+  {
+   "key": "CivDrawSettleTarget",
+   "zh": "文明绘制定居目标",
+   "units": 8.0
+  },
+  {
+   "key": "ArrowsUnitsAttackTargets",
+   "zh": "单位攻击目标箭头",
+   "units": 8.0
+  },
+  {
+   "key": "ArrowUnitsBehActorTarget",
+   "zh": "单位行为目标箭头",
+   "units": 8.0
+  },
+  {
+   "key": "ArrowsUnitsNavigationTargets",
+   "zh": "单位导航目标箭头",
+   "units": 8.0
+  },
+  {
+   "key": "ArrowsUnitsCurrentPosition",
+   "zh": "单位当前位置箭头",
+   "units": 8.0
+  },
+  {
+   "key": "RenderIslandsInsideRegionCorners",
+   "zh": "渲染地区内岛屿角",
+   "units": 8.0
+  },
+  {
+   "key": "RenderMapRegionEdges",
+   "zh": "渲染地图地区边缘",
+   "units": 8.0
+  },
+  {
+   "key": "RenderIslandCenterRegions",
+   "zh": "渲染岛屿中心地区",
+   "units": 8.0
+  },
+  {
+   "key": "CursorCityZoneRange",
+   "zh": "光标城市区域范围",
+   "units": 8.0
+  },
+  {
+   "key": "RenderCityDangerZones",
+   "zh": "渲染城市危险区域",
+   "units": 8.0
+  },
+  {
+   "key": "RenderCityCenterZones",
+   "zh": "渲染城市中心区域",
+   "units": 8.0
+  },
+  {
+   "key": "RenderCityFarmPlaces",
+   "zh": "渲染城市农田位置",
+   "units": 8.0
+  },
+  {
+   "key": "CityFastPopGrowth",
+   "zh": "城市人口快速增长",
+   "units": 8.0
+  },
+  {
+   "key": "CityUnlimitedZoneRange",
+   "zh": "城市无限区域范围",
+   "units": 8.0
+  },
+  {
+   "key": "DrawCitizenJobIconsAll",
+   "zh": "绘制全部职业图标",
+   "units": 8.0
+  },
+  {
+   "key": "CursorUnitAttackRange",
+   "zh": "光标单位攻击范围",
+   "units": 8.0
+  },
+  {
+   "key": "CursorUnitAttackChunks",
+   "zh": "光标单位攻击区块",
+   "units": 8.0
+  },
+  {
+   "key": "ShowSwimToIslandLogic",
+   "zh": "显示游向岛屿逻辑",
+   "units": 8.0
+  },
+  {
+   "key": "UseCacheForRegionPath",
+   "zh": "使用地区路径缓存",
+   "units": 8.0
+  },
+  {
+   "key": "AddJobManagerSkips",
+   "zh": "添加职业管理跳过",
+   "units": 8.0
+  },
+  {
+   "key": "DrawBadLinksDiag",
+   "zh": "绘制错误链接诊断",
+   "units": 8.0
+  },
+  {
+   "key": "OverlayActorGroupLeaderOnly",
+   "zh": "仅叠加显示领袖",
+   "units": 7.0
+  },
+  {
+   "key": "ArrowsOnlyForCursorCities",
+   "zh": "仅光标城市箭头",
+   "units": 7.0
+  },
+  {
+   "key": "ArrowsUnitsFavoritesOnly",
+   "zh": "仅收藏单位箭头",
+   "units": 7.0
+  },
+  {
+   "key": "ArrowsUnitsNextStepPosition",
+   "zh": "下一步位置箭头",
+   "units": 7.0
+  },
+  {
+   "key": "ArrowsUnitsNextStepTile",
+   "zh": "下一步地块箭头",
+   "units": 7.0
+  },
+  {
+   "key": "CivDrawCityClaimZone",
+   "zh": "文明绘制宣称区",
+   "units": 7.0
+  },
+  {
+   "key": "RenderIslandsTileCorners",
+   "zh": "渲染岛屿地块角",
+   "units": 7.0
+  },
+  {
+   "key": "RenderRegionOutsideRegionCorners",
+   "zh": "渲染地区外围角",
+   "units": 7.0
+  },
+  {
+   "key": "UseGlobalPathLock",
+   "zh": "使用全局路径锁",
+   "units": 7.0
+  },
+  {
+   "key": "ParallelJobsUpdater",
+   "zh": "并行作业更新器",
+   "units": 7.0
+  },
+  {
+   "key": "ScaleEffectEnabled",
+   "zh": "缩放效果已启用",
+   "units": 7.0
+  },
+  {
+   "key": "UseCameraAspect",
+   "zh": "使用相机宽高比",
+   "units": 7.0
+  },
+  {
+   "key": "MakeUnitsFollowCursor",
+   "zh": "让单位跟随光标",
+   "units": 7.0
+  }
+ ]
+}

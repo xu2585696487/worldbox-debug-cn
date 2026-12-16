@@ -1,0 +1,23 @@
+{
+    "schema_version":  1,
+    "created_utc":  "2026-12-16T18:13:09.3625045Z",
+    "game_data_dir":  "D:\\DS Bot\\worldbox-debug-cn\\patch\\tests\\target\\worldbox_Data",
+    "backup_dir":  "D:\\DS Bot\\worldbox-debug-cn\\patch\\tests\\backups\\20261217-021309",
+    "files":  {
+                  "resources_assets":  {
+                                           "relative_path":  "resources.assets",
+                                           "sha256":  "ae23bc338c820745a332458aae8006e2d120ef96f2710197adf8eb8d8b3e6ce4",
+                                           "size":  116472640
+                                       },
+                  "assembly_csharp_dll":  {
+                                              "relative_path":  "Managed\\Assembly-CSharp.dll",
+                                              "sha256":  "51d275f0168be2f6ca26341ab292406714e694e0270eafcb25b999d5df6dd69f",
+                                              "size":  4535296
+                                          }
+              },
+    "patch_outputs":  {
+                          "resources_assets_sha256":  "b4ebf7ee13e1c98d83b6fc997abf2c71d98aca9de47f544c531b670df93876a4",
+                          "assembly_csharp_dll_sha256":  "ddd6d2bbe104db34185875d877d5c6fb1d1967c08ee38f65a2a83b5b0312018a"
+                      },
+    "source_build_manifest":  "D:\\DS Bot\\worldbox-debug-cn\\patch\\out\\build_manifest.json"
+}

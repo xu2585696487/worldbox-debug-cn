@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "locale": "zh-CN",
+    "status": "prototype-sample",
+    "sample": true,
+    "note": "第一轮端到端样例，仅覆盖 General 的 5 个按钮 + 2 个静态文本。正式译文放在 translations/ 的其它 JSON 中；非 sample 文件会覆盖同 key 的 sample 条目。static 的 key 可以是 Text path_id（字符串）或清单里的 semantic_id。"
+  },
+  "buttons": {
+    "FastSpawn": "快速生成",
+    "Graphy": "Graphy 性能图表",
+    "SonicSpeed": "音速模式",
+    "ShowAmountNearArmy": "显示军队数量",
+    "RenderBigItems": "渲染大型物品"
+  },
+  "static": {
+    "190746": "通用\n通用设置（样例）",
+    "264037": "覆盖层调试文字\n寻找 AI 问题成因的实用信息（样例）"
+  }
+}

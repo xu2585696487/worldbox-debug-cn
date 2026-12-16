@@ -1,0 +1,602 @@
+TYPE DebugToolsI18n
+  base: System.Object
+  FIELD static Dictionary`2 Map
+  CTOR()
+  IL_0000: newobj System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]..ctor
+  IL_0005: stsfld DebugToolsI18n.Map
+  IL_000A: ldsfld DebugToolsI18n.Map
+  IL_000F: ldstr "ActivePaths"
+  IL_0014: ldstr "活动路径"
+  IL_0019: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_001E: ldsfld DebugToolsI18n.Map
+  IL_0023: ldstr "AddJobManagerSkips"
+  IL_0028: ldstr "添加职业管理跳过"
+  IL_002D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0032: ldsfld DebugToolsI18n.Map
+  IL_0037: ldstr "ArrowUnitsBehActorTarget"
+  IL_003C: ldstr "单位行为目标箭头"
+  IL_0041: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0046: ldsfld DebugToolsI18n.Map
+  IL_004B: ldstr "ArrowsOnlyForCursorCities"
+  IL_0050: ldstr "仅光标城市箭头"
+  IL_0055: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_005A: ldsfld DebugToolsI18n.Map
+  IL_005F: ldstr "ArrowsUnitsAttackTargets"
+  IL_0064: ldstr "单位攻击目标箭头"
+  IL_0069: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_006E: ldsfld DebugToolsI18n.Map
+  IL_0073: ldstr "ArrowsUnitsCurrentPosition"
+  IL_0078: ldstr "单位当前位置箭头"
+  IL_007D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0082: ldsfld DebugToolsI18n.Map
+  IL_0087: ldstr "ArrowsUnitsFavoritesOnly"
+  IL_008C: ldstr "仅收藏单位箭头"
+  IL_0091: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0096: ldsfld DebugToolsI18n.Map
+  IL_009B: ldstr "ArrowsUnitsNavigationTargets"
+  IL_00A0: ldstr "单位导航目标箭头"
+  IL_00A5: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_00AA: ldsfld DebugToolsI18n.Map
+  IL_00AF: ldstr "ArrowsUnitsNextStepPosition"
+  IL_00B4: ldstr "下一步位置箭头"
+  IL_00B9: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_00BE: ldsfld DebugToolsI18n.Map
+  IL_00C3: ldstr "ArrowsUnitsNextStepTile"
+  IL_00C8: ldstr "下一步地块箭头"
+  IL_00CD: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_00D2: ldsfld DebugToolsI18n.Map
+  IL_00D7: ldstr "ArrowsUnitsPaths"
+  IL_00DC: ldstr "单位路径箭头"
+  IL_00E1: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_00E6: ldsfld DebugToolsI18n.Map
+  IL_00EB: ldstr "ArtForceSkinBaby"
+  IL_00F0: ldstr "强制婴儿皮肤"
+  IL_00F5: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_00FA: ldsfld DebugToolsI18n.Map
+  IL_00FF: ldstr "ArtForceSkinKing"
+  IL_0104: ldstr "强制国王皮肤"
+  IL_0109: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_010E: ldsfld DebugToolsI18n.Map
+  IL_0113: ldstr "ArtForceSkinLeader"
+  IL_0118: ldstr "强制领袖皮肤"
+  IL_011D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0122: ldsfld DebugToolsI18n.Map
+  IL_0127: ldstr "ArtForceSkinWarrior"
+  IL_012C: ldstr "强制战士皮肤"
+  IL_0131: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0136: ldsfld DebugToolsI18n.Map
+  IL_013B: ldstr "BenchAiEnabled"
+  IL_0140: ldstr "AI基准已启用"
+  IL_0145: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_014A: ldsfld DebugToolsI18n.Map
+  IL_014F: ldstr "BoatPassengerLines"
+  IL_0154: ldstr "船只乘客线路"
+  IL_0159: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_015E: ldsfld DebugToolsI18n.Map
+  IL_0163: ldstr "BuildingResidents"
+  IL_0168: ldstr "建筑居民"
+  IL_016D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0172: ldsfld DebugToolsI18n.Map
+  IL_0177: ldstr "Buildings"
+  IL_017C: ldstr "建筑"
+  IL_0181: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0186: ldsfld DebugToolsI18n.Map
+  IL_018B: ldstr "ChunkBatches"
+  IL_0190: ldstr "区块批次"
+  IL_0195: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_019A: ldsfld DebugToolsI18n.Map
+  IL_019F: ldstr "ChunkEdges"
+  IL_01A4: ldstr "区块边缘"
+  IL_01A9: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_01AE: ldsfld DebugToolsI18n.Map
+  IL_01B3: ldstr "Chunks"
+  IL_01B8: ldstr "区块"
+  IL_01BD: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_01C2: ldsfld DebugToolsI18n.Map
+  IL_01C7: ldstr "ChunksDirty"
+  IL_01CC: ldstr "变动区块"
+  IL_01D1: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_01D6: ldsfld DebugToolsI18n.Map
+  IL_01DB: ldstr "CitizenJobAttacker"
+  IL_01E0: ldstr "攻击者"
+  IL_01E5: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_01EA: ldsfld DebugToolsI18n.Map
+  IL_01EF: ldstr "CitizenJobBuilder"
+  IL_01F4: ldstr "建筑工"
+  IL_01F9: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_01FE: ldsfld DebugToolsI18n.Map
+  IL_0203: ldstr "CitizenJobCleaner"
+  IL_0208: ldstr "清洁工"
+  IL_020D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0212: ldsfld DebugToolsI18n.Map
+  IL_0217: ldstr "CitizenJobFarmer"
+  IL_021C: ldstr "农民"
+  IL_0221: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0226: ldsfld DebugToolsI18n.Map
+  IL_022B: ldstr "CitizenJobFireman"
+  IL_0230: ldstr "消防员"
+  IL_0235: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_023A: ldsfld DebugToolsI18n.Map
+  IL_023F: ldstr "CitizenJobGathererBushes"
+  IL_0244: ldstr "采集灌木"
+  IL_0249: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_024E: ldsfld DebugToolsI18n.Map
+  IL_0253: ldstr "CitizenJobGathererHerbs"
+  IL_0258: ldstr "采集香草"
+  IL_025D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0262: ldsfld DebugToolsI18n.Map
+  IL_0267: ldstr "CitizenJobHunter"
+  IL_026C: ldstr "猎人"
+  IL_0271: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0276: ldsfld DebugToolsI18n.Map
+  IL_027B: ldstr "CitizenJobMiner"
+  IL_0280: ldstr "矿工"
+  IL_0285: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_028A: ldsfld DebugToolsI18n.Map
+  IL_028F: ldstr "CitizenJobMinerDeposit"
+  IL_0294: ldstr "矿床开采"
+  IL_0299: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_029E: ldsfld DebugToolsI18n.Map
+  IL_02A3: ldstr "CitizenJobRoadBuilder"
+  IL_02A8: ldstr "筑路工"
+  IL_02AD: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_02B2: ldsfld DebugToolsI18n.Map
+  IL_02B7: ldstr "CitizenJobWoodcutter"
+  IL_02BC: ldstr "伐木工"
+  IL_02C1: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_02C6: ldsfld DebugToolsI18n.Map
+  IL_02CB: ldstr "CityFastConstruction"
+  IL_02D0: ldstr "城市快速建造"
+  IL_02D5: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_02DA: ldsfld DebugToolsI18n.Map
+  IL_02DF: ldstr "CityFastPopGrowth"
+  IL_02E4: ldstr "城市人口快速增长"
+  IL_02E9: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_02EE: ldsfld DebugToolsI18n.Map
+  IL_02F3: ldstr "CityFastUpgrades"
+  IL_02F8: ldstr "城市快速升级"
+  IL_02FD: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0302: ldsfld DebugToolsI18n.Map
+  IL_0307: ldstr "CityFastZonesGrowth"
+  IL_030C: ldstr "城市快速扩张"
+  IL_0311: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0316: ldsfld DebugToolsI18n.Map
+  IL_031B: ldstr "CityInfiniteResources"
+  IL_0320: ldstr "城市无限资源"
+  IL_0325: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_032A: ldsfld DebugToolsI18n.Map
+  IL_032F: ldstr "CityPlaces"
+  IL_0334: ldstr "城市地点"
+  IL_0339: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_033E: ldsfld DebugToolsI18n.Map
+  IL_0343: ldstr "CitySettleCalc"
+  IL_0348: ldstr "城市定居计算"
+  IL_034D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0352: ldsfld DebugToolsI18n.Map
+  IL_0357: ldstr "CityUnlimitedHouses"
+  IL_035C: ldstr "城市无限房屋"
+  IL_0361: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0366: ldsfld DebugToolsI18n.Map
+  IL_036B: ldstr "CityUnlimitedZoneRange"
+  IL_0370: ldstr "城市无限区域范围"
+  IL_0375: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_037A: ldsfld DebugToolsI18n.Map
+  IL_037F: ldstr "CityZones"
+  IL_0384: ldstr "城市区域"
+  IL_0389: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_038E: ldsfld DebugToolsI18n.Map
+  IL_0393: ldstr "CivDrawCityClaimZone"
+  IL_0398: ldstr "文明绘制宣称区"
+  IL_039D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_03A2: ldsfld DebugToolsI18n.Map
+  IL_03A7: ldstr "CivDrawSettleTarget"
+  IL_03AC: ldstr "文明绘制定居目标"
+  IL_03B1: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_03B6: ldsfld DebugToolsI18n.Map
+  IL_03BB: ldstr "ConnectedZones"
+  IL_03C0: ldstr "相连区域"
+  IL_03C5: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_03CA: ldsfld DebugToolsI18n.Map
+  IL_03CF: ldstr "Connections"
+  IL_03D4: ldstr "连接"
+  IL_03D9: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_03DE: ldsfld DebugToolsI18n.Map
+  IL_03E3: ldstr "CursorChunk"
+  IL_03E8: ldstr "光标区块"
+  IL_03ED: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_03F2: ldsfld DebugToolsI18n.Map
+  IL_03F7: ldstr "CursorCityZoneRange"
+  IL_03FC: ldstr "光标城市区域范围"
+  IL_0401: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0406: ldsfld DebugToolsI18n.Map
+  IL_040B: ldstr "CursorEnemyFinderChunks"
+  IL_0410: ldstr "光标寻敌区块"
+  IL_0415: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_041A: ldsfld DebugToolsI18n.Map
+  IL_041F: ldstr "CursorUnitAttackChunks"
+  IL_0424: ldstr "光标单位攻击区块"
+  IL_0429: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_042E: ldsfld DebugToolsI18n.Map
+  IL_0433: ldstr "CursorUnitAttackRange"
+  IL_0438: ldstr "光标单位攻击范围"
+  IL_043D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0442: ldsfld DebugToolsI18n.Map
+  IL_0447: ldstr "DeadUnits"
+  IL_044C: ldstr "死亡单位"
+  IL_0451: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0456: ldsfld DebugToolsI18n.Map
+  IL_045B: ldstr "DebugIdleSounds"
+  IL_0460: ldstr "调试闲置音效"
+  IL_0465: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_046A: ldsfld DebugToolsI18n.Map
+  IL_046F: ldstr "DisablePremium"
+  IL_0474: ldstr "禁用高级版"
+  IL_0479: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_047E: ldsfld DebugToolsI18n.Map
+  IL_0483: ldstr "DisplayUnitTiles"
+  IL_0488: ldstr "显示单位地块"
+  IL_048D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0492: ldsfld DebugToolsI18n.Map
+  IL_0497: ldstr "DrawBadLinksDiag"
+  IL_049C: ldstr "绘制错误链接诊断"
+  IL_04A1: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_04A6: ldsfld DebugToolsI18n.Map
+  IL_04AB: ldstr "DrawCitizenJobIcons"
+  IL_04B0: ldstr "绘制职业图标"
+  IL_04B5: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_04BA: ldsfld DebugToolsI18n.Map
+  IL_04BF: ldstr "DrawCitizenJobIconsAll"
+  IL_04C4: ldstr "绘制全部职业图标"
+  IL_04C9: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_04CE: ldsfld DebugToolsI18n.Map
+  IL_04D3: ldstr "FastCultures"
+  IL_04D8: ldstr "文化快速发展"
+  IL_04DD: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_04E2: ldsfld DebugToolsI18n.Map
+  IL_04E7: ldstr "FastSpawn"
+  IL_04EC: ldstr "快速生成"
+  IL_04F1: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_04F6: ldsfld DebugToolsI18n.Map
+  IL_04FB: ldstr "Graphy"
+  IL_0500: ldstr "Graphy"
+  IL_0505: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_050A: ldsfld DebugToolsI18n.Map
+  IL_050F: ldstr "Greg"
+  IL_0514: ldstr "格雷格"
+  IL_0519: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_051E: ldsfld DebugToolsI18n.Map
+  IL_0523: ldstr "KingdomDrawAttackTarget"
+  IL_0528: ldstr "王国绘制攻击目标"
+  IL_052D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0532: ldsfld DebugToolsI18n.Map
+  IL_0537: ldstr "LastPath"
+  IL_053C: ldstr "上次路径"
+  IL_0541: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0546: ldsfld DebugToolsI18n.Map
+  IL_054B: ldstr "Lovers"
+  IL_0550: ldstr "爱人"
+  IL_0555: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_055A: ldsfld DebugToolsI18n.Map
+  IL_055F: ldstr "MakeUnitsFollowCursor"
+  IL_0564: ldstr "让单位跟随光标"
+  IL_0569: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_056E: ldsfld DebugToolsI18n.Map
+  IL_0573: ldstr "OverlayActorCivs"
+  IL_0578: ldstr "叠加显示文明实体"
+  IL_057D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0582: ldsfld DebugToolsI18n.Map
+  IL_0587: ldstr "OverlayActorFavoritesOnly"
+  IL_058C: ldstr "仅叠加显示收藏项"
+  IL_0591: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0596: ldsfld DebugToolsI18n.Map
+  IL_059B: ldstr "OverlayActorGroupLeaderOnly"
+  IL_05A0: ldstr "仅叠加显示领袖"
+  IL_05A5: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_05AA: ldsfld DebugToolsI18n.Map
+  IL_05AF: ldstr "OverlayActorMobs"
+  IL_05B4: ldstr "叠加显示生物"
+  IL_05B9: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_05BE: ldsfld DebugToolsI18n.Map
+  IL_05C3: ldstr "OverlayArmies"
+  IL_05C8: ldstr "叠加显示军队"
+  IL_05CD: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_05D2: ldsfld DebugToolsI18n.Map
+  IL_05D7: ldstr "OverlayBoatTransport"
+  IL_05DC: ldstr "叠加显示船只运输"
+  IL_05E1: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_05E6: ldsfld DebugToolsI18n.Map
+  IL_05EB: ldstr "OverlayCity"
+  IL_05F0: ldstr "叠加显示城市"
+  IL_05F5: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_05FA: ldsfld DebugToolsI18n.Map
+  IL_05FF: ldstr "OverlayCivBuildings"
+  IL_0604: ldstr "叠加显示文明建筑"
+  IL_0609: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_060E: ldsfld DebugToolsI18n.Map
+  IL_0613: ldstr "OverlayCursorActor"
+  IL_0618: ldstr "叠加显示光标实体"
+  IL_061D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0622: ldsfld DebugToolsI18n.Map
+  IL_0627: ldstr "OverlayKingdom"
+  IL_062C: ldstr "叠加显示王国"
+  IL_0631: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0636: ldsfld DebugToolsI18n.Map
+  IL_063B: ldstr "OverlayOtherBuildings"
+  IL_0640: ldstr "叠加显示其他建筑"
+  IL_0645: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_064A: ldsfld DebugToolsI18n.Map
+  IL_064F: ldstr "OverlayPlants"
+  IL_0654: ldstr "叠加显示植物"
+  IL_0659: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_065E: ldsfld DebugToolsI18n.Map
+  IL_0663: ldstr "OverlaySounds"
+  IL_0668: ldstr "叠加显示音效"
+  IL_066D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0672: ldsfld DebugToolsI18n.Map
+  IL_0677: ldstr "OverlaySoundsActive"
+  IL_067C: ldstr "叠加显示活动音效"
+  IL_0681: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0686: ldsfld DebugToolsI18n.Map
+  IL_068B: ldstr "OverlaySoundsAttached"
+  IL_0690: ldstr "叠加显示附着音效"
+  IL_0695: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_069A: ldsfld DebugToolsI18n.Map
+  IL_069F: ldstr "OverlayTrees"
+  IL_06A4: ldstr "叠加显示树木"
+  IL_06A9: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_06AE: ldsfld DebugToolsI18n.Map
+  IL_06B3: ldstr "ParallelChunks"
+  IL_06B8: ldstr "并行区块"
+  IL_06BD: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_06C2: ldsfld DebugToolsI18n.Map
+  IL_06C7: ldstr "ParallelJobsUpdater"
+  IL_06CC: ldstr "并行作业更新器"
+  IL_06D1: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_06D6: ldsfld DebugToolsI18n.Map
+  IL_06DB: ldstr "PathRegions"
+  IL_06E0: ldstr "路径地区"
+  IL_06E5: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_06EA: ldsfld DebugToolsI18n.Map
+  IL_06EF: ldstr "PauseOnStart"
+  IL_06F4: ldstr "启动时暂停"
+  IL_06F9: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_06FE: ldsfld DebugToolsI18n.Map
+  IL_0703: ldstr "PossibleCityReach"
+  IL_0708: ldstr "城市可达范围"
+  IL_070D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0712: ldsfld DebugToolsI18n.Map
+  IL_0717: ldstr "ProKing"
+  IL_071C: ldstr "国王职业"
+  IL_0721: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0726: ldsfld DebugToolsI18n.Map
+  IL_072B: ldstr "ProLeader"
+  IL_0730: ldstr "领主职业"
+  IL_0735: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_073A: ldsfld DebugToolsI18n.Map
+  IL_073F: ldstr "ProUnit"
+  IL_0744: ldstr "单位职业"
+  IL_0749: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_074E: ldsfld DebugToolsI18n.Map
+  IL_0753: ldstr "ProWarrior"
+  IL_0758: ldstr "战士职业"
+  IL_075D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0762: ldsfld DebugToolsI18n.Map
+  IL_0767: ldstr "Region"
+  IL_076C: ldstr "地区"
+  IL_0771: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0776: ldsfld DebugToolsI18n.Map
+  IL_077B: ldstr "RegionNeighbours"
+  IL_0780: ldstr "相邻地区"
+  IL_0785: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_078A: ldsfld DebugToolsI18n.Map
+  IL_078F: ldstr "RenderBigItems"
+  IL_0794: ldstr "渲染大型物品"
+  IL_0799: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_079E: ldsfld DebugToolsI18n.Map
+  IL_07A3: ldstr "RenderCityCenterZones"
+  IL_07A8: ldstr "渲染城市中心区域"
+  IL_07AD: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_07B2: ldsfld DebugToolsI18n.Map
+  IL_07B7: ldstr "RenderCityDangerZones"
+  IL_07BC: ldstr "渲染城市危险区域"
+  IL_07C1: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_07C6: ldsfld DebugToolsI18n.Map
+  IL_07CB: ldstr "RenderCityFarmPlaces"
+  IL_07D0: ldstr "渲染城市农田位置"
+  IL_07D5: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_07DA: ldsfld DebugToolsI18n.Map
+  IL_07DF: ldstr "RenderConnectedIslands"
+  IL_07E4: ldstr "渲染相连岛屿"
+  IL_07E9: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_07EE: ldsfld DebugToolsI18n.Map
+  IL_07F3: ldstr "RenderFavoriteFoods"
+  IL_07F8: ldstr "渲染收藏食物"
+  IL_07FD: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0802: ldsfld DebugToolsI18n.Map
+  IL_0807: ldstr "RenderHoldingResources"
+  IL_080C: ldstr "渲染手持资源"
+  IL_0811: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0816: ldsfld DebugToolsI18n.Map
+  IL_081B: ldstr "RenderIslandCenterRegions"
+  IL_0820: ldstr "渲染岛屿中心地区"
+  IL_0825: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_082A: ldsfld DebugToolsI18n.Map
+  IL_082F: ldstr "RenderIslands"
+  IL_0834: ldstr "渲染岛屿"
+  IL_0839: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_083E: ldsfld DebugToolsI18n.Map
+  IL_0843: ldstr "RenderIslandsInsideRegionCorners"
+  IL_0848: ldstr "渲染地区内岛屿角"
+  IL_084D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0852: ldsfld DebugToolsI18n.Map
+  IL_0857: ldstr "RenderIslandsTileCorners"
+  IL_085C: ldstr "渲染岛屿地块角"
+  IL_0861: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0866: ldsfld DebugToolsI18n.Map
+  IL_086B: ldstr "RenderMapRegionEdges"
+  IL_0870: ldstr "渲染地图地区边缘"
+  IL_0875: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_087A: ldsfld DebugToolsI18n.Map
+  IL_087F: ldstr "RenderRegionOutsideRegionCorners"
+  IL_0884: ldstr "渲染地区外围角"
+  IL_0889: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_088E: ldsfld DebugToolsI18n.Map
+  IL_0893: ldstr "RenderVisibleZones"
+  IL_0898: ldstr "渲染可见区域"
+  IL_089D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_08A2: ldsfld DebugToolsI18n.Map
+  IL_08A7: ldstr "ScaleEffectEnabled"
+  IL_08AC: ldstr "缩放效果已启用"
+  IL_08B1: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_08B6: ldsfld DebugToolsI18n.Map
+  IL_08BB: ldstr "ShowAmountNearArmy"
+  IL_08C0: ldstr "显示军队附近数量"
+  IL_08C5: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_08CA: ldsfld DebugToolsI18n.Map
+  IL_08CF: ldstr "ShowCityWeaponsText"
+  IL_08D4: ldstr "显示城市武器文本"
+  IL_08D9: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_08DE: ldsfld DebugToolsI18n.Map
+  IL_08E3: ldstr "ShowCursed"
+  IL_08E8: ldstr "显示诅咒"
+  IL_08ED: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_08F2: ldsfld DebugToolsI18n.Map
+  IL_08F7: ldstr "ShowDragonTargetting"
+  IL_08FC: ldstr "显示龙的目标"
+  IL_0901: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0906: ldsfld DebugToolsI18n.Map
+  IL_090B: ldstr "ShowFoodCityText"
+  IL_0910: ldstr "显示城市食物文本"
+  IL_0915: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_091A: ldsfld DebugToolsI18n.Map
+  IL_091F: ldstr "ShowMushInfection"
+  IL_0924: ldstr "显示蘑菇感染"
+  IL_0929: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_092E: ldsfld DebugToolsI18n.Map
+  IL_0933: ldstr "ShowPlagueInfection"
+  IL_0938: ldstr "显示瘟疫感染"
+  IL_093D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0942: ldsfld DebugToolsI18n.Map
+  IL_0947: ldstr "ShowPopulationTotal"
+  IL_094C: ldstr "显示人口总数"
+  IL_0951: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0956: ldsfld DebugToolsI18n.Map
+  IL_095B: ldstr "ShowSwimToIslandLogic"
+  IL_0960: ldstr "显示游向岛屿逻辑"
+  IL_0965: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_096A: ldsfld DebugToolsI18n.Map
+  IL_096F: ldstr "ShowWarriorsCityText"
+  IL_0974: ldstr "显示城市战士文本"
+  IL_0979: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_097E: ldsfld DebugToolsI18n.Map
+  IL_0983: ldstr "ShowZombieInfection"
+  IL_0988: ldstr "显示丧尸病毒"
+  IL_098D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0992: ldsfld DebugToolsI18n.Map
+  IL_0997: ldstr "SonicSpeed"
+  IL_099C: ldstr "超音速"
+  IL_09A1: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_09A6: ldsfld DebugToolsI18n.Map
+  IL_09AB: ldstr "SystemBuildTick"
+  IL_09B0: ldstr "建造更新"
+  IL_09B5: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_09BA: ldsfld DebugToolsI18n.Map
+  IL_09BF: ldstr "SystemCheckGoodForBoat"
+  IL_09C4: ldstr "检查适航性"
+  IL_09C9: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_09CE: ldsfld DebugToolsI18n.Map
+  IL_09D3: ldstr "SystemCheckUnitAction"
+  IL_09D8: ldstr "检查单位行为"
+  IL_09DD: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_09E2: ldsfld DebugToolsI18n.Map
+  IL_09E7: ldstr "SystemCityPlaceFinder"
+  IL_09EC: ldstr "城市选址"
+  IL_09F1: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_09F6: ldsfld DebugToolsI18n.Map
+  IL_09FB: ldstr "SystemCityTasks"
+  IL_0A00: ldstr "城市任务"
+  IL_0A05: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0A0A: ldsfld DebugToolsI18n.Map
+  IL_0A0F: ldstr "SystemProduceNewCitizens"
+  IL_0A14: ldstr "产生新市民"
+  IL_0A19: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0A1E: ldsfld DebugToolsI18n.Map
+  IL_0A23: ldstr "SystemRedrawMap"
+  IL_0A28: ldstr "重绘地图"
+  IL_0A2D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0A32: ldsfld DebugToolsI18n.Map
+  IL_0A37: ldstr "SystemSplitAstar"
+  IL_0A3C: ldstr "拆分A*寻路"
+  IL_0A41: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0A46: ldsfld DebugToolsI18n.Map
+  IL_0A4B: ldstr "SystemUnitPathfinding"
+  IL_0A50: ldstr "单位寻路"
+  IL_0A55: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0A5A: ldsfld DebugToolsI18n.Map
+  IL_0A5F: ldstr "SystemUpdateBuildings"
+  IL_0A64: ldstr "更新建筑"
+  IL_0A69: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0A6E: ldsfld DebugToolsI18n.Map
+  IL_0A73: ldstr "SystemUpdateCities"
+  IL_0A78: ldstr "更新城市"
+  IL_0A7D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0A82: ldsfld DebugToolsI18n.Map
+  IL_0A87: ldstr "SystemUpdateDirtyChunks"
+  IL_0A8C: ldstr "更新变动区块"
+  IL_0A91: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0A96: ldsfld DebugToolsI18n.Map
+  IL_0A9B: ldstr "SystemUpdateUnits"
+  IL_0AA0: ldstr "更新单位"
+  IL_0AA5: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0AAA: ldsfld DebugToolsI18n.Map
+  IL_0AAF: ldstr "SystemWorldBehaviours"
+  IL_0AB4: ldstr "世界行为"
+  IL_0AB9: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0ABE: ldsfld DebugToolsI18n.Map
+  IL_0AC3: ldstr "SystemZoneGrowth"
+  IL_0AC8: ldstr "区域成长"
+  IL_0ACD: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0AD2: ldsfld DebugToolsI18n.Map
+  IL_0AD7: ldstr "TargetedBy"
+  IL_0ADC: ldstr "被瞄准目标"
+  IL_0AE1: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0AE6: ldsfld DebugToolsI18n.Map
+  IL_0AEB: ldstr "UnitKingdoms"
+  IL_0AF0: ldstr "单位所属王国"
+  IL_0AF5: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0AFA: ldsfld DebugToolsI18n.Map
+  IL_0AFF: ldstr "UnitsAlwaysFast"
+  IL_0B04: ldstr "单位始终高速"
+  IL_0B09: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0B0E: ldsfld DebugToolsI18n.Map
+  IL_0B13: ldstr "UnitsInside"
+  IL_0B18: ldstr "建筑内单位"
+  IL_0B1D: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0B22: ldsfld DebugToolsI18n.Map
+  IL_0B27: ldstr "UseCacheForRegionPath"
+  IL_0B2C: ldstr "使用地区路径缓存"
+  IL_0B31: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0B36: ldsfld DebugToolsI18n.Map
+  IL_0B3B: ldstr "UseCameraAspect"
+  IL_0B40: ldstr "使用相机宽高比"
+  IL_0B45: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0B4A: ldsfld DebugToolsI18n.Map
+  IL_0B4F: ldstr "UseGlobalPathLock"
+  IL_0B54: ldstr "使用全局路径锁"
+  IL_0B59: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].Add
+  IL_0B5E: ret 
+
+  METHOD static String GetDisplayName(p0)
+  IL_0000: ldarg.0 
+  IL_0001: brfalse IL_0022
+  IL_0006: ldsfld DebugToolsI18n.Map
+  IL_000B: ldarg.0 
+  IL_000C: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].ContainsKey
+  IL_0011: brfalse IL_0022
+  IL_0016: ldsfld DebugToolsI18n.Map
+  IL_001B: ldarg.0 
+  IL_001C: callvirt System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].get_Item
+  IL_0021: ret 
+  IL_0022: ldarg.0 
+  IL_0023: ret 
+

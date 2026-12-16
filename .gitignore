@@ -1,0 +1,51 @@
+# ---- 游戏二进制 / 大型备份 / 构建产物二进制 ----
+patch/out/resources.assets
+patch/out/Assembly-CSharp.dll
+patch/stage/
+patch/backups/
+patch/tests/target/
+patch/tests/backups/
+patch/tmp_w8/
+patch/tmp_w10/
+patch/__pycache__/
+patch/Mono.Cecil.dll
+patch/*.exe
+
+# ---- 依赖与下载缓存（用 tools/ 下脚本重新获取）----
+tools/pkgs/
+tools/pylibs/
+tools/tmp/
+tools/tpk_src/
+tools/wheels/
+tools/__pycache__/
+tools/*.exe
+tools/*.pyc
+# 探索阶段的临时脚本（保留在本地，不作为源码发布）
+tools/_*.py
+tools/_*.js
+tools/q*.py
+tools/test_up.py
+tools/hello.*
+
+# ---- 前期分析原始转储（可由 tools/ILDump.cs 等重新生成）----
+analysis/
+
+# ---- 官方 locale 原始全量提取（可由 glossary/extract_official_locales.py 重新生成）----
+glossary/zh_official.json
+glossary/en_official.json
+glossary/zh_official_by_category.json
+glossary/en_official_by_category.json
+glossary/zh_official_sources.json
+glossary/en_official_sources.json
+glossary/blocks_index.json
+
+# ---- 实机截图（二进制，保留在本地 verification/）----
+verification/*.png
+
+# ---- 通用 ----
+__pycache__/
+*.pyc
+*.pyo
+*.log
+Thumbs.db
+.DS_Store
