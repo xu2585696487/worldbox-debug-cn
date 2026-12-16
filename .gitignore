@@ -39,9 +39,6 @@ glossary/zh_official_sources.json
 glossary/en_official_sources.json
 glossary/blocks_index.json
 
-# ---- 实机截图（二进制，保留在本地 verification/）----
-verification/*.png
-
 # ---- 通用 ----
 __pycache__/
 *.pyc

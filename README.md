@@ -37,7 +37,7 @@
 - 切换「所有内容 / 调试箭头 / 地图 / 作弊 / 系统」页签正常；点击「显示军队附近数量」按钮变红开启、再点变灰关闭，功能正常。
 - 日志无补丁相关异常（仅有一条与补丁无关的 `Discord.ResultException`）。
 - 安装后两文件哈希与构建产物一致；备份位于 `patch/backups/20261217-022932/`。
-- 实机截图保存在本地 `verification/`（`01-general-overlay.png` … `08-button-toggle-off.png`），逐项检查记录见 [verification/README.md](verification/README.md)。截图未随仓库上传（GitHub 连接器只支持文本文件），需要时可本地查看。
+- 实机截图在 `verification/`（`01-general-overlay.png` … `08-button-toggle-off.png`），逐项检查记录见 [verification/README.md](verification/README.md)。
 
 > 说明：15 个主分区全部在「所有内容」页连续排列，已逐屏滚动查看；光标高亮、职业/市民等其余页签未逐屏截图，但 42 个静态 Text、145 个按钮映射与 18 个 locale key 均已在资源层逐对象写入并回读校验（`unexpected_diff_count = 0`），按钮映射经 145/145 运行时冒烟验证。
 
@@ -79,8 +79,9 @@
 │   ├── extract_inventory.py   （从 resources.assets 生成 inventory）
 │   ├── ILDump.cs              （IL 反汇编/字符串工具源码）
 │   └── dlwheels.js / dl_tpk.js / pypi.js / dl.js  （依赖下载脚本）
-├── verification/              ← 实机验证记录（截图仅在本地）
-│   └── README.md
+├── verification/              ← 实机验证记录与 8 张实机截图
+│   ├── README.md
+│   └── 01-general-overlay.png … 08-button-toggle-off.png
 └── .gitignore
 ```
 
