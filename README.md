@@ -1,5 +1,7 @@
 # WorldBox Debug Tools 简体中文汉化
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 把 WorldBox（Steam 版 0.51.2，Unity 2022.3.60f1）内置调试面板 **Debug Tools** 完整汉化为简体中文，并已实机安装验证通过。
 
 - 术语与译名全部对照游戏自带官方简体中文词库（`locales/cz/*`，共 6345 个 key），不自创专名译法。
